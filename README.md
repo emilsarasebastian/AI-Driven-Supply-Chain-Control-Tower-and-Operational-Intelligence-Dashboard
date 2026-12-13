@@ -20,7 +20,7 @@ It also includes an interactive What-If Scenario Analysis module to simulate cha
 
 ### 01. Executive Overview
 
-![Executive Overview](Dashboard_Previews/01_Executive_Overview.png)
+![Executive Overview](<escape>Dashboard Previews/01_Executive_Overview.png</escape>)
 
 **Key Highlights:**
 - Total Orders
@@ -35,7 +35,7 @@ It also includes an interactive What-If Scenario Analysis module to simulate cha
 
 ### 02. Inventory Intelligence
 
-![Inventory Intelligence](Dashboard_Previews/02_Inventory_Intelligence.png)
+![Inventory Intelligence](<escape>Dashboard Previews/02_Inventory_Intelligence.png</escape>)
 
 **Key Highlights:**
 - Total Inventory on Hand
@@ -49,7 +49,7 @@ It also includes an interactive What-If Scenario Analysis module to simulate cha
 
 ### 03. Logistics Performance
 
-![Logistics Performance](Dashboard_Previews/03_Logistics_Performance.png)
+![Logistics Performance](<escape>Dashboard Previews/03_Logistics_Performance.png</escape>)
 
 **Key Highlights:**
 - Delayed Orders
@@ -65,7 +65,7 @@ It also includes an interactive What-If Scenario Analysis module to simulate cha
 
 ### 04. What-If Scenario Analysis
 
-![What-If Analysis](Dashboard_Previews/04_What_If_Analysis.png)
+![What-If Analysis](<escape>Dashboard Previews/04_What_If_Analysis.png</escape>
 
 **Key Highlights:**
 - Interactive Lead Time Adjustment Parameter
