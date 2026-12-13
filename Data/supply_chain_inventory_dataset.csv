@@ -1,0 +1,1001 @@
+﻿Order_ID,Order_Date,Region,Warehouse,Product_ID,Product,Product_Category,Supplier,Supplier_Rating,Shipping_Mode,Units_Ordered,Units_Shipped,Inventory_On_Hand,Reorder_Level,Warehouse_Capacity,Lead_Time_Days,Expected_Delivery_Date,Actual_Delivery_Date,Transportation_Cost,Delivery_Status
+ORD-00001,2025-04-10,North,WH-Delhi,P011,Ball Pen Pack,Stationery,Evergreen Imports,4.3,Courier,108,106,130,53,1002,4,2025-04-15,2025-04-15,3778.38,On-Time
+ORD-00002,2026-07-15,South,WH-Bengaluru,P012,Marker Set,Stationery,Apex Supplies,3.6,Road,63,55,91,24,1006,5,2026-07-21,2026-07-21,1601.55,On-Time
+ORD-00003,2025-06-16,South,WH-Chennai,P019,Mixer Grinder,Appliances,Evergreen Imports,3.8,Air,22,18,24,7,1170,1,2025-06-19,2025-06-19,1111.6,On-Time
+ORD-00004,2025-07-25,North,WH-Delhi,P008,Storage Rack,Furniture,CoreLink Distribution,4.1,Road,85,60,3,8,1002,3,2025-07-31,2025-08-03,1708.64,Delayed
+ORD-00005,2025-09-28,West,WH-Ahmedabad,P004,Bluetooth Speaker,Electronics,FirstLine Products,4.2,Rail,44,41,81,40,1021,8,2025-10-07,2025-10-07,594.5,On-Time
+ORD-00006,2025-12-10,North,WH-Delhi,P007,Study Desk,Furniture,Apex Supplies,4.5,Air,133,131,7,6,1002,4,2025-12-13,2025-12-14,7245.63,Delayed
+ORD-00007,2025-02-02,South,WH-Chennai,P007,Study Desk,Furniture,Apex Supplies,4.4,Rail,52,48,22,9,1170,5,2025-02-11,2025-02-11,700.68,On-Time
+ORD-00008,2025-08-06,West,WH-Mumbai,P001,Wireless Mouse,Electronics,Evergreen Imports,3.8,Road,146,137,26,24,1514,5,2025-08-12,2025-08-12,3465.98,On-Time
+ORD-00009,2026-10-17,West,WH-Mumbai,P007,Study Desk,Furniture,Evergreen Imports,4.6,Road,33,33,12,6,1514,5,2026-10-23,2026-10-25,931.16,Delayed
+ORD-00010,2025-12-14,North,WH-Chandigarh,P011,Ball Pen Pack,Stationery,BluePeak Traders,3.7,Road,133,132,189,56,1335,4,2025-12-20,2025-12-20,3372.74,On-Time
+ORD-00011,2026-01-09,East,WH-Bhubaneswar,P012,Marker Set,Stationery,CoreLink Distribution,3.4,Road,100,97,112,38,920,6,2026-01-15,2026-01-15,2210.61,On-Time
+ORD-00012,2026-10-04,West,WH-Mumbai,P017,Air Purifier,Appliances,BluePeak Traders,5.0,Rail,58,55,36,9,1514,8,2026-10-13,2026-10-13,884.72,On-Time
+ORD-00013,2026-02-05,East,WH-Kolkata,P011,Ball Pen Pack,Stationery,CoreLink Distribution,4.0,Rail,42,39,68,53,971,6,2026-02-14,2026-02-15,599.14,Delayed
+ORD-00014,2026-02-07,North,WH-Delhi,P003,USB-C Cable,Electronics,Delta Wholesale,4.3,Road,94,89,18,10,1002,5,2026-02-13,2026-02-13,2590.62,On-Time
+ORD-00015,2025-10-25,East,WH-Kolkata,P018,Electric Kettle,Appliances,FirstLine Products,4.1,Road,103,95,15,13,971,2,2025-10-31,2025-10-31,2902.89,On-Time
+ORD-00016,2025-04-09,West,WH-Mumbai,P009,Notebook Pack,Stationery,Apex Supplies,5.0,Road,52,47,130,40,1514,6,2025-04-15,2025-04-15,1389.62,On-Time
+ORD-00017,2026-12-07,West,WH-Ahmedabad,P014,Food Container Set,Home & Living,BluePeak Traders,3.8,Road,58,49,15,14,1021,4,2026-12-13,2026-12-13,1170.81,On-Time
+ORD-00018,2026-11-19,West,WH-Mumbai,P017,Air Purifier,Appliances,Apex Supplies,3.9,Courier,119,114,21,8,1514,5,2026-11-24,2026-11-24,5077.37,On-Time
+ORD-00019,2026-03-29,South,WH-Bengaluru,P015,Desk Lamp,Home & Living,Apex Supplies,3.9,Air,65,44,18,23,1006,1,2026-04-01,2026-04-03,3052.87,Delayed
+ORD-00020,2025-06-30,West,WH-Mumbai,P017,Air Purifier,Appliances,FirstLine Products,3.0,Road,99,69,0,5,1514,4,2025-07-06,2025-07-06,1667.94,On-Time
+ORD-00021,2026-09-18,West,WH-Mumbai,P008,Storage Rack,Furniture,FirstLine Products,4.3,Road,36,35,22,10,1514,5,2026-09-24,2026-09-24,952.58,On-Time
+ORD-00022,2026-02-12,South,WH-Chennai,P010,Printer Paper,Stationery,BluePeak Traders,3.6,Road,17,16,56,26,1170,4,2026-02-18,2026-02-18,451.06,On-Time
+ORD-00023,2025-02-20,North,WH-Chandigarh,P002,Keyboard,Electronics,FirstLine Products,4.2,Road,67,66,51,30,1335,2,2025-02-26,2025-02-27,1544.48,Delayed
+ORD-00024,2025-12-16,West,WH-Mumbai,P004,Bluetooth Speaker,Electronics,FirstLine Products,3.7,Road,51,50,54,22,1514,4,2025-12-22,2025-12-22,1381.37,On-Time
+ORD-00025,2026-10-03,South,WH-Bengaluru,P009,Notebook Pack,Stationery,Delta Wholesale,5.0,Road,62,60,33,25,1006,5,2026-10-09,2026-10-09,1431.75,On-Time
+ORD-00026,2026-10-18,East,WH-Kolkata,P012,Marker Set,Stationery,BluePeak Traders,5.0,Road,90,66,28,39,971,4,2026-10-24,2026-10-24,1739.2,On-Time
+ORD-00027,2026-06-06,South,WH-Chennai,P005,LED Monitor,Electronics,BluePeak Traders,4.0,Courier,73,72,30,8,1170,9,2026-06-11,2026-06-11,2917.51,On-Time
+ORD-00028,2025-06-09,West,WH-Ahmedabad,P017,Air Purifier,Appliances,Delta Wholesale,2.9,Rail,88,83,11,10,1021,11,2025-06-18,2025-06-21,1249.57,Delayed
+ORD-00029,2025-10-12,West,WH-Ahmedabad,P011,Ball Pen Pack,Stationery,Delta Wholesale,4.6,Road,145,137,94,41,1021,2,2025-10-18,2025-10-18,3299.12,On-Time
+ORD-00030,2026-09-09,East,WH-Bhubaneswar,P002,Keyboard,Electronics,CoreLink Distribution,4.3,Rail,139,129,57,17,920,8,2026-09-18,2026-09-19,1949.39,Delayed
+ORD-00031,2025-04-09,North,WH-Delhi,P003,USB-C Cable,Electronics,Apex Supplies,4.6,Courier,40,38,31,9,1002,4,2025-04-14,2025-04-15,1700.9,Delayed
+ORD-00032,2026-08-19,North,WH-Delhi,P017,Air Purifier,Appliances,FirstLine Products,4.5,Road,116,111,5,3,1002,5,2026-08-25,2026-08-28,3050.93,Delayed
+ORD-00033,2025-03-10,South,WH-Bengaluru,P015,Desk Lamp,Home & Living,Evergreen Imports,4.2,Road,103,97,24,19,1006,8,2025-03-16,2025-03-19,2549.65,Delayed
+ORD-00034,2026-10-15,West,WH-Mumbai,P006,Office Chair,Furniture,FirstLine Products,3.2,Courier,141,95,1,5,1514,1,2026-10-20,2026-10-21,4457.87,Delayed
+ORD-00035,2025-09-09,West,WH-Ahmedabad,P004,Bluetooth Speaker,Electronics,FirstLine Products,3.0,Road,23,21,53,31,1021,3,2025-09-15,2025-09-15,509.82,On-Time
+ORD-00036,2025-12-27,East,WH-Bhubaneswar,P008,Storage Rack,Furniture,Evergreen Imports,4.0,Road,5,5,12,7,920,3,2026-01-02,2026-01-02,128.89,On-Time
+ORD-00037,2025-05-29,West,WH-Mumbai,P013,Water Bottle,Home & Living,Evergreen Imports,4.5,Road,84,75,146,38,1514,7,2025-06-04,2025-06-04,1985.68,On-Time
+ORD-00038,2025-11-26,East,WH-Bhubaneswar,P011,Ball Pen Pack,Stationery,Delta Wholesale,3.7,Rail,20,19,101,37,920,6,2025-12-05,2025-12-05,295.9,On-Time
+ORD-00039,2026-12-05,East,WH-Bhubaneswar,P005,LED Monitor,Electronics,Apex Supplies,3.8,Rail,149,141,32,13,920,6,2026-12-14,2026-12-14,2732.39,On-Time
+ORD-00040,2026-03-26,South,WH-Chennai,P015,Desk Lamp,Home & Living,Apex Supplies,3.4,Road,14,13,4,20,1170,5,2026-04-01,2026-04-01,376.89,On-Time
+ORD-00041,2025-04-15,West,WH-Mumbai,P001,Wireless Mouse,Electronics,BluePeak Traders,4.0,Courier,103,100,20,18,1514,4,2025-04-20,2025-04-21,4688.61,Delayed
+ORD-00042,2025-01-01,West,WH-Mumbai,P014,Food Container Set,Home & Living,Apex Supplies,3.9,Courier,55,53,76,24,1514,1,2025-01-06,2025-01-07,1956.41,Delayed
+ORD-00043,2026-02-05,West,WH-Ahmedabad,P005,LED Monitor,Electronics,FirstLine Products,4.0,Rail,116,107,14,11,1021,8,2026-02-14,2026-02-14,1776.57,On-Time
+ORD-00044,2025-09-06,East,WH-Kolkata,P002,Keyboard,Electronics,Delta Wholesale,3.9,Air,83,77,50,23,971,4,2025-09-09,2025-09-10,4364.46,Delayed
+ORD-00045,2025-05-06,North,WH-Chandigarh,P002,Keyboard,Electronics,Evergreen Imports,3.5,Road,47,46,74,29,1335,6,2025-05-12,2025-05-12,1110.82,On-Time
+ORD-00046,2026-09-26,West,WH-Mumbai,P018,Electric Kettle,Appliances,Evergreen Imports,3.4,Road,55,53,20,9,1514,4,2026-10-02,2026-10-02,1265.23,On-Time
+ORD-00047,2025-09-06,South,WH-Chennai,P009,Notebook Pack,Stationery,BluePeak Traders,3.9,Courier,51,46,55,46,1170,3,2025-09-11,2025-09-12,1956.54,Delayed
+ORD-00048,2026-06-10,North,WH-Delhi,P015,Desk Lamp,Home & Living,FirstLine Products,3.5,Road,32,20,1,21,1002,7,2026-06-16,2026-06-18,516.43,Delayed
+ORD-00049,2025-01-15,East,WH-Kolkata,P018,Electric Kettle,Appliances,BluePeak Traders,3.4,Road,123,120,27,11,971,3,2025-01-21,2025-01-21,3658.49,On-Time
+ORD-00050,2025-08-21,East,WH-Bhubaneswar,P010,Printer Paper,Stationery,CoreLink Distribution,4.8,Rail,113,106,110,37,920,11,2025-08-30,2025-08-30,1668.28,On-Time
+ORD-00051,2025-11-11,South,WH-Bengaluru,P002,Keyboard,Electronics,CoreLink Distribution,2.7,Road,113,112,32,19,1006,4,2025-11-17,2025-11-19,2298.66,Delayed
+ORD-00052,2025-08-31,West,WH-Ahmedabad,P009,Notebook Pack,Stationery,CoreLink Distribution,4.4,Road,35,35,151,60,1021,3,2025-09-06,2025-09-06,940.87,On-Time
+ORD-00053,2026-03-11,West,WH-Mumbai,P011,Ball Pen Pack,Stationery,BluePeak Traders,3.6,Rail,48,42,69,34,1514,9,2026-03-20,2026-03-20,715.67,On-Time
+ORD-00054,2025-05-19,West,WH-Ahmedabad,P005,LED Monitor,Electronics,FirstLine Products,4.1,Road,104,67,0,7,1021,2,2025-05-25,2025-05-25,1416.33,On-Time
+ORD-00055,2026-07-04,North,WH-Delhi,P017,Air Purifier,Appliances,Apex Supplies,4.0,Road,98,75,4,9,1002,6,2026-07-10,2026-07-10,1600.07,On-Time
+ORD-00056,2025-08-17,West,WH-Ahmedabad,P008,Storage Rack,Furniture,CoreLink Distribution,4.1,Road,18,18,20,7,1021,6,2025-08-23,2025-08-23,469.58,On-Time
+ORD-00057,2026-11-22,East,WH-Bhubaneswar,P007,Study Desk,Furniture,FirstLine Products,3.9,Road,129,120,32,8,920,5,2026-11-28,2026-11-28,3226.79,On-Time
+ORD-00058,2025-07-17,West,WH-Mumbai,P007,Study Desk,Furniture,CoreLink Distribution,4.0,Rail,138,128,6,5,1514,11,2025-07-26,2025-07-26,2410.85,On-Time
+ORD-00059,2025-10-16,West,WH-Mumbai,P005,LED Monitor,Electronics,CoreLink Distribution,3.5,Rail,90,85,9,6,1514,8,2025-10-25,2025-10-25,1316.93,On-Time
+ORD-00060,2025-06-06,East,WH-Kolkata,P008,Storage Rack,Furniture,Evergreen Imports,5.0,Road,51,47,11,8,971,7,2025-06-12,2025-06-12,1290.86,On-Time
+ORD-00061,2025-05-14,West,WH-Ahmedabad,P010,Printer Paper,Stationery,FirstLine Products,3.5,Courier,27,25,45,45,1021,5,2025-05-19,2025-05-19,842.38,On-Time
+ORD-00062,2026-08-27,West,WH-Mumbai,P005,LED Monitor,Electronics,BluePeak Traders,3.9,Rail,35,24,8,14,1514,6,2026-09-05,2026-09-09,428.48,Delayed
+ORD-00063,2026-07-21,North,WH-Delhi,P001,Wireless Mouse,Electronics,FirstLine Products,3.1,Road,119,73,14,25,1002,4,2026-07-27,2026-07-27,2185.34,On-Time
+ORD-00064,2026-06-13,South,WH-Bengaluru,P002,Keyboard,Electronics,CoreLink Distribution,3.3,Road,132,125,58,24,1006,4,2026-06-19,2026-06-19,3557.82,On-Time
+ORD-00065,2026-10-28,South,WH-Chennai,P011,Ball Pen Pack,Stationery,FirstLine Products,3.9,Road,118,84,48,50,1170,3,2026-11-03,2026-11-07,2058.09,Delayed
+ORD-00066,2025-11-14,East,WH-Kolkata,P019,Mixer Grinder,Appliances,CoreLink Distribution,4.4,Air,36,34,12,4,971,1,2025-11-17,2025-11-17,2347.35,On-Time
+ORD-00067,2026-11-09,East,WH-Kolkata,P018,Electric Kettle,Appliances,FirstLine Products,4.5,Road,67,47,0,10,971,3,2026-11-15,2026-11-17,1255.56,Delayed
+ORD-00068,2025-01-08,West,WH-Mumbai,P018,Electric Kettle,Appliances,Evergreen Imports,4.1,Road,69,66,54,15,1514,9,2025-01-14,2025-01-14,1709.47,On-Time
+ORD-00069,2025-04-06,West,WH-Ahmedabad,P015,Desk Lamp,Home & Living,BluePeak Traders,3.4,Air,92,84,31,21,1021,4,2025-04-09,2025-04-09,5027.68,On-Time
+ORD-00070,2025-05-31,West,WH-Mumbai,P010,Printer Paper,Stationery,Apex Supplies,3.9,Rail,89,86,111,38,1514,9,2025-06-09,2025-06-10,1271.2,Delayed
+ORD-00071,2026-06-16,South,WH-Bengaluru,P003,USB-C Cable,Electronics,Delta Wholesale,4.3,Road,9,8,37,12,1006,4,2026-06-22,2026-06-25,217.33,Delayed
+ORD-00072,2025-04-25,North,WH-Chandigarh,P014,Food Container Set,Home & Living,Apex Supplies,3.3,Road,18,17,39,20,1335,7,2025-05-01,2025-05-01,373.95,On-Time
+ORD-00073,2025-05-26,West,WH-Ahmedabad,P005,LED Monitor,Electronics,CoreLink Distribution,2.6,Road,132,124,35,9,1021,4,2025-06-01,2025-06-01,2644.21,On-Time
+ORD-00074,2025-06-17,North,WH-Delhi,P006,Office Chair,Furniture,CoreLink Distribution,4.7,Courier,102,76,6,12,1002,4,2025-06-22,2025-06-24,3361.76,Delayed
+ORD-00075,2026-02-10,East,WH-Bhubaneswar,P002,Keyboard,Electronics,FirstLine Products,4.1,Road,73,69,35,14,920,5,2026-02-16,2026-02-19,1577.2,Delayed
+ORD-00076,2025-10-23,East,WH-Bhubaneswar,P009,Notebook Pack,Stationery,Apex Supplies,4.0,Rail,21,19,88,25,920,6,2025-11-01,2025-11-01,252.68,On-Time
+ORD-00077,2025-10-02,West,WH-Ahmedabad,P002,Keyboard,Electronics,Delta Wholesale,4.3,Road,105,95,58,25,1021,4,2025-10-08,2025-10-08,2434.73,On-Time
+ORD-00078,2026-01-09,West,WH-Ahmedabad,P017,Air Purifier,Appliances,Evergreen Imports,4.1,Courier,29,28,11,4,1021,4,2026-01-14,2026-01-14,1147.62,On-Time
+ORD-00079,2026-06-03,West,WH-Ahmedabad,P015,Desk Lamp,Home & Living,Evergreen Imports,4.0,Courier,141,127,71,23,1021,6,2026-06-08,2026-06-09,4710.51,Delayed
+ORD-00080,2026-09-12,West,WH-Mumbai,P014,Food Container Set,Home & Living,CoreLink Distribution,4.1,Road,49,32,2,13,1514,4,2026-09-18,2026-09-18,819.36,On-Time
+ORD-00081,2025-06-10,West,WH-Mumbai,P013,Water Bottle,Home & Living,BluePeak Traders,3.9,Courier,20,19,54,19,1514,5,2025-06-15,2025-06-15,612.62,On-Time
+ORD-00082,2025-09-29,North,WH-Delhi,P012,Marker Set,Stationery,Apex Supplies,4.4,Road,125,118,29,24,1002,4,2025-10-05,2025-10-05,2860.15,On-Time
+ORD-00083,2025-10-20,South,WH-Bengaluru,P018,Electric Kettle,Appliances,FirstLine Products,3.5,Road,77,72,24,7,1006,4,2025-10-26,2025-10-28,2069.96,Delayed
+ORD-00084,2026-07-18,South,WH-Chennai,P002,Keyboard,Electronics,Apex Supplies,3.7,Road,8,4,19,21,1170,4,2026-07-24,2026-07-24,115.48,On-Time
+ORD-00085,2025-02-16,West,WH-Mumbai,P005,LED Monitor,Electronics,FirstLine Products,3.7,Road,13,9,19,7,1514,7,2025-02-22,2025-02-22,196.13,On-Time
+ORD-00086,2025-03-30,West,WH-Ahmedabad,P013,Water Bottle,Home & Living,Evergreen Imports,3.6,Road,77,48,13,21,1021,2,2025-04-05,2025-04-05,994.04,On-Time
+ORD-00087,2025-09-18,West,WH-Ahmedabad,P009,Notebook Pack,Stationery,Apex Supplies,4.1,Road,143,136,215,58,1021,4,2025-09-24,2025-09-24,4050.61,On-Time
+ORD-00088,2026-08-16,North,WH-Chandigarh,P005,LED Monitor,Electronics,Evergreen Imports,4.6,Rail,118,111,44,12,1335,8,2026-08-25,2026-08-25,1829.18,On-Time
+ORD-00089,2025-12-19,South,WH-Bengaluru,P019,Mixer Grinder,Appliances,Delta Wholesale,4.8,Rail,63,57,12,12,1006,9,2025-12-28,2025-12-29,755.34,Delayed
+ORD-00090,2026-01-29,West,WH-Ahmedabad,P019,Mixer Grinder,Appliances,BluePeak Traders,4.2,Road,111,101,29,8,1021,7,2026-02-04,2026-02-04,2240.19,On-Time
+ORD-00091,2025-01-17,North,WH-Delhi,P017,Air Purifier,Appliances,Apex Supplies,4.1,Road,108,101,33,9,1002,5,2025-01-23,2025-01-24,2638.12,Delayed
+ORD-00092,2025-02-06,West,WH-Mumbai,P015,Desk Lamp,Home & Living,FirstLine Products,3.4,Road,26,24,19,11,1514,6,2025-02-12,2025-02-12,624.65,On-Time
+ORD-00093,2025-09-27,South,WH-Bengaluru,P018,Electric Kettle,Appliances,BluePeak Traders,3.9,Rail,33,31,35,18,1006,6,2025-10-06,2025-10-07,450.46,Delayed
+ORD-00094,2025-10-12,West,WH-Mumbai,P002,Keyboard,Electronics,FirstLine Products,4.5,Road,8,8,98,30,1514,6,2025-10-18,2025-10-18,168.68,On-Time
+ORD-00095,2026-12-08,East,WH-Bhubaneswar,P011,Ball Pen Pack,Stationery,CoreLink Distribution,4.9,Courier,85,79,91,73,920,3,2026-12-13,2026-12-13,3074.53,On-Time
+ORD-00096,2026-06-08,East,WH-Bhubaneswar,P003,USB-C Cable,Electronics,Apex Supplies,3.3,Road,22,21,79,22,920,4,2026-06-14,2026-06-14,450.23,On-Time
+ORD-00097,2026-07-12,West,WH-Ahmedabad,P003,USB-C Cable,Electronics,Delta Wholesale,4.2,Road,19,18,16,16,1021,2,2026-07-18,2026-07-18,480.83,On-Time
+ORD-00098,2025-03-05,South,WH-Bengaluru,P008,Storage Rack,Furniture,CoreLink Distribution,4.4,Road,76,71,17,9,1006,7,2025-03-11,2025-03-14,2016.05,Delayed
+ORD-00099,2026-08-11,East,WH-Kolkata,P009,Notebook Pack,Stationery,Apex Supplies,5.0,Rail,125,118,206,56,971,8,2026-08-20,2026-08-20,1817.14,On-Time
+ORD-00100,2026-08-12,South,WH-Chennai,P009,Notebook Pack,Stationery,Evergreen Imports,3.5,Courier,120,114,149,50,1170,5,2026-08-17,2026-08-18,3623.6,Delayed
+ORD-00101,2026-09-27,East,WH-Bhubaneswar,P011,Ball Pen Pack,Stationery,Evergreen Imports,4.3,Courier,138,96,5,38,920,6,2026-10-02,2026-10-02,3994.05,On-Time
+ORD-00102,2025-11-10,East,WH-Bhubaneswar,P004,Bluetooth Speaker,Electronics,FirstLine Products,4.1,Road,26,24,126,45,920,4,2025-11-16,2025-11-16,571.59,On-Time
+ORD-00103,2025-05-27,North,WH-Delhi,P019,Mixer Grinder,Appliances,BluePeak Traders,5.0,Air,59,57,12,7,1002,2,2025-05-30,2025-05-30,4110.27,On-Time
+ORD-00104,2026-10-05,North,WH-Chandigarh,P009,Notebook Pack,Stationery,CoreLink Distribution,3.9,Road,39,39,181,53,1335,7,2026-10-11,2026-10-11,1097.87,On-Time
+ORD-00105,2026-06-16,South,WH-Bengaluru,P012,Marker Set,Stationery,FirstLine Products,5.0,Road,54,51,50,31,1006,4,2026-06-22,2026-06-24,1444.66,Delayed
+ORD-00106,2025-07-05,South,WH-Bengaluru,P019,Mixer Grinder,Appliances,CoreLink Distribution,3.6,Air,129,122,12,6,1006,3,2025-07-08,2025-07-08,8023.45,On-Time
+ORD-00107,2026-01-10,East,WH-Bhubaneswar,P014,Food Container Set,Home & Living,BluePeak Traders,4.6,Road,41,39,37,16,920,4,2026-01-16,2026-01-16,974.18,On-Time
+ORD-00108,2025-01-28,East,WH-Bhubaneswar,P017,Air Purifier,Appliances,CoreLink Distribution,4.9,Rail,70,56,4,5,920,5,2025-02-06,2025-02-06,829.06,On-Time
+ORD-00109,2026-08-28,West,WH-Ahmedabad,P014,Food Container Set,Home & Living,BluePeak Traders,3.2,Rail,14,10,0,23,1021,5,2026-09-06,2026-09-06,148.74,On-Time
+ORD-00110,2025-06-05,East,WH-Kolkata,P017,Air Purifier,Appliances,Delta Wholesale,3.6,Road,115,75,5,9,971,5,2025-06-11,2025-06-14,1624.67,Delayed
+ORD-00111,2025-02-28,North,WH-Chandigarh,P005,LED Monitor,Electronics,Evergreen Imports,2.6,Rail,73,68,16,5,1335,8,2025-03-09,2025-03-09,885.67,On-Time
+ORD-00112,2025-06-27,South,WH-Chennai,P007,Study Desk,Furniture,CoreLink Distribution,4.4,Road,42,42,22,6,1170,3,2025-07-03,2025-07-03,1217.63,On-Time
+ORD-00113,2026-05-10,North,WH-Chandigarh,P006,Office Chair,Furniture,Evergreen Imports,5.0,Courier,90,57,0,5,1335,4,2026-05-15,2026-05-15,2655.39,On-Time
+ORD-00114,2025-01-01,East,WH-Bhubaneswar,P008,Storage Rack,Furniture,Apex Supplies,3.4,Road,35,23,4,9,920,5,2025-01-07,2025-01-07,695.47,On-Time
+ORD-00115,2026-08-12,West,WH-Mumbai,P009,Notebook Pack,Stationery,Evergreen Imports,3.9,Courier,72,66,124,58,1514,5,2026-08-17,2026-08-19,2446.01,Delayed
+ORD-00116,2026-10-17,West,WH-Mumbai,P007,Study Desk,Furniture,Apex Supplies,4.6,Road,69,65,6,6,1514,8,2026-10-23,2026-10-23,1603.21,On-Time
+ORD-00117,2025-01-03,North,WH-Delhi,P003,USB-C Cable,Electronics,FirstLine Products,3.4,Courier,89,81,47,17,1002,5,2025-01-08,2025-01-08,3266.41,On-Time
+ORD-00118,2026-05-13,South,WH-Chennai,P006,Office Chair,Furniture,FirstLine Products,4.8,Courier,112,106,22,8,1170,1,2026-05-18,2026-05-18,4075.02,On-Time
+ORD-00119,2026-07-18,North,WH-Chandigarh,P004,Bluetooth Speaker,Electronics,Evergreen Imports,4.9,Road,31,29,34,34,1335,4,2026-07-24,2026-07-27,839.89,Delayed
+ORD-00120,2025-02-08,East,WH-Kolkata,P012,Marker Set,Stationery,BluePeak Traders,4.0,Road,145,140,62,21,971,7,2025-02-14,2025-02-14,3038.63,On-Time
+ORD-00121,2025-04-28,East,WH-Kolkata,P013,Water Bottle,Home & Living,FirstLine Products,3.4,Rail,25,23,136,39,971,7,2025-05-07,2025-05-09,420.28,Delayed
+ORD-00122,2025-02-19,East,WH-Kolkata,P005,LED Monitor,Electronics,Delta Wholesale,3.4,Air,23,21,9,8,971,1,2025-02-22,2025-02-22,1285.36,On-Time
+ORD-00123,2026-03-08,West,WH-Mumbai,P017,Air Purifier,Appliances,FirstLine Products,3.2,Road,41,38,34,9,1514,3,2026-03-14,2026-03-14,956.93,On-Time
+ORD-00124,2026-10-20,West,WH-Mumbai,P007,Study Desk,Furniture,Evergreen Imports,3.7,Road,71,66,6,4,1514,6,2026-10-26,2026-10-26,1557.92,On-Time
+ORD-00125,2025-12-19,West,WH-Mumbai,P014,Food Container Set,Home & Living,Delta Wholesale,3.9,Rail,135,88,7,20,1514,10,2025-12-28,2025-12-28,1152.9,On-Time
+ORD-00126,2025-03-08,East,WH-Bhubaneswar,P006,Office Chair,Furniture,BluePeak Traders,5.0,Courier,48,45,21,6,920,5,2025-03-13,2025-03-14,1858.03,Delayed
+ORD-00127,2026-04-22,North,WH-Chandigarh,P004,Bluetooth Speaker,Electronics,Evergreen Imports,3.8,Road,35,33,54,34,1335,8,2026-04-28,2026-04-28,903.09,On-Time
+ORD-00128,2026-09-19,West,WH-Ahmedabad,P013,Water Bottle,Home & Living,Delta Wholesale,4.7,Road,108,98,83,22,1021,5,2026-09-25,2026-09-25,2072.86,On-Time
+ORD-00129,2026-07-04,West,WH-Mumbai,P016,Cotton Towel Set,Home & Living,Delta Wholesale,3.3,Road,146,139,32,13,1514,2,2026-07-10,2026-07-10,3518.17,On-Time
+ORD-00130,2025-11-07,West,WH-Ahmedabad,P004,Bluetooth Speaker,Electronics,BluePeak Traders,4.3,Courier,10,7,21,22,1021,3,2025-11-12,2025-11-15,237.42,Delayed
+ORD-00131,2026-04-07,West,WH-Mumbai,P010,Printer Paper,Stationery,FirstLine Products,3.7,Air,138,132,79,22,1514,1,2026-04-10,2026-04-13,8844.39,Delayed
+ORD-00132,2025-04-05,West,WH-Ahmedabad,P001,Wireless Mouse,Electronics,Delta Wholesale,4.2,Road,18,16,53,18,1021,3,2025-04-11,2025-04-11,404.4,On-Time
+ORD-00133,2026-10-15,North,WH-Delhi,P012,Marker Set,Stationery,Delta Wholesale,4.3,Road,35,24,19,28,1002,3,2026-10-21,2026-10-21,653.23,On-Time
+ORD-00134,2025-12-11,North,WH-Delhi,P005,LED Monitor,Electronics,CoreLink Distribution,4.5,Road,134,128,23,6,1002,4,2025-12-17,2025-12-17,3537.35,On-Time
+ORD-00135,2025-04-11,East,WH-Bhubaneswar,P007,Study Desk,Furniture,Apex Supplies,4.4,Rail,107,103,19,6,920,8,2025-04-20,2025-04-21,1638.43,Delayed
+ORD-00136,2025-04-02,East,WH-Kolkata,P007,Study Desk,Furniture,CoreLink Distribution,3.8,Courier,18,17,36,9,971,2,2025-04-07,2025-04-07,792.66,On-Time
+ORD-00137,2025-03-06,East,WH-Kolkata,P007,Study Desk,Furniture,Evergreen Imports,4.0,Courier,17,17,25,7,971,2,2025-03-11,2025-03-11,698.9,On-Time
+ORD-00138,2026-07-18,West,WH-Mumbai,P004,Bluetooth Speaker,Electronics,BluePeak Traders,3.4,Courier,116,107,41,37,1514,6,2026-07-23,2026-07-23,3860.77,On-Time
+ORD-00139,2025-10-11,West,WH-Ahmedabad,P008,Storage Rack,Furniture,Evergreen Imports,3.6,Rail,38,35,21,12,1021,8,2025-10-20,2025-10-20,602.92,On-Time
+ORD-00140,2025-07-19,South,WH-Chennai,P008,Storage Rack,Furniture,Evergreen Imports,4.7,Road,91,68,0,15,1170,3,2025-07-25,2025-07-25,1566.53,On-Time
+ORD-00141,2026-07-17,West,WH-Mumbai,P019,Mixer Grinder,Appliances,Delta Wholesale,3.9,Road,9,8,29,8,1514,3,2026-07-23,2026-07-23,233.27,On-Time
+ORD-00142,2026-04-08,West,WH-Ahmedabad,P009,Notebook Pack,Stationery,BluePeak Traders,4.3,Road,53,51,125,60,1021,4,2026-04-14,2026-04-16,1196.28,Delayed
+ORD-00143,2026-01-09,North,WH-Delhi,P008,Storage Rack,Furniture,BluePeak Traders,4.2,Air,17,15,31,9,1002,1,2026-01-12,2026-01-12,1163.24,On-Time
+ORD-00144,2025-05-04,North,WH-Delhi,P008,Storage Rack,Furniture,CoreLink Distribution,4.0,Rail,118,107,29,10,1002,8,2025-05-13,2025-05-17,1834.53,Delayed
+ORD-00145,2025-08-21,South,WH-Chennai,P017,Air Purifier,Appliances,Delta Wholesale,4.9,Courier,22,22,12,7,1170,4,2025-08-26,2025-08-26,703.53,On-Time
+ORD-00146,2026-06-18,South,WH-Bengaluru,P011,Ball Pen Pack,Stationery,Apex Supplies,4.3,Rail,96,63,12,58,1006,7,2026-06-27,2026-06-27,1092.69,On-Time
+ORD-00147,2025-12-19,East,WH-Kolkata,P005,LED Monitor,Electronics,Evergreen Imports,4.1,Road,7,7,18,10,971,6,2025-12-25,2025-12-25,160.45,On-Time
+ORD-00148,2025-09-18,East,WH-Bhubaneswar,P001,Wireless Mouse,Electronics,Delta Wholesale,4.3,Road,7,6,3,18,920,3,2025-09-24,2025-09-24,173.13,On-Time
+ORD-00149,2025-04-22,East,WH-Kolkata,P002,Keyboard,Electronics,Apex Supplies,3.4,Air,17,17,35,22,971,1,2025-04-25,2025-04-25,1072.57,On-Time
+ORD-00150,2025-05-12,West,WH-Mumbai,P004,Bluetooth Speaker,Electronics,Evergreen Imports,3.8,Road,24,18,23,29,1514,4,2025-05-18,2025-05-18,436.47,On-Time
+ORD-00151,2025-12-02,West,WH-Mumbai,P014,Food Container Set,Home & Living,CoreLink Distribution,4.9,Road,59,46,3,31,1514,7,2025-12-08,2025-12-08,1078.95,On-Time
+ORD-00152,2026-06-26,East,WH-Kolkata,P013,Water Bottle,Home & Living,Delta Wholesale,3.5,Road,62,58,99,48,971,4,2026-07-02,2026-07-02,1286.03,On-Time
+ORD-00153,2025-04-28,North,WH-Delhi,P015,Desk Lamp,Home & Living,CoreLink Distribution,3.5,Road,49,46,16,8,1002,6,2025-05-04,2025-05-08,1297.01,Delayed
+ORD-00154,2026-05-20,East,WH-Bhubaneswar,P016,Cotton Towel Set,Home & Living,Evergreen Imports,4.9,Rail,65,63,49,19,920,11,2026-05-29,2026-05-29,1216.4,On-Time
+ORD-00155,2025-10-29,West,WH-Mumbai,P010,Printer Paper,Stationery,CoreLink Distribution,2.5,Air,73,70,63,48,1514,1,2025-11-01,2025-11-01,3809.69,On-Time
+ORD-00156,2025-11-09,East,WH-Bhubaneswar,P003,USB-C Cable,Electronics,Apex Supplies,3.7,Rail,104,100,40,13,920,8,2025-11-18,2025-11-18,1948.29,On-Time
+ORD-00157,2025-12-08,North,WH-Chandigarh,P010,Printer Paper,Stationery,FirstLine Products,3.6,Road,139,127,182,54,1335,7,2025-12-14,2025-12-14,3618.64,On-Time
+ORD-00158,2026-08-19,North,WH-Delhi,P004,Bluetooth Speaker,Electronics,CoreLink Distribution,3.4,Road,86,83,106,45,1002,2,2026-08-25,2026-08-27,1733.37,Delayed
+ORD-00159,2026-03-02,East,WH-Bhubaneswar,P015,Desk Lamp,Home & Living,Evergreen Imports,3.6,Courier,124,117,56,21,920,4,2026-03-07,2026-03-07,4587.07,On-Time
+ORD-00160,2026-03-21,South,WH-Chennai,P012,Marker Set,Stationery,Apex Supplies,2.7,Road,121,113,70,18,1170,6,2026-03-27,2026-03-28,2819.22,Delayed
+ORD-00161,2026-07-31,East,WH-Bhubaneswar,P006,Office Chair,Furniture,BluePeak Traders,5.0,Courier,78,46,4,8,920,3,2026-08-05,2026-08-05,2039.6,On-Time
+ORD-00162,2026-07-25,East,WH-Bhubaneswar,P015,Desk Lamp,Home & Living,FirstLine Products,3.6,Road,142,135,31,10,920,7,2026-07-31,2026-07-31,3156.11,On-Time
+ORD-00163,2026-01-16,West,WH-Ahmedabad,P020,Extension Board,Electronics,Delta Wholesale,3.5,Road,62,58,62,28,1021,2,2026-01-22,2026-01-22,1633.54,On-Time
+ORD-00164,2025-11-03,South,WH-Chennai,P018,Electric Kettle,Appliances,CoreLink Distribution,4.8,Road,15,10,11,14,1170,5,2025-11-09,2025-11-09,273.4,On-Time
+ORD-00165,2026-07-08,South,WH-Bengaluru,P014,Food Container Set,Home & Living,BluePeak Traders,3.8,Road,64,59,69,31,1006,4,2026-07-14,2026-07-14,1667.48,On-Time
+ORD-00166,2026-01-01,East,WH-Kolkata,P005,LED Monitor,Electronics,Delta Wholesale,4.2,Road,23,14,11,13,971,4,2026-01-07,2026-01-07,402.82,On-Time
+ORD-00167,2026-07-25,South,WH-Bengaluru,P006,Office Chair,Furniture,BluePeak Traders,4.3,Road,132,128,24,8,1006,4,2026-07-31,2026-07-31,3715.22,On-Time
+ORD-00168,2026-03-10,South,WH-Chennai,P020,Extension Board,Electronics,FirstLine Products,4.7,Road,138,131,59,30,1170,4,2026-03-16,2026-03-16,3199.6,On-Time
+ORD-00169,2025-06-05,West,WH-Ahmedabad,P016,Cotton Towel Set,Home & Living,Evergreen Imports,4.8,Rail,38,36,50,18,1021,10,2025-06-14,2025-06-14,643.29,On-Time
+ORD-00170,2025-09-29,South,WH-Chennai,P003,USB-C Cable,Electronics,Apex Supplies,3.4,Rail,70,70,39,10,1170,8,2025-10-08,2025-10-12,891.52,Delayed
+ORD-00171,2025-05-23,North,WH-Delhi,P004,Bluetooth Speaker,Electronics,BluePeak Traders,4.4,Rail,25,24,56,22,1002,10,2025-06-01,2025-06-01,349.32,On-Time
+ORD-00172,2026-07-04,West,WH-Mumbai,P002,Keyboard,Electronics,FirstLine Products,3.5,Courier,146,138,61,17,1514,3,2026-07-09,2026-07-09,6027.67,On-Time
+ORD-00173,2025-03-24,West,WH-Mumbai,P016,Cotton Towel Set,Home & Living,Apex Supplies,3.7,Rail,114,85,2,28,1514,9,2025-04-02,2025-04-02,1535.32,On-Time
+ORD-00174,2025-10-13,North,WH-Chandigarh,P004,Bluetooth Speaker,Electronics,Apex Supplies,3.4,Rail,13,13,51,20,1335,7,2025-10-22,2025-10-23,171.84,Delayed
+ORD-00175,2026-09-29,West,WH-Ahmedabad,P002,Keyboard,Electronics,Apex Supplies,3.1,Air,114,107,54,22,1021,1,2026-10-02,2026-10-02,7760.02,On-Time
+ORD-00176,2026-11-15,East,WH-Kolkata,P005,LED Monitor,Electronics,Delta Wholesale,3.9,Courier,141,137,16,8,971,1,2026-11-20,2026-11-20,4981.12,On-Time
+ORD-00177,2026-05-20,North,WH-Delhi,P019,Mixer Grinder,Appliances,FirstLine Products,3.0,Air,136,92,6,10,1002,2,2026-05-23,2026-05-27,5555.48,Delayed
+ORD-00178,2026-07-27,South,WH-Bengaluru,P018,Electric Kettle,Appliances,Apex Supplies,3.2,Road,16,14,25,12,1006,1,2026-08-02,2026-08-02,359.19,On-Time
+ORD-00179,2026-11-20,South,WH-Bengaluru,P013,Water Bottle,Home & Living,Delta Wholesale,3.2,Road,145,133,42,25,1006,1,2026-11-26,2026-11-26,3124.07,On-Time
+ORD-00180,2026-07-07,North,WH-Delhi,P009,Notebook Pack,Stationery,Evergreen Imports,4.6,Road,21,15,20,48,1002,5,2026-07-13,2026-07-13,460.07,On-Time
+ORD-00181,2025-06-17,North,WH-Chandigarh,P013,Water Bottle,Home & Living,Apex Supplies,3.4,Rail,112,102,75,36,1335,10,2025-06-26,2025-06-26,1778.99,On-Time
+ORD-00182,2025-06-23,West,WH-Mumbai,P008,Storage Rack,Furniture,Apex Supplies,2.8,Road,91,85,19,11,1514,3,2025-06-29,2025-06-29,1824.7,On-Time
+ORD-00183,2025-11-28,South,WH-Bengaluru,P017,Air Purifier,Appliances,Apex Supplies,4.7,Road,126,117,14,5,1006,7,2025-12-04,2025-12-06,2975.01,Delayed
+ORD-00184,2026-07-05,South,WH-Chennai,P009,Notebook Pack,Stationery,Apex Supplies,4.1,Rail,32,30,83,27,1170,10,2026-07-14,2026-07-18,516.6,Delayed
+ORD-00185,2025-11-07,East,WH-Bhubaneswar,P003,USB-C Cable,Electronics,CoreLink Distribution,3.9,Road,49,45,84,22,920,7,2025-11-13,2025-11-13,1137.19,On-Time
+ORD-00186,2026-01-10,West,WH-Ahmedabad,P003,USB-C Cable,Electronics,Evergreen Imports,4.3,Road,77,71,37,12,1021,5,2026-01-16,2026-01-18,2082.72,Delayed
+ORD-00187,2025-04-28,South,WH-Bengaluru,P011,Ball Pen Pack,Stationery,BluePeak Traders,3.9,Road,104,99,151,62,1006,3,2025-05-04,2025-05-06,2277.04,Delayed
+ORD-00188,2026-02-23,North,WH-Delhi,P010,Printer Paper,Stationery,Delta Wholesale,4.1,Courier,130,126,48,30,1002,7,2026-02-28,2026-02-28,5247.98,On-Time
+ORD-00189,2026-01-11,North,WH-Delhi,P013,Water Bottle,Home & Living,BluePeak Traders,3.2,Road,92,89,74,20,1002,2,2026-01-17,2026-01-17,1971.03,On-Time
+ORD-00190,2025-05-05,South,WH-Bengaluru,P005,LED Monitor,Electronics,BluePeak Traders,4.1,Road,41,39,36,14,1006,5,2025-05-11,2025-05-11,994.73,On-Time
+ORD-00191,2025-03-09,North,WH-Delhi,P013,Water Bottle,Home & Living,FirstLine Products,4.6,Road,73,71,33,30,1002,5,2025-03-15,2025-03-16,1974.57,Delayed
+ORD-00192,2026-06-17,North,WH-Delhi,P014,Food Container Set,Home & Living,Delta Wholesale,3.4,Rail,48,46,67,22,1002,8,2026-06-26,2026-06-26,735.77,On-Time
+ORD-00193,2025-04-14,South,WH-Chennai,P003,USB-C Cable,Electronics,Delta Wholesale,3.2,Road,23,22,38,12,1170,9,2025-04-20,2025-04-20,636.56,On-Time
+ORD-00194,2025-09-03,West,WH-Mumbai,P013,Water Bottle,Home & Living,Delta Wholesale,4.0,Courier,143,90,4,45,1514,4,2025-09-08,2025-09-08,4105.31,On-Time
+ORD-00195,2026-08-10,East,WH-Bhubaneswar,P004,Bluetooth Speaker,Electronics,FirstLine Products,3.8,Road,147,138,63,30,920,7,2026-08-16,2026-08-17,3753.7,Delayed
+ORD-00196,2025-12-03,West,WH-Ahmedabad,P009,Notebook Pack,Stationery,Delta Wholesale,4.4,Road,117,112,95,57,1021,6,2025-12-09,2025-12-11,2304.12,Delayed
+ORD-00197,2025-10-04,West,WH-Ahmedabad,P010,Printer Paper,Stationery,FirstLine Products,3.8,Courier,39,36,56,49,1021,3,2025-10-09,2025-10-09,1194.32,On-Time
+ORD-00198,2025-05-08,North,WH-Chandigarh,P005,LED Monitor,Electronics,Delta Wholesale,4.5,Road,131,86,3,5,1335,4,2025-05-14,2025-05-14,1798.34,On-Time
+ORD-00199,2025-07-07,South,WH-Bengaluru,P003,USB-C Cable,Electronics,FirstLine Products,4.2,Courier,38,37,60,20,1006,2,2025-07-12,2025-07-13,1289.15,Delayed
+ORD-00200,2025-01-13,South,WH-Bengaluru,P002,Keyboard,Electronics,BluePeak Traders,3.6,Road,115,109,38,15,1006,4,2025-01-19,2025-01-19,2755.44,On-Time
+ORD-00201,2026-03-13,West,WH-Mumbai,P009,Notebook Pack,Stationery,FirstLine Products,4.1,Rail,17,16,146,45,1514,2,2026-03-22,2026-03-22,264.48,On-Time
+ORD-00202,2025-06-27,North,WH-Chandigarh,P018,Electric Kettle,Appliances,FirstLine Products,4.9,Road,114,109,23,10,1335,4,2025-07-03,2025-07-03,3221.44,On-Time
+ORD-00203,2026-07-15,West,WH-Mumbai,P011,Ball Pen Pack,Stationery,Apex Supplies,3.4,Road,83,78,240,60,1514,6,2026-07-21,2026-07-21,2228.44,On-Time
+ORD-00204,2025-06-06,North,WH-Delhi,P012,Marker Set,Stationery,Apex Supplies,4.6,Road,143,138,64,39,1002,6,2025-06-12,2025-06-14,4163.36,Delayed
+ORD-00205,2026-11-22,South,WH-Bengaluru,P016,Cotton Towel Set,Home & Living,Delta Wholesale,3.7,Rail,149,137,26,10,1006,7,2026-12-01,2026-12-03,1835.37,Delayed
+ORD-00206,2026-03-07,South,WH-Chennai,P017,Air Purifier,Appliances,Delta Wholesale,4.1,Air,29,29,8,8,1170,1,2026-03-10,2026-03-10,2162.49,On-Time
+ORD-00207,2025-08-15,South,WH-Chennai,P003,USB-C Cable,Electronics,BluePeak Traders,4.2,Road,109,101,70,19,1170,5,2025-08-21,2025-08-21,2625.05,On-Time
+ORD-00208,2026-09-13,South,WH-Bengaluru,P001,Wireless Mouse,Electronics,Delta Wholesale,4.4,Road,91,87,108,30,1006,7,2026-09-19,2026-09-19,2250.72,On-Time
+ORD-00209,2026-06-17,South,WH-Bengaluru,P001,Wireless Mouse,Electronics,Delta Wholesale,3.7,Road,17,15,117,34,1006,5,2026-06-23,2026-06-23,426.39,On-Time
+ORD-00210,2025-05-18,West,WH-Mumbai,P004,Bluetooth Speaker,Electronics,FirstLine Products,3.9,Rail,135,127,101,34,1514,7,2025-05-27,2025-05-30,2016.33,Delayed
+ORD-00211,2025-04-14,East,WH-Bhubaneswar,P016,Cotton Towel Set,Home & Living,Apex Supplies,3.3,Road,96,90,26,21,920,2,2025-04-20,2025-04-20,2319.28,On-Time
+ORD-00212,2026-06-03,South,WH-Chennai,P001,Wireless Mouse,Electronics,BluePeak Traders,4.1,Rail,61,41,15,29,1170,9,2026-06-12,2026-06-12,638.85,On-Time
+ORD-00213,2025-08-02,West,WH-Mumbai,P008,Storage Rack,Furniture,Evergreen Imports,5.0,Courier,63,41,2,8,1514,2,2025-08-07,2025-08-07,1747.01,On-Time
+ORD-00214,2026-08-31,East,WH-Bhubaneswar,P009,Notebook Pack,Stationery,Evergreen Imports,3.7,Road,79,60,31,39,920,3,2026-09-06,2026-09-06,1662.46,On-Time
+ORD-00215,2026-04-06,West,WH-Mumbai,P019,Mixer Grinder,Appliances,CoreLink Distribution,3.5,Rail,108,104,14,7,1514,10,2026-04-15,2026-04-15,1356.54,On-Time
+ORD-00216,2025-01-05,East,WH-Bhubaneswar,P017,Air Purifier,Appliances,BluePeak Traders,4.3,Road,88,83,8,6,920,5,2025-01-11,2025-01-11,2194.91,On-Time
+ORD-00217,2026-07-28,East,WH-Kolkata,P006,Office Chair,Furniture,FirstLine Products,3.9,Road,90,84,13,5,971,2,2026-08-03,2026-08-03,2520.11,On-Time
+ORD-00218,2026-10-30,West,WH-Mumbai,P018,Electric Kettle,Appliances,CoreLink Distribution,3.9,Road,74,69,15,15,1514,5,2026-11-05,2026-11-05,1548.16,On-Time
+ORD-00219,2025-06-03,South,WH-Bengaluru,P019,Mixer Grinder,Appliances,FirstLine Products,4.0,Courier,138,128,11,7,1006,4,2025-06-08,2025-06-09,4303.03,Delayed
+ORD-00220,2026-03-03,South,WH-Bengaluru,P004,Bluetooth Speaker,Electronics,FirstLine Products,4.0,Air,43,40,83,36,1006,1,2026-03-06,2026-03-06,2387.77,On-Time
+ORD-00221,2025-06-19,West,WH-Ahmedabad,P011,Ball Pen Pack,Stationery,Evergreen Imports,4.0,Road,108,100,54,31,1021,4,2025-06-25,2025-06-25,2682.05,On-Time
+ORD-00222,2025-05-09,North,WH-Delhi,P002,Keyboard,Electronics,CoreLink Distribution,4.6,Rail,93,88,66,20,1002,5,2025-05-18,2025-05-19,1275.68,Delayed
+ORD-00223,2025-04-24,East,WH-Kolkata,P018,Electric Kettle,Appliances,Delta Wholesale,4.0,Road,5,4,25,16,971,2,2025-04-30,2025-04-30,86.51,On-Time
+ORD-00224,2026-08-03,North,WH-Chandigarh,P013,Water Bottle,Home & Living,Apex Supplies,3.4,Air,143,136,98,38,1335,2,2026-08-06,2026-08-08,10255.48,Delayed
+ORD-00225,2025-03-25,South,WH-Bengaluru,P004,Bluetooth Speaker,Electronics,BluePeak Traders,3.1,Road,147,141,115,37,1006,6,2025-03-31,2025-03-31,3635.83,On-Time
+ORD-00226,2026-02-25,South,WH-Bengaluru,P015,Desk Lamp,Home & Living,CoreLink Distribution,4.4,Road,133,122,23,10,1006,6,2026-03-03,2026-03-03,3366.95,On-Time
+ORD-00227,2026-08-04,South,WH-Chennai,P020,Extension Board,Electronics,Evergreen Imports,3.7,Rail,99,93,61,32,1170,7,2026-08-13,2026-08-13,1255.81,On-Time
+ORD-00228,2026-01-19,North,WH-Delhi,P020,Extension Board,Electronics,CoreLink Distribution,4.5,Road,90,80,67,26,1002,8,2026-01-25,2026-01-26,1993.93,Delayed
+ORD-00229,2025-04-22,South,WH-Bengaluru,P005,LED Monitor,Electronics,Apex Supplies,3.1,Rail,130,116,35,10,1006,10,2025-05-01,2025-05-01,1481.41,On-Time
+ORD-00230,2026-06-05,East,WH-Bhubaneswar,P002,Keyboard,Electronics,FirstLine Products,3.5,Rail,143,136,85,23,920,9,2026-06-14,2026-06-15,1896.97,Delayed
+ORD-00231,2025-03-22,South,WH-Chennai,P019,Mixer Grinder,Appliances,Delta Wholesale,3.4,Air,131,102,1,11,1170,1,2025-03-25,2025-03-25,7660.96,On-Time
+ORD-00232,2025-06-24,West,WH-Mumbai,P017,Air Purifier,Appliances,Delta Wholesale,3.9,Road,113,75,0,9,1514,6,2025-06-30,2025-06-30,2100.34,On-Time
+ORD-00233,2026-11-05,North,WH-Chandigarh,P001,Wireless Mouse,Electronics,FirstLine Products,2.9,Road,136,128,48,23,1335,5,2026-11-11,2026-11-11,3885.57,On-Time
+ORD-00234,2026-07-09,East,WH-Kolkata,P012,Marker Set,Stationery,CoreLink Distribution,4.4,Road,93,89,94,34,971,5,2026-07-15,2026-07-16,2122.76,Delayed
+ORD-00235,2025-06-28,East,WH-Kolkata,P018,Electric Kettle,Appliances,CoreLink Distribution,3.2,Road,76,54,11,18,971,7,2025-07-04,2025-07-04,1557.96,On-Time
+ORD-00236,2025-02-19,South,WH-Bengaluru,P001,Wireless Mouse,Electronics,FirstLine Products,4.0,Road,116,76,18,26,1006,5,2025-02-25,2025-02-26,2030.83,Delayed
+ORD-00237,2026-04-22,North,WH-Delhi,P019,Mixer Grinder,Appliances,FirstLine Products,3.9,Courier,33,29,17,11,1002,4,2026-04-27,2026-04-30,996.55,Delayed
+ORD-00238,2025-03-23,East,WH-Bhubaneswar,P009,Notebook Pack,Stationery,Evergreen Imports,5.0,Rail,75,51,9,27,920,9,2025-04-01,2025-04-01,725.05,On-Time
+ORD-00239,2025-01-20,East,WH-Kolkata,P015,Desk Lamp,Home & Living,FirstLine Products,4.6,Rail,45,30,18,19,971,10,2025-01-29,2025-01-29,459.35,On-Time
+ORD-00240,2026-03-28,South,WH-Bengaluru,P002,Keyboard,Electronics,Evergreen Imports,4.2,Rail,69,62,52,23,1006,7,2026-04-06,2026-04-06,1023.42,On-Time
+ORD-00241,2025-10-28,East,WH-Bhubaneswar,P001,Wireless Mouse,Electronics,Apex Supplies,3.5,Courier,72,68,48,24,920,5,2025-11-02,2025-11-02,3113.78,On-Time
+ORD-00242,2026-01-05,North,WH-Chandigarh,P017,Air Purifier,Appliances,BluePeak Traders,3.1,Road,31,27,20,8,1335,5,2026-01-11,2026-01-11,560.39,On-Time
+ORD-00243,2025-02-10,East,WH-Kolkata,P011,Ball Pen Pack,Stationery,Apex Supplies,3.5,Rail,43,39,244,78,971,6,2025-02-19,2025-02-19,533.88,On-Time
+ORD-00244,2026-06-12,South,WH-Chennai,P001,Wireless Mouse,Electronics,CoreLink Distribution,4.4,Air,86,79,81,33,1170,2,2026-06-15,2026-06-15,5224.76,On-Time
+ORD-00245,2026-05-09,West,WH-Ahmedabad,P014,Food Container Set,Home & Living,CoreLink Distribution,4.4,Road,77,74,38,17,1021,5,2026-05-15,2026-05-16,1832.46,Delayed
+ORD-00246,2026-11-11,East,WH-Kolkata,P006,Office Chair,Furniture,BluePeak Traders,3.0,Air,118,115,14,8,971,1,2026-11-14,2026-11-14,7241.6,On-Time
+ORD-00247,2025-03-29,South,WH-Chennai,P011,Ball Pen Pack,Stationery,FirstLine Products,3.9,Rail,72,69,206,57,1170,7,2025-04-07,2025-04-09,895.02,Delayed
+ORD-00248,2025-01-21,South,WH-Chennai,P010,Printer Paper,Stationery,Delta Wholesale,3.5,Road,113,109,82,39,1170,3,2025-01-27,2025-01-27,2705.52,On-Time
+ORD-00249,2025-11-07,South,WH-Chennai,P020,Extension Board,Electronics,Apex Supplies,3.6,Road,50,47,35,16,1170,3,2025-11-13,2025-11-13,1332.65,On-Time
+ORD-00250,2026-03-01,North,WH-Delhi,P003,USB-C Cable,Electronics,FirstLine Products,3.4,Road,122,111,41,12,1002,1,2026-03-07,2026-03-07,2624.83,On-Time
+ORD-00251,2026-01-07,South,WH-Chennai,P013,Water Bottle,Home & Living,FirstLine Products,4.5,Road,116,112,44,40,1170,6,2026-01-13,2026-01-13,2377.66,On-Time
+ORD-00252,2026-05-14,North,WH-Delhi,P011,Ball Pen Pack,Stationery,BluePeak Traders,4.3,Road,126,121,114,39,1002,3,2026-05-20,2026-05-20,2977.28,On-Time
+ORD-00253,2026-05-24,North,WH-Delhi,P008,Storage Rack,Furniture,CoreLink Distribution,3.9,Road,141,93,0,5,1002,7,2026-05-30,2026-05-30,2420.94,On-Time
+ORD-00254,2025-01-17,North,WH-Delhi,P007,Study Desk,Furniture,BluePeak Traders,4.7,Rail,75,48,4,7,1002,9,2025-01-26,2025-01-28,823.51,Delayed
+ORD-00255,2026-01-15,South,WH-Chennai,P011,Ball Pen Pack,Stationery,BluePeak Traders,4.8,Road,148,92,53,54,1170,4,2026-01-21,2026-01-21,2565.67,On-Time
+ORD-00256,2026-06-26,West,WH-Mumbai,P011,Ball Pen Pack,Stationery,Evergreen Imports,2.8,Road,61,55,145,69,1514,6,2026-07-02,2026-07-05,1151.07,Delayed
+ORD-00257,2025-11-29,East,WH-Kolkata,P018,Electric Kettle,Appliances,BluePeak Traders,3.7,Courier,49,47,14,12,971,3,2025-12-04,2025-12-04,2144.32,On-Time
+ORD-00258,2026-07-26,East,WH-Kolkata,P004,Bluetooth Speaker,Electronics,CoreLink Distribution,3.4,Road,120,111,94,30,971,6,2026-08-01,2026-08-01,2365.35,On-Time
+ORD-00259,2025-05-16,West,WH-Mumbai,P015,Desk Lamp,Home & Living,Apex Supplies,4.0,Air,62,57,47,12,1514,1,2025-05-19,2025-05-19,3888.23,On-Time
+ORD-00260,2026-03-18,West,WH-Mumbai,P009,Notebook Pack,Stationery,Delta Wholesale,4.6,Air,149,141,130,40,1514,2,2026-03-21,2026-03-22,8488.87,Delayed
+ORD-00261,2025-02-09,South,WH-Chennai,P016,Cotton Towel Set,Home & Living,CoreLink Distribution,4.8,Road,134,96,9,21,1170,3,2025-02-15,2025-02-16,2497.09,Delayed
+ORD-00262,2025-08-27,West,WH-Ahmedabad,P006,Office Chair,Furniture,Apex Supplies,3.3,Road,65,59,12,4,1021,6,2025-09-02,2025-09-03,1232.79,Delayed
+ORD-00263,2025-12-06,West,WH-Mumbai,P004,Bluetooth Speaker,Electronics,FirstLine Products,3.9,Road,105,71,27,39,1514,6,2025-12-12,2025-12-13,1881.52,Delayed
+ORD-00264,2025-02-25,West,WH-Ahmedabad,P006,Office Chair,Furniture,Apex Supplies,4.2,Road,114,106,39,11,1021,3,2025-03-03,2025-03-04,3000.49,Delayed
+ORD-00265,2025-10-03,East,WH-Bhubaneswar,P016,Cotton Towel Set,Home & Living,CoreLink Distribution,3.9,Air,144,134,60,20,920,1,2025-10-06,2025-10-06,8651.16,On-Time
+ORD-00266,2026-08-21,West,WH-Mumbai,P016,Cotton Towel Set,Home & Living,Evergreen Imports,4.0,Road,118,112,95,26,1514,4,2026-08-27,2026-08-30,2729.67,Delayed
+ORD-00267,2026-06-25,South,WH-Chennai,P004,Bluetooth Speaker,Electronics,Evergreen Imports,4.1,Road,131,126,73,38,1170,6,2026-07-01,2026-07-01,2929.03,On-Time
+ORD-00268,2026-10-23,East,WH-Kolkata,P005,LED Monitor,Electronics,CoreLink Distribution,4.4,Road,16,9,3,6,971,5,2026-10-29,2026-11-01,269.0,Delayed
+ORD-00269,2025-10-04,South,WH-Bengaluru,P018,Electric Kettle,Appliances,CoreLink Distribution,3.6,Courier,137,128,40,13,1006,4,2025-10-09,2025-10-10,5564.92,Delayed
+ORD-00270,2025-04-03,South,WH-Bengaluru,P012,Marker Set,Stationery,FirstLine Products,2.9,Road,146,142,111,32,1006,1,2025-04-09,2025-04-09,4035.36,On-Time
+ORD-00271,2026-03-14,East,WH-Bhubaneswar,P013,Water Bottle,Home & Living,Evergreen Imports,4.1,Rail,30,30,71,28,920,7,2026-03-23,2026-03-23,576.53,On-Time
+ORD-00272,2026-06-03,East,WH-Kolkata,P016,Cotton Towel Set,Home & Living,FirstLine Products,3.7,Rail,49,48,55,24,971,9,2026-06-12,2026-06-16,646.97,Delayed
+ORD-00273,2026-01-01,West,WH-Mumbai,P008,Storage Rack,Furniture,Evergreen Imports,3.9,Courier,24,22,11,11,1514,2,2026-01-06,2026-01-06,785.09,On-Time
+ORD-00274,2026-04-30,South,WH-Bengaluru,P010,Printer Paper,Stationery,Delta Wholesale,3.7,Courier,88,81,36,22,1006,1,2026-05-05,2026-05-06,2925.64,Delayed
+ORD-00275,2025-02-18,South,WH-Bengaluru,P010,Printer Paper,Stationery,Delta Wholesale,3.5,Air,129,123,35,32,1006,1,2025-02-21,2025-02-23,6725.9,Delayed
+ORD-00276,2025-10-29,North,WH-Chandigarh,P011,Ball Pen Pack,Stationery,Delta Wholesale,3.0,Rail,100,71,9,34,1335,8,2025-11-07,2025-11-07,1122.54,On-Time
+ORD-00277,2025-07-03,South,WH-Chennai,P010,Printer Paper,Stationery,Evergreen Imports,3.4,Road,13,13,140,41,1170,5,2025-07-09,2025-07-10,373.2,Delayed
+ORD-00278,2025-07-20,North,WH-Delhi,P018,Electric Kettle,Appliances,Evergreen Imports,4.6,Road,80,73,37,18,1002,5,2025-07-26,2025-07-26,1842.54,On-Time
+ORD-00279,2025-08-17,West,WH-Ahmedabad,P008,Storage Rack,Furniture,Evergreen Imports,4.4,Road,138,129,12,7,1021,2,2025-08-23,2025-08-23,3089.61,On-Time
+ORD-00280,2025-02-22,East,WH-Bhubaneswar,P006,Office Chair,Furniture,Delta Wholesale,5.0,Rail,135,123,33,9,920,10,2025-03-03,2025-03-03,2260.12,On-Time
+ORD-00281,2025-03-17,South,WH-Bengaluru,P003,USB-C Cable,Electronics,CoreLink Distribution,3.6,Rail,63,61,68,22,1006,6,2025-03-26,2025-03-28,841.68,Delayed
+ORD-00282,2026-09-18,South,WH-Chennai,P013,Water Bottle,Home & Living,BluePeak Traders,3.9,Road,24,24,80,30,1170,3,2026-09-24,2026-09-24,684.46,On-Time
+ORD-00283,2026-04-19,North,WH-Chandigarh,P008,Storage Rack,Furniture,CoreLink Distribution,3.3,Air,115,83,12,15,1335,2,2026-04-22,2026-04-22,5720.82,On-Time
+ORD-00284,2025-08-26,West,WH-Ahmedabad,P018,Electric Kettle,Appliances,Evergreen Imports,3.8,Air,98,91,12,8,1021,2,2025-08-29,2025-08-29,6322.73,On-Time
+ORD-00285,2026-02-21,South,WH-Bengaluru,P020,Extension Board,Electronics,FirstLine Products,3.8,Road,61,38,8,31,1006,4,2026-02-27,2026-02-27,765.94,On-Time
+ORD-00286,2025-07-09,East,WH-Bhubaneswar,P008,Storage Rack,Furniture,CoreLink Distribution,4.2,Road,16,14,10,5,920,4,2025-07-15,2025-07-16,331.95,Delayed
+ORD-00287,2025-12-08,East,WH-Kolkata,P008,Storage Rack,Furniture,FirstLine Products,4.1,Road,106,66,7,9,971,5,2025-12-14,2025-12-14,1821.21,On-Time
+ORD-00288,2025-04-29,East,WH-Bhubaneswar,P002,Keyboard,Electronics,FirstLine Products,4.8,Courier,41,40,48,17,920,5,2025-05-04,2025-05-08,1550.9,Delayed
+ORD-00289,2025-07-29,South,WH-Bengaluru,P001,Wireless Mouse,Electronics,BluePeak Traders,3.9,Road,52,46,96,25,1006,6,2025-08-04,2025-08-04,946.07,On-Time
+ORD-00290,2026-06-21,North,WH-Chandigarh,P014,Food Container Set,Home & Living,Evergreen Imports,4.4,Rail,38,36,23,14,1335,10,2026-06-30,2026-06-30,670.05,On-Time
+ORD-00291,2025-09-28,West,WH-Ahmedabad,P016,Cotton Towel Set,Home & Living,Apex Supplies,3.6,Courier,109,101,25,21,1021,6,2025-10-03,2025-10-03,3714.14,On-Time
+ORD-00292,2026-01-13,North,WH-Chandigarh,P002,Keyboard,Electronics,FirstLine Products,4.1,Rail,88,85,115,30,1335,5,2026-01-22,2026-01-22,1258.39,On-Time
+ORD-00293,2026-09-17,East,WH-Bhubaneswar,P005,LED Monitor,Electronics,FirstLine Products,4.1,Courier,111,77,3,11,920,7,2026-09-22,2026-09-22,3299.86,On-Time
+ORD-00294,2025-07-11,West,WH-Ahmedabad,P011,Ball Pen Pack,Stationery,Evergreen Imports,3.6,Road,9,9,180,74,1021,5,2025-07-17,2025-07-18,185.32,Delayed
+ORD-00295,2026-08-25,East,WH-Bhubaneswar,P012,Marker Set,Stationery,Delta Wholesale,3.8,Road,127,119,62,22,920,7,2026-08-31,2026-08-31,3494.16,On-Time
+ORD-00296,2026-08-11,North,WH-Chandigarh,P020,Extension Board,Electronics,Apex Supplies,4.2,Road,133,91,0,19,1335,6,2026-08-17,2026-08-17,2202.22,On-Time
+ORD-00297,2026-08-25,South,WH-Chennai,P017,Air Purifier,Appliances,Apex Supplies,4.3,Road,145,137,5,3,1170,4,2026-08-31,2026-08-31,3759.38,On-Time
+ORD-00298,2026-02-19,West,WH-Mumbai,P013,Water Bottle,Home & Living,Apex Supplies,4.0,Rail,64,57,68,23,1514,7,2026-02-28,2026-02-28,865.77,On-Time
+ORD-00299,2026-01-23,North,WH-Chandigarh,P018,Electric Kettle,Appliances,BluePeak Traders,3.1,Road,21,12,13,15,1335,6,2026-01-29,2026-01-30,253.3,Delayed
+ORD-00300,2026-09-04,East,WH-Kolkata,P019,Mixer Grinder,Appliances,Delta Wholesale,3.8,Road,126,118,23,11,971,4,2026-09-10,2026-09-10,3013.5,On-Time
+ORD-00301,2025-07-06,East,WH-Bhubaneswar,P005,LED Monitor,Electronics,FirstLine Products,4.2,Courier,148,142,25,8,920,1,2025-07-11,2025-07-11,6483.84,On-Time
+ORD-00302,2026-01-06,West,WH-Mumbai,P002,Keyboard,Electronics,Delta Wholesale,4.0,Road,107,102,56,23,1514,4,2026-01-12,2026-01-13,2469.22,Delayed
+ORD-00303,2025-12-16,South,WH-Bengaluru,P013,Water Bottle,Home & Living,Evergreen Imports,3.1,Road,138,130,22,21,1006,5,2025-12-22,2025-12-22,3683.58,On-Time
+ORD-00304,2026-10-13,North,WH-Chandigarh,P003,USB-C Cable,Electronics,BluePeak Traders,4.7,Road,47,41,31,8,1335,4,2026-10-19,2026-10-19,1180.09,On-Time
+ORD-00305,2026-05-30,West,WH-Ahmedabad,P016,Cotton Towel Set,Home & Living,CoreLink Distribution,3.4,Courier,141,94,13,21,1021,4,2026-06-04,2026-06-04,3469.03,On-Time
+ORD-00306,2025-09-05,East,WH-Bhubaneswar,P002,Keyboard,Electronics,Evergreen Imports,3.9,Air,116,76,24,28,920,1,2025-09-08,2025-09-08,5862.79,On-Time
+ORD-00307,2026-07-30,West,WH-Mumbai,P017,Air Purifier,Appliances,FirstLine Products,3.7,Road,6,6,24,6,1514,5,2026-08-05,2026-08-05,123.32,On-Time
+ORD-00308,2026-03-07,East,WH-Bhubaneswar,P012,Marker Set,Stationery,CoreLink Distribution,4.7,Road,52,50,75,24,920,9,2026-03-13,2026-03-14,1131.13,Delayed
+ORD-00309,2025-01-12,South,WH-Chennai,P008,Storage Rack,Furniture,Delta Wholesale,3.9,Road,145,139,16,15,1170,4,2025-01-18,2025-01-18,2993.39,On-Time
+ORD-00310,2026-10-25,North,WH-Delhi,P012,Marker Set,Stationery,Evergreen Imports,4.5,Courier,148,138,73,28,1002,6,2026-10-30,2026-10-30,6043.18,On-Time
+ORD-00311,2025-03-05,East,WH-Kolkata,P010,Printer Paper,Stationery,Evergreen Imports,3.9,Road,31,28,147,48,971,3,2025-03-11,2025-03-11,835.31,On-Time
+ORD-00312,2026-03-03,East,WH-Kolkata,P002,Keyboard,Electronics,Evergreen Imports,4.2,Road,66,63,21,17,971,6,2026-03-09,2026-03-10,1431.2,Delayed
+ORD-00313,2026-09-30,East,WH-Bhubaneswar,P018,Electric Kettle,Appliances,Evergreen Imports,5.0,Road,79,73,21,11,920,6,2026-10-06,2026-10-08,1770.64,Delayed
+ORD-00314,2025-05-10,South,WH-Bengaluru,P020,Extension Board,Electronics,BluePeak Traders,4.2,Road,64,58,95,28,1006,5,2025-05-16,2025-05-17,1451.13,Delayed
+ORD-00315,2026-08-30,West,WH-Ahmedabad,P015,Desk Lamp,Home & Living,BluePeak Traders,5.0,Air,96,89,27,8,1021,2,2026-09-02,2026-09-02,5314.86,On-Time
+ORD-00316,2025-01-12,North,WH-Delhi,P013,Water Bottle,Home & Living,CoreLink Distribution,3.7,Road,31,29,48,19,1002,3,2025-01-18,2025-01-19,665.4,Delayed
+ORD-00317,2025-12-27,East,WH-Bhubaneswar,P001,Wireless Mouse,Electronics,Evergreen Imports,4.2,Road,122,119,46,27,920,6,2026-01-02,2026-01-02,3435.06,On-Time
+ORD-00318,2026-02-28,South,WH-Bengaluru,P002,Keyboard,Electronics,Delta Wholesale,5.0,Road,77,76,89,25,1006,3,2026-03-06,2026-03-06,1623.1,On-Time
+ORD-00319,2025-10-12,South,WH-Chennai,P014,Food Container Set,Home & Living,BluePeak Traders,2.8,Road,19,19,27,23,1170,6,2025-10-18,2025-10-19,397.17,Delayed
+ORD-00320,2026-03-30,West,WH-Ahmedabad,P012,Marker Set,Stationery,FirstLine Products,3.7,Air,40,37,35,27,1021,3,2026-04-02,2026-04-02,2486.82,On-Time
+ORD-00321,2026-03-28,South,WH-Chennai,P016,Cotton Towel Set,Home & Living,CoreLink Distribution,4.2,Road,108,102,77,28,1170,6,2026-04-03,2026-04-04,2132.08,Delayed
+ORD-00322,2026-11-12,North,WH-Delhi,P012,Marker Set,Stationery,Apex Supplies,3.6,Road,58,54,43,29,1002,8,2026-11-18,2026-11-19,1180.2,Delayed
+ORD-00323,2026-04-21,North,WH-Delhi,P003,USB-C Cable,Electronics,Apex Supplies,4.5,Air,87,85,53,21,1002,3,2026-04-24,2026-04-25,5387.51,Delayed
+ORD-00324,2026-08-31,East,WH-Kolkata,P008,Storage Rack,Furniture,Apex Supplies,3.8,Road,79,75,23,11,971,1,2026-09-06,2026-09-06,1841.59,On-Time
+ORD-00325,2025-04-22,South,WH-Bengaluru,P006,Office Chair,Furniture,Evergreen Imports,3.4,Road,135,88,4,6,1006,8,2025-04-28,2025-04-29,1897.63,Delayed
+ORD-00326,2025-01-26,North,WH-Chandigarh,P016,Cotton Towel Set,Home & Living,CoreLink Distribution,4.0,Rail,47,43,27,22,1335,7,2025-02-04,2025-02-04,635.44,On-Time
+ORD-00327,2026-03-24,West,WH-Ahmedabad,P011,Ball Pen Pack,Stationery,CoreLink Distribution,4.2,Road,138,129,229,75,1021,5,2026-03-30,2026-03-30,3754.76,On-Time
+ORD-00328,2026-10-28,North,WH-Delhi,P004,Bluetooth Speaker,Electronics,Apex Supplies,3.9,Road,106,96,50,33,1002,5,2026-11-03,2026-11-04,2663.16,Delayed
+ORD-00329,2026-04-25,South,WH-Bengaluru,P004,Bluetooth Speaker,Electronics,CoreLink Distribution,4.6,Road,53,37,10,26,1006,3,2026-05-01,2026-05-01,850.93,On-Time
+ORD-00330,2025-06-13,West,WH-Mumbai,P019,Mixer Grinder,Appliances,Apex Supplies,4.0,Road,18,18,16,6,1514,5,2025-06-19,2025-06-19,474.15,On-Time
+ORD-00331,2026-02-26,East,WH-Bhubaneswar,P020,Extension Board,Electronics,BluePeak Traders,3.3,Courier,68,45,6,21,920,3,2026-03-03,2026-03-03,1944.12,On-Time
+ORD-00332,2025-07-07,South,WH-Bengaluru,P001,Wireless Mouse,Electronics,Apex Supplies,4.7,Road,8,8,131,34,1006,8,2025-07-13,2025-07-15,201.75,Delayed
+ORD-00333,2026-09-27,South,WH-Chennai,P004,Bluetooth Speaker,Electronics,BluePeak Traders,4.0,Road,47,45,120,33,1170,4,2026-10-03,2026-10-03,1142.93,On-Time
+ORD-00334,2025-02-08,North,WH-Chandigarh,P014,Food Container Set,Home & Living,BluePeak Traders,4.5,Air,136,127,65,33,1335,1,2025-02-11,2025-02-14,7190.74,Delayed
+ORD-00335,2026-08-05,West,WH-Mumbai,P013,Water Bottle,Home & Living,FirstLine Products,4.1,Road,48,33,23,25,1514,6,2026-08-11,2026-08-11,825.97,On-Time
+ORD-00336,2025-09-03,West,WH-Ahmedabad,P007,Study Desk,Furniture,Apex Supplies,3.5,Road,80,77,28,9,1021,8,2025-09-09,2025-09-09,1602.37,On-Time
+ORD-00337,2026-02-26,East,WH-Kolkata,P018,Electric Kettle,Appliances,Delta Wholesale,4.8,Road,112,85,10,17,971,5,2026-03-04,2026-03-05,2363.12,Delayed
+ORD-00338,2026-11-10,West,WH-Mumbai,P016,Cotton Towel Set,Home & Living,FirstLine Products,4.5,Air,123,91,8,26,1514,1,2026-11-13,2026-11-14,6027.43,Delayed
+ORD-00339,2025-12-05,South,WH-Chennai,P015,Desk Lamp,Home & Living,CoreLink Distribution,5.0,Road,14,14,34,22,1170,1,2025-12-11,2025-12-11,388.3,On-Time
+ORD-00340,2026-03-27,North,WH-Chandigarh,P019,Mixer Grinder,Appliances,Evergreen Imports,3.6,Courier,49,46,22,11,1335,3,2026-04-01,2026-04-01,2178.65,On-Time
+ORD-00341,2026-02-12,West,WH-Ahmedabad,P009,Notebook Pack,Stationery,FirstLine Products,4.1,Road,117,72,9,25,1021,2,2026-02-18,2026-02-18,2163.93,On-Time
+ORD-00342,2025-05-21,East,WH-Kolkata,P018,Electric Kettle,Appliances,FirstLine Products,4.8,Road,47,46,27,20,971,7,2025-05-27,2025-05-27,1211.23,On-Time
+ORD-00343,2025-09-06,South,WH-Bengaluru,P001,Wireless Mouse,Electronics,Delta Wholesale,3.7,Road,71,46,5,25,1006,2,2025-09-12,2025-09-12,984.34,On-Time
+ORD-00344,2026-01-05,West,WH-Ahmedabad,P010,Printer Paper,Stationery,Evergreen Imports,4.2,Rail,67,63,110,31,1021,9,2026-01-14,2026-01-14,1065.74,On-Time
+ORD-00345,2026-12-06,West,WH-Mumbai,P012,Marker Set,Stationery,Apex Supplies,3.5,Air,55,53,85,25,1514,4,2026-12-09,2026-12-09,3558.36,On-Time
+ORD-00346,2025-05-06,West,WH-Mumbai,P020,Extension Board,Electronics,Evergreen Imports,4.8,Road,41,38,33,14,1514,6,2025-05-12,2025-05-12,792.51,On-Time
+ORD-00347,2025-08-24,East,WH-Kolkata,P013,Water Bottle,Home & Living,FirstLine Products,3.4,Road,89,78,84,43,971,7,2025-08-30,2025-08-30,1996.2,On-Time
+ORD-00348,2025-11-09,South,WH-Chennai,P018,Electric Kettle,Appliances,Apex Supplies,3.7,Road,107,100,26,13,1170,7,2025-11-15,2025-11-15,2218.72,On-Time
+ORD-00349,2026-08-12,East,WH-Kolkata,P008,Storage Rack,Furniture,Evergreen Imports,4.0,Road,91,85,27,8,971,1,2026-08-18,2026-08-19,1827.73,Delayed
+ORD-00350,2025-12-21,East,WH-Bhubaneswar,P003,USB-C Cable,Electronics,Evergreen Imports,4.6,Courier,23,22,23,9,920,4,2025-12-26,2025-12-28,955.95,Delayed
+ORD-00351,2026-05-14,West,WH-Mumbai,P016,Cotton Towel Set,Home & Living,FirstLine Products,4.7,Road,77,74,18,10,1514,4,2026-05-20,2026-05-20,1934.68,On-Time
+ORD-00352,2026-07-05,East,WH-Bhubaneswar,P009,Notebook Pack,Stationery,CoreLink Distribution,4.8,Road,35,22,29,34,920,2,2026-07-11,2026-07-13,538.03,Delayed
+ORD-00353,2025-03-10,South,WH-Chennai,P016,Cotton Towel Set,Home & Living,CoreLink Distribution,3.8,Air,9,4,17,24,1170,1,2025-03-13,2025-03-13,235.08,On-Time
+ORD-00354,2026-04-30,North,WH-Chandigarh,P011,Ball Pen Pack,Stationery,CoreLink Distribution,3.6,Rail,46,43,163,42,1335,10,2026-05-09,2026-05-10,640.03,Delayed
+ORD-00355,2025-05-31,South,WH-Chennai,P007,Study Desk,Furniture,Evergreen Imports,4.5,Road,93,88,19,9,1170,7,2025-06-06,2025-06-06,1906.56,On-Time
+ORD-00356,2026-08-10,South,WH-Bengaluru,P003,USB-C Cable,Electronics,BluePeak Traders,3.7,Road,122,82,4,11,1006,6,2026-08-16,2026-08-18,1905.21,Delayed
+ORD-00357,2026-04-12,West,WH-Mumbai,P003,USB-C Cable,Electronics,FirstLine Products,3.7,Courier,106,77,6,11,1514,5,2026-04-17,2026-04-17,3194.57,On-Time
+ORD-00358,2025-01-07,South,WH-Chennai,P013,Water Bottle,Home & Living,Evergreen Imports,4.7,Courier,14,9,5,42,1170,1,2025-01-12,2025-01-12,368.78,On-Time
+ORD-00359,2025-03-16,South,WH-Chennai,P002,Keyboard,Electronics,Delta Wholesale,3.6,Road,82,54,20,29,1170,6,2025-03-22,2025-03-23,1574.15,Delayed
+ORD-00360,2026-01-14,East,WH-Bhubaneswar,P004,Bluetooth Speaker,Electronics,CoreLink Distribution,4.0,Courier,135,124,103,41,920,3,2026-01-19,2026-01-19,5843.25,On-Time
+ORD-00361,2025-06-14,East,WH-Kolkata,P018,Electric Kettle,Appliances,Delta Wholesale,3.8,Road,131,80,2,7,971,8,2025-06-20,2025-06-22,1818.13,Delayed
+ORD-00362,2026-05-17,South,WH-Bengaluru,P018,Electric Kettle,Appliances,BluePeak Traders,3.5,Rail,83,77,26,12,1006,6,2026-05-26,2026-05-29,1084.9,Delayed
+ORD-00363,2025-01-01,West,WH-Ahmedabad,P020,Extension Board,Electronics,Apex Supplies,3.9,Road,38,36,77,26,1021,6,2025-01-07,2025-01-07,910.48,On-Time
+ORD-00364,2025-12-23,North,WH-Chandigarh,P002,Keyboard,Electronics,Apex Supplies,3.6,Rail,93,59,15,16,1335,8,2026-01-01,2026-01-01,1107.97,On-Time
+ORD-00365,2025-11-21,East,WH-Bhubaneswar,P006,Office Chair,Furniture,Apex Supplies,4.0,Road,73,69,15,7,920,7,2025-11-27,2025-11-27,1862.75,On-Time
+ORD-00366,2026-02-26,South,WH-Bengaluru,P002,Keyboard,Electronics,Evergreen Imports,4.6,Road,114,106,17,14,1006,3,2026-03-04,2026-03-04,2160.37,On-Time
+ORD-00367,2026-03-15,West,WH-Mumbai,P010,Printer Paper,Stationery,Apex Supplies,3.8,Road,74,57,33,35,1514,4,2026-03-21,2026-03-22,1347.74,Delayed
+ORD-00368,2025-03-20,South,WH-Chennai,P010,Printer Paper,Stationery,Apex Supplies,4.0,Courier,150,96,29,42,1170,4,2025-03-25,2025-03-26,3354.12,Delayed
+ORD-00369,2025-12-29,East,WH-Bhubaneswar,P017,Air Purifier,Appliances,Delta Wholesale,3.7,Road,33,32,25,7,920,2,2026-01-04,2026-01-05,792.06,Delayed
+ORD-00370,2026-11-25,West,WH-Ahmedabad,P008,Storage Rack,Furniture,Apex Supplies,2.9,Road,117,112,46,12,1021,3,2026-12-01,2026-12-04,3164.96,Delayed
+ORD-00371,2026-06-27,East,WH-Bhubaneswar,P002,Keyboard,Electronics,Apex Supplies,4.2,Road,116,110,37,30,920,4,2026-07-03,2026-07-03,2479.23,On-Time
+ORD-00372,2026-04-22,North,WH-Delhi,P018,Electric Kettle,Appliances,Evergreen Imports,3.9,Courier,69,50,0,9,1002,5,2026-04-27,2026-04-27,2044.3,On-Time
+ORD-00373,2026-11-30,West,WH-Ahmedabad,P011,Ball Pen Pack,Stationery,Apex Supplies,3.3,Courier,27,26,70,36,1021,7,2026-12-05,2026-12-05,913.55,On-Time
+ORD-00374,2025-12-06,South,WH-Bengaluru,P006,Office Chair,Furniture,FirstLine Products,4.6,Road,133,84,5,9,1006,6,2025-12-12,2025-12-14,1746.52,Delayed
+ORD-00375,2026-09-23,East,WH-Bhubaneswar,P001,Wireless Mouse,Electronics,FirstLine Products,2.6,Rail,82,77,78,20,920,10,2026-10-02,2026-10-03,1434.98,Delayed
+ORD-00376,2025-01-01,East,WH-Kolkata,P007,Study Desk,Furniture,Apex Supplies,4.5,Rail,65,58,31,8,971,8,2025-01-10,2025-01-10,861.36,On-Time
+ORD-00377,2025-02-25,South,WH-Chennai,P015,Desk Lamp,Home & Living,BluePeak Traders,3.9,Road,45,41,61,22,1170,7,2025-03-03,2025-03-03,850.12,On-Time
+ORD-00378,2025-03-15,West,WH-Mumbai,P001,Wireless Mouse,Electronics,CoreLink Distribution,3.9,Road,29,28,47,22,1514,4,2025-03-21,2025-03-23,569.25,Delayed
+ORD-00379,2025-12-03,South,WH-Bengaluru,P009,Notebook Pack,Stationery,Delta Wholesale,3.8,Road,21,19,167,54,1006,1,2025-12-09,2025-12-09,533.81,On-Time
+ORD-00380,2025-03-23,East,WH-Bhubaneswar,P005,LED Monitor,Electronics,Evergreen Imports,4.1,Road,21,19,13,13,920,6,2025-03-29,2025-03-29,454.47,On-Time
+ORD-00381,2026-06-22,South,WH-Chennai,P019,Mixer Grinder,Appliances,BluePeak Traders,4.3,Road,96,65,2,4,1170,6,2026-06-28,2026-06-28,1549.83,On-Time
+ORD-00382,2026-09-22,West,WH-Mumbai,P008,Storage Rack,Furniture,Delta Wholesale,4.0,Rail,11,11,15,8,1514,7,2026-10-01,2026-10-01,165.7,On-Time
+ORD-00383,2025-12-02,East,WH-Kolkata,P006,Office Chair,Furniture,Delta Wholesale,3.5,Road,75,70,13,12,971,6,2025-12-08,2025-12-08,1644.59,On-Time
+ORD-00384,2026-02-02,West,WH-Mumbai,P011,Ball Pen Pack,Stationery,BluePeak Traders,3.8,Road,112,72,48,59,1514,4,2026-02-08,2026-02-08,1487.42,On-Time
+ORD-00385,2025-09-11,West,WH-Mumbai,P013,Water Bottle,Home & Living,Apex Supplies,4.4,Rail,52,48,19,19,1514,9,2025-09-20,2025-09-23,778.25,Delayed
+ORD-00386,2025-07-11,South,WH-Chennai,P014,Food Container Set,Home & Living,FirstLine Products,2.7,Rail,104,71,17,33,1170,6,2025-07-20,2025-07-22,1018.14,Delayed
+ORD-00387,2025-03-10,West,WH-Mumbai,P005,LED Monitor,Electronics,CoreLink Distribution,3.0,Air,15,14,25,7,1514,2,2025-03-13,2025-03-14,1032.27,Delayed
+ORD-00388,2026-05-18,East,WH-Bhubaneswar,P003,USB-C Cable,Electronics,FirstLine Products,4.1,Road,18,14,11,17,920,7,2026-05-24,2026-05-24,412.51,On-Time
+ORD-00389,2026-02-01,West,WH-Mumbai,P012,Marker Set,Stationery,Delta Wholesale,4.1,Courier,102,95,84,24,1514,4,2026-02-06,2026-02-07,3929.08,Delayed
+ORD-00390,2026-10-14,North,WH-Delhi,P011,Ball Pen Pack,Stationery,Apex Supplies,4.3,Road,77,55,7,31,1002,7,2026-10-20,2026-10-20,1565.86,On-Time
+ORD-00391,2026-10-23,South,WH-Chennai,P014,Food Container Set,Home & Living,FirstLine Products,3.5,Road,54,48,19,18,1170,7,2026-10-29,2026-10-29,1163.41,On-Time
+ORD-00392,2025-02-20,South,WH-Chennai,P006,Office Chair,Furniture,Apex Supplies,3.5,Road,42,27,9,11,1170,3,2025-02-26,2025-02-26,654.58,On-Time
+ORD-00393,2025-10-25,West,WH-Ahmedabad,P020,Extension Board,Electronics,Delta Wholesale,3.9,Courier,31,30,51,21,1021,6,2025-10-30,2025-10-30,1162.44,On-Time
+ORD-00394,2025-08-01,South,WH-Chennai,P007,Study Desk,Furniture,Apex Supplies,3.2,Road,6,6,14,4,1170,8,2025-08-07,2025-08-07,137.23,On-Time
+ORD-00395,2025-12-09,South,WH-Chennai,P012,Marker Set,Stationery,Evergreen Imports,3.0,Road,143,134,57,16,1170,5,2025-12-15,2025-12-16,3518.53,Delayed
+ORD-00396,2025-05-20,South,WH-Bengaluru,P016,Cotton Towel Set,Home & Living,Apex Supplies,3.6,Road,28,21,7,11,1006,3,2025-05-26,2025-05-26,433.92,On-Time
+ORD-00397,2026-10-30,West,WH-Ahmedabad,P011,Ball Pen Pack,Stationery,Delta Wholesale,4.5,Road,86,68,1,42,1021,4,2026-11-05,2026-11-05,1880.11,On-Time
+ORD-00398,2026-06-01,West,WH-Mumbai,P005,LED Monitor,Electronics,Evergreen Imports,4.7,Road,78,75,12,8,1514,4,2026-06-07,2026-06-07,1818.68,On-Time
+ORD-00399,2026-07-31,South,WH-Chennai,P016,Cotton Towel Set,Home & Living,Delta Wholesale,3.8,Courier,136,123,25,20,1170,1,2026-08-05,2026-08-05,5416.73,On-Time
+ORD-00400,2025-07-08,North,WH-Delhi,P016,Cotton Towel Set,Home & Living,FirstLine Products,3.9,Road,72,71,30,17,1002,8,2025-07-14,2025-07-16,1529.2,Delayed
+ORD-00401,2025-10-11,East,WH-Bhubaneswar,P020,Extension Board,Electronics,FirstLine Products,2.5,Road,60,33,4,14,920,3,2025-10-17,2025-10-18,735.35,Delayed
+ORD-00402,2025-07-19,South,WH-Chennai,P001,Wireless Mouse,Electronics,Apex Supplies,3.7,Rail,105,97,42,27,1170,7,2025-07-28,2025-07-28,1370.31,On-Time
+ORD-00403,2025-10-08,West,WH-Ahmedabad,P016,Cotton Towel Set,Home & Living,Delta Wholesale,3.4,Courier,102,96,36,13,1021,2,2025-10-13,2025-10-14,3672.91,Delayed
+ORD-00404,2026-11-13,East,WH-Kolkata,P018,Electric Kettle,Appliances,Delta Wholesale,4.2,Road,84,80,68,18,971,3,2026-11-19,2026-11-22,2418.29,Delayed
+ORD-00405,2026-07-15,East,WH-Bhubaneswar,P007,Study Desk,Furniture,BluePeak Traders,4.3,Road,42,41,21,9,920,2,2026-07-21,2026-07-24,927.14,Delayed
+ORD-00406,2026-09-02,West,WH-Mumbai,P015,Desk Lamp,Home & Living,CoreLink Distribution,2.6,Courier,128,118,56,23,1514,1,2026-09-07,2026-09-07,5573.09,On-Time
+ORD-00407,2026-05-18,East,WH-Bhubaneswar,P018,Electric Kettle,Appliances,Apex Supplies,4.2,Road,128,120,11,7,920,4,2026-05-24,2026-05-25,3244.38,Delayed
+ORD-00408,2025-05-25,North,WH-Chandigarh,P016,Cotton Towel Set,Home & Living,Evergreen Imports,3.6,Road,41,29,18,22,1335,5,2025-05-31,2025-06-01,737.12,Delayed
+ORD-00409,2026-06-30,North,WH-Chandigarh,P004,Bluetooth Speaker,Electronics,CoreLink Distribution,3.6,Road,73,50,9,42,1335,5,2026-07-06,2026-07-06,1210.55,On-Time
+ORD-00410,2026-08-27,East,WH-Kolkata,P008,Storage Rack,Furniture,Apex Supplies,3.4,Road,117,112,13,11,971,4,2026-09-02,2026-09-02,2877.9,On-Time
+ORD-00411,2026-10-15,North,WH-Chandigarh,P018,Electric Kettle,Appliances,Apex Supplies,4.0,Air,82,77,32,14,1335,4,2026-10-18,2026-10-19,5087.7,Delayed
+ORD-00412,2026-05-01,West,WH-Ahmedabad,P014,Food Container Set,Home & Living,Delta Wholesale,3.1,Road,29,27,20,16,1021,3,2026-05-07,2026-05-11,561.98,Delayed
+ORD-00413,2025-06-02,East,WH-Kolkata,P008,Storage Rack,Furniture,CoreLink Distribution,4.2,Road,131,125,19,10,971,4,2025-06-08,2025-06-08,3835.64,On-Time
+ORD-00414,2026-05-19,North,WH-Chandigarh,P019,Mixer Grinder,Appliances,CoreLink Distribution,4.2,Road,139,128,19,9,1335,9,2026-05-25,2026-05-26,2920.0,Delayed
+ORD-00415,2026-07-05,West,WH-Ahmedabad,P007,Study Desk,Furniture,Apex Supplies,4.0,Courier,40,21,3,7,1021,8,2026-07-10,2026-07-10,852.77,On-Time
+ORD-00416,2025-07-29,East,WH-Bhubaneswar,P010,Printer Paper,Stationery,Apex Supplies,2.8,Road,21,19,87,49,920,5,2025-08-04,2025-08-05,470.41,Delayed
+ORD-00417,2026-10-03,East,WH-Kolkata,P017,Air Purifier,Appliances,Evergreen Imports,4.0,Road,14,13,31,9,971,5,2026-10-09,2026-10-09,392.68,On-Time
+ORD-00418,2026-08-07,North,WH-Delhi,P018,Electric Kettle,Appliances,Delta Wholesale,3.5,Road,58,55,33,20,1002,1,2026-08-13,2026-08-15,1271.79,Delayed
+ORD-00419,2026-02-02,West,WH-Mumbai,P018,Electric Kettle,Appliances,Evergreen Imports,3.8,Courier,8,8,19,13,1514,3,2026-02-07,2026-02-07,271.73,On-Time
+ORD-00420,2025-01-01,North,WH-Delhi,P004,Bluetooth Speaker,Electronics,Apex Supplies,3.5,Road,139,131,94,44,1002,4,2025-01-07,2025-01-10,3249.85,Delayed
+ORD-00421,2025-01-17,South,WH-Bengaluru,P012,Marker Set,Stationery,BluePeak Traders,4.4,Rail,75,73,33,23,1006,6,2025-01-26,2025-01-27,911.19,Delayed
+ORD-00422,2025-08-02,West,WH-Ahmedabad,P003,USB-C Cable,Electronics,CoreLink Distribution,3.2,Road,90,88,50,17,1021,7,2025-08-08,2025-08-08,1893.12,On-Time
+ORD-00423,2025-11-21,South,WH-Chennai,P020,Extension Board,Electronics,FirstLine Products,4.6,Courier,141,136,82,24,1170,3,2025-11-26,2025-11-26,4864.71,On-Time
+ORD-00424,2025-10-23,East,WH-Kolkata,P012,Marker Set,Stationery,Apex Supplies,3.6,Rail,72,71,77,28,971,6,2025-11-01,2025-11-01,1400.0,On-Time
+ORD-00425,2025-06-20,West,WH-Ahmedabad,P020,Extension Board,Electronics,Delta Wholesale,3.5,Air,26,23,54,26,1021,2,2025-06-23,2025-06-23,1473.46,On-Time
+ORD-00426,2026-07-01,South,WH-Bengaluru,P016,Cotton Towel Set,Home & Living,Evergreen Imports,4.6,Courier,7,7,25,14,1006,7,2026-07-06,2026-07-06,223.56,On-Time
+ORD-00427,2025-03-11,North,WH-Delhi,P013,Water Bottle,Home & Living,BluePeak Traders,3.9,Road,45,32,19,49,1002,4,2025-03-17,2025-03-19,941.13,Delayed
+ORD-00428,2025-06-15,East,WH-Kolkata,P014,Food Container Set,Home & Living,FirstLine Products,4.7,Rail,134,129,83,33,971,8,2025-06-24,2025-06-24,2096.79,On-Time
+ORD-00429,2026-01-09,East,WH-Kolkata,P018,Electric Kettle,Appliances,FirstLine Products,3.1,Road,121,114,29,11,971,4,2026-01-15,2026-01-19,2683.42,Delayed
+ORD-00430,2026-10-30,North,WH-Chandigarh,P003,USB-C Cable,Electronics,BluePeak Traders,4.2,Road,6,4,12,21,1335,7,2026-11-05,2026-11-06,107.9,Delayed
+ORD-00431,2025-05-08,North,WH-Chandigarh,P013,Water Bottle,Home & Living,CoreLink Distribution,2.5,Courier,11,10,86,22,1335,5,2025-05-13,2025-05-13,475.98,On-Time
+ORD-00432,2025-01-03,West,WH-Ahmedabad,P019,Mixer Grinder,Appliances,Delta Wholesale,4.3,Rail,68,67,10,7,1021,9,2025-01-12,2025-01-15,1252.78,Delayed
+ORD-00433,2025-05-03,North,WH-Delhi,P015,Desk Lamp,Home & Living,BluePeak Traders,4.8,Air,103,98,30,10,1002,3,2025-05-06,2025-05-06,5479.02,On-Time
+ORD-00434,2025-09-15,North,WH-Delhi,P010,Printer Paper,Stationery,Evergreen Imports,4.1,Road,14,13,35,31,1002,5,2025-09-21,2025-09-21,315.19,On-Time
+ORD-00435,2025-01-26,East,WH-Kolkata,P006,Office Chair,Furniture,Delta Wholesale,4.1,Road,76,71,14,8,971,6,2025-02-01,2025-02-03,1839.61,Delayed
+ORD-00436,2025-06-04,South,WH-Chennai,P002,Keyboard,Electronics,FirstLine Products,3.7,Road,94,85,45,19,1170,8,2025-06-10,2025-06-10,1880.28,On-Time
+ORD-00437,2025-10-29,East,WH-Kolkata,P020,Extension Board,Electronics,BluePeak Traders,4.8,Road,35,33,92,29,971,5,2025-11-04,2025-11-04,765.8,On-Time
+ORD-00438,2025-04-03,North,WH-Chandigarh,P007,Study Desk,Furniture,Apex Supplies,4.3,Road,84,82,27,8,1335,5,2025-04-09,2025-04-09,2387.44,On-Time
+ORD-00439,2026-10-09,East,WH-Kolkata,P005,LED Monitor,Electronics,BluePeak Traders,4.7,Road,46,43,26,8,971,6,2026-10-15,2026-10-15,1142.57,On-Time
+ORD-00440,2026-09-29,South,WH-Chennai,P003,USB-C Cable,Electronics,FirstLine Products,4.2,Rail,62,57,52,13,1170,9,2026-10-08,2026-10-08,920.13,On-Time
+ORD-00441,2026-04-23,South,WH-Chennai,P020,Extension Board,Electronics,Evergreen Imports,4.0,Road,109,70,2,26,1170,6,2026-04-29,2026-04-29,1474.53,On-Time
+ORD-00442,2025-08-31,West,WH-Ahmedabad,P004,Bluetooth Speaker,Electronics,CoreLink Distribution,4.7,Courier,148,97,10,34,1021,3,2025-09-05,2025-09-05,4447.69,On-Time
+ORD-00443,2026-03-31,North,WH-Chandigarh,P015,Desk Lamp,Home & Living,BluePeak Traders,3.5,Road,136,127,31,11,1335,4,2026-04-06,2026-04-06,2808.5,On-Time
+ORD-00444,2025-11-21,North,WH-Chandigarh,P019,Mixer Grinder,Appliances,Apex Supplies,4.7,Rail,132,125,21,6,1335,9,2025-11-30,2025-11-30,1800.89,On-Time
+ORD-00445,2026-06-18,North,WH-Chandigarh,P009,Notebook Pack,Stationery,BluePeak Traders,3.9,Rail,70,65,99,45,1335,10,2026-06-27,2026-06-27,1180.34,On-Time
+ORD-00446,2025-06-25,West,WH-Mumbai,P002,Keyboard,Electronics,Delta Wholesale,4.3,Road,146,139,34,14,1514,4,2025-07-01,2025-07-01,3995.61,On-Time
+ORD-00447,2026-01-26,West,WH-Ahmedabad,P012,Marker Set,Stationery,Evergreen Imports,3.9,Air,18,13,11,37,1021,2,2026-01-29,2026-01-30,764.71,Delayed
+ORD-00448,2025-05-23,North,WH-Delhi,P018,Electric Kettle,Appliances,FirstLine Products,4.2,Road,138,135,41,14,1002,4,2025-05-29,2025-05-30,3109.47,Delayed
+ORD-00449,2025-11-16,East,WH-Kolkata,P018,Electric Kettle,Appliances,FirstLine Products,3.3,Air,106,101,57,19,971,3,2025-11-19,2025-11-22,8023.07,Delayed
+ORD-00450,2026-08-04,South,WH-Bengaluru,P005,LED Monitor,Electronics,FirstLine Products,3.7,Road,49,48,41,13,1006,4,2026-08-10,2026-08-11,1118.97,Delayed
+ORD-00451,2026-05-30,North,WH-Chandigarh,P002,Keyboard,Electronics,FirstLine Products,3.9,Air,72,63,102,26,1335,2,2026-06-02,2026-06-02,3560.55,On-Time
+ORD-00452,2026-09-14,East,WH-Bhubaneswar,P018,Electric Kettle,Appliances,Evergreen Imports,3.6,Courier,73,68,43,16,920,6,2026-09-19,2026-09-19,2431.07,On-Time
+ORD-00453,2025-01-26,East,WH-Kolkata,P013,Water Bottle,Home & Living,CoreLink Distribution,4.5,Road,61,58,52,41,971,3,2025-02-01,2025-02-03,1325.61,Delayed
+ORD-00454,2025-10-05,East,WH-Bhubaneswar,P014,Food Container Set,Home & Living,Delta Wholesale,4.6,Road,118,111,29,22,920,4,2025-10-11,2025-10-12,2524.82,Delayed
+ORD-00455,2026-11-13,North,WH-Chandigarh,P019,Mixer Grinder,Appliances,BluePeak Traders,4.7,Road,37,23,4,6,1335,6,2026-11-19,2026-11-19,530.15,On-Time
+ORD-00456,2025-05-13,East,WH-Kolkata,P017,Air Purifier,Appliances,BluePeak Traders,3.9,Road,26,26,12,9,971,5,2025-05-19,2025-05-19,798.39,On-Time
+ORD-00457,2026-02-26,East,WH-Kolkata,P016,Cotton Towel Set,Home & Living,Apex Supplies,5.0,Rail,134,84,5,26,971,7,2026-03-07,2026-03-07,1368.39,On-Time
+ORD-00458,2025-09-03,North,WH-Chandigarh,P014,Food Container Set,Home & Living,FirstLine Products,3.5,Road,10,6,11,18,1335,5,2025-09-09,2025-09-09,161.66,On-Time
+ORD-00459,2025-08-14,South,WH-Chennai,P009,Notebook Pack,Stationery,Delta Wholesale,3.1,Road,55,37,34,58,1170,6,2025-08-20,2025-08-20,1071.23,On-Time
+ORD-00460,2025-05-01,North,WH-Delhi,P003,USB-C Cable,Electronics,CoreLink Distribution,3.8,Road,98,74,4,11,1002,5,2025-05-07,2025-05-07,1926.94,On-Time
+ORD-00461,2026-05-11,West,WH-Ahmedabad,P014,Food Container Set,Home & Living,Evergreen Imports,4.6,Road,147,139,42,21,1021,3,2026-05-17,2026-05-17,4189.24,On-Time
+ORD-00462,2025-11-30,West,WH-Ahmedabad,P003,USB-C Cable,Electronics,BluePeak Traders,4.2,Courier,29,19,2,8,1021,2,2025-12-05,2025-12-05,860.92,On-Time
+ORD-00463,2026-06-24,North,WH-Delhi,P012,Marker Set,Stationery,Delta Wholesale,3.7,Air,21,12,2,22,1002,4,2026-06-27,2026-06-29,730.94,Delayed
+ORD-00464,2026-11-04,West,WH-Mumbai,P017,Air Purifier,Appliances,BluePeak Traders,3.4,Road,98,92,27,8,1514,6,2026-11-10,2026-11-10,1909.92,On-Time
+ORD-00465,2025-12-07,East,WH-Bhubaneswar,P005,LED Monitor,Electronics,Delta Wholesale,4.9,Road,97,90,19,8,920,4,2025-12-13,2025-12-13,2517.8,On-Time
+ORD-00466,2026-07-14,North,WH-Delhi,P019,Mixer Grinder,Appliances,Delta Wholesale,4.4,Road,61,41,2,6,1002,3,2026-07-20,2026-07-21,1185.21,Delayed
+ORD-00467,2025-06-10,West,WH-Mumbai,P005,LED Monitor,Electronics,FirstLine Products,3.8,Courier,20,19,19,6,1514,3,2025-06-15,2025-06-17,648.15,Delayed
+ORD-00468,2026-12-01,East,WH-Bhubaneswar,P018,Electric Kettle,Appliances,Evergreen Imports,4.6,Rail,19,14,4,10,920,8,2026-12-10,2026-12-10,224.76,On-Time
+ORD-00469,2025-06-02,North,WH-Chandigarh,P014,Food Container Set,Home & Living,Apex Supplies,4.4,Courier,25,17,22,28,1335,1,2025-06-07,2025-06-08,689.96,Delayed
+ORD-00470,2026-05-03,South,WH-Chennai,P014,Food Container Set,Home & Living,Apex Supplies,5.0,Rail,22,19,32,20,1170,9,2026-05-12,2026-05-12,345.23,On-Time
+ORD-00471,2026-03-21,West,WH-Mumbai,P016,Cotton Towel Set,Home & Living,BluePeak Traders,3.9,Courier,131,122,79,26,1514,3,2026-03-26,2026-03-26,5199.8,On-Time
+ORD-00472,2025-05-14,South,WH-Bengaluru,P017,Air Purifier,Appliances,Apex Supplies,3.8,Rail,31,30,24,6,1006,7,2025-05-23,2025-05-24,429.97,Delayed
+ORD-00473,2026-04-08,East,WH-Bhubaneswar,P013,Water Bottle,Home & Living,BluePeak Traders,4.6,Road,30,27,121,31,920,3,2026-04-14,2026-04-16,609.32,Delayed
+ORD-00474,2026-05-11,North,WH-Chandigarh,P004,Bluetooth Speaker,Electronics,BluePeak Traders,4.2,Courier,28,27,90,32,1335,1,2026-05-16,2026-05-16,1167.32,On-Time
+ORD-00475,2026-04-12,West,WH-Ahmedabad,P010,Printer Paper,Stationery,FirstLine Products,4.6,Air,57,54,98,47,1021,2,2026-04-15,2026-04-15,2986.56,On-Time
+ORD-00476,2026-04-08,East,WH-Kolkata,P005,LED Monitor,Electronics,Evergreen Imports,3.5,Road,33,33,10,6,971,4,2026-04-14,2026-04-17,919.48,Delayed
+ORD-00477,2026-10-10,West,WH-Mumbai,P002,Keyboard,Electronics,CoreLink Distribution,4.1,Road,143,98,17,18,1514,5,2026-10-16,2026-10-16,2509.98,On-Time
+ORD-00478,2025-01-21,North,WH-Chandigarh,P011,Ball Pen Pack,Stationery,Apex Supplies,3.5,Road,142,102,14,72,1335,4,2025-01-27,2025-01-27,2369.56,On-Time
+ORD-00479,2025-04-11,South,WH-Chennai,P019,Mixer Grinder,Appliances,CoreLink Distribution,4.7,Road,150,140,7,4,1170,5,2025-04-17,2025-04-17,3509.98,On-Time
+ORD-00480,2026-02-03,North,WH-Delhi,P002,Keyboard,Electronics,BluePeak Traders,3.8,Road,85,81,27,20,1002,5,2026-02-09,2026-02-09,1756.2,On-Time
+ORD-00481,2025-08-02,North,WH-Chandigarh,P015,Desk Lamp,Home & Living,CoreLink Distribution,3.8,Road,28,25,17,8,1335,6,2025-08-08,2025-08-08,748.45,On-Time
+ORD-00482,2025-02-11,East,WH-Kolkata,P020,Extension Board,Electronics,Evergreen Imports,4.0,Road,32,31,77,29,971,3,2025-02-17,2025-02-17,771.61,On-Time
+ORD-00483,2025-11-24,West,WH-Mumbai,P002,Keyboard,Electronics,FirstLine Products,3.4,Rail,107,76,25,28,1514,7,2025-12-03,2025-12-03,1257.9,On-Time
+ORD-00484,2025-12-30,North,WH-Chandigarh,P010,Printer Paper,Stationery,BluePeak Traders,4.0,Road,116,83,6,44,1335,6,2026-01-05,2026-01-05,2011.41,On-Time
+ORD-00485,2026-03-31,South,WH-Chennai,P007,Study Desk,Furniture,Evergreen Imports,3.8,Road,114,106,9,4,1170,2,2026-04-06,2026-04-06,2096.82,On-Time
+ORD-00486,2026-09-08,North,WH-Delhi,P019,Mixer Grinder,Appliances,CoreLink Distribution,4.6,Courier,78,77,18,7,1002,4,2026-09-13,2026-09-13,2753.49,On-Time
+ORD-00487,2026-09-11,South,WH-Bengaluru,P002,Keyboard,Electronics,Delta Wholesale,4.9,Air,127,96,8,15,1006,4,2026-09-14,2026-09-15,6169.14,Delayed
+ORD-00488,2026-05-15,West,WH-Ahmedabad,P001,Wireless Mouse,Electronics,CoreLink Distribution,4.3,Road,37,33,31,25,1021,4,2026-05-21,2026-05-21,796.0,On-Time
+ORD-00489,2025-10-08,West,WH-Mumbai,P020,Extension Board,Electronics,BluePeak Traders,4.2,Road,71,50,23,25,1514,3,2025-10-14,2025-10-14,1262.65,On-Time
+ORD-00490,2025-09-30,North,WH-Chandigarh,P015,Desk Lamp,Home & Living,Delta Wholesale,4.9,Courier,114,109,92,23,1335,6,2025-10-05,2025-10-05,3617.23,On-Time
+ORD-00491,2025-10-03,East,WH-Kolkata,P013,Water Bottle,Home & Living,Apex Supplies,4.2,Road,61,40,9,25,971,6,2025-10-09,2025-10-09,1256.15,On-Time
+ORD-00492,2025-08-06,South,WH-Bengaluru,P007,Study Desk,Furniture,Evergreen Imports,4.2,Courier,60,55,7,3,1006,2,2025-08-11,2025-08-11,2245.02,On-Time
+ORD-00493,2026-04-22,West,WH-Ahmedabad,P016,Cotton Towel Set,Home & Living,FirstLine Products,4.8,Road,79,66,28,10,1021,4,2026-04-28,2026-04-28,1961.1,On-Time
+ORD-00494,2026-10-26,West,WH-Mumbai,P004,Bluetooth Speaker,Electronics,Apex Supplies,4.3,Road,149,95,12,21,1514,2,2026-11-01,2026-11-01,2562.07,On-Time
+ORD-00495,2025-08-28,East,WH-Kolkata,P013,Water Bottle,Home & Living,Evergreen Imports,3.6,Road,126,90,12,22,971,8,2025-09-03,2025-09-03,2605.86,On-Time
+ORD-00496,2025-02-21,South,WH-Bengaluru,P008,Storage Rack,Furniture,Apex Supplies,4.1,Road,95,92,13,5,1006,7,2025-02-27,2025-02-27,2622.0,On-Time
+ORD-00497,2026-06-12,South,WH-Bengaluru,P018,Electric Kettle,Appliances,Delta Wholesale,3.8,Courier,149,100,7,9,1006,3,2026-06-17,2026-06-19,3718.0,Delayed
+ORD-00498,2026-08-31,North,WH-Chandigarh,P016,Cotton Towel Set,Home & Living,Delta Wholesale,3.0,Road,93,86,17,16,1335,7,2026-09-06,2026-09-06,2410.04,On-Time
+ORD-00499,2026-02-19,South,WH-Chennai,P020,Extension Board,Electronics,FirstLine Products,3.9,Rail,142,133,91,23,1170,8,2026-02-28,2026-03-02,2200.84,Delayed
+ORD-00500,2025-11-30,East,WH-Bhubaneswar,P020,Extension Board,Electronics,CoreLink Distribution,3.7,Rail,43,34,49,16,920,4,2025-12-09,2025-12-09,462.58,On-Time
+ORD-00501,2026-12-02,North,WH-Chandigarh,P014,Food Container Set,Home & Living,FirstLine Products,3.9,Rail,135,121,33,17,1335,12,2026-12-11,2026-12-13,1834.56,Delayed
+ORD-00502,2025-09-24,South,WH-Chennai,P004,Bluetooth Speaker,Electronics,BluePeak Traders,5.0,Rail,106,99,61,25,1170,9,2025-10-03,2025-10-04,1649.87,Delayed
+ORD-00503,2025-10-30,East,WH-Kolkata,P019,Mixer Grinder,Appliances,CoreLink Distribution,3.6,Air,10,10,17,11,971,1,2025-11-02,2025-11-02,738.16,On-Time
+ORD-00504,2025-10-20,North,WH-Delhi,P004,Bluetooth Speaker,Electronics,Evergreen Imports,4.3,Road,120,117,54,43,1002,4,2025-10-26,2025-10-26,2977.24,On-Time
+ORD-00505,2025-08-08,North,WH-Chandigarh,P003,USB-C Cable,Electronics,Delta Wholesale,4.2,Road,145,135,18,14,1335,6,2025-08-14,2025-08-15,3481.58,Delayed
+ORD-00506,2025-03-16,North,WH-Delhi,P002,Keyboard,Electronics,Apex Supplies,4.6,Air,38,37,67,20,1002,2,2025-03-19,2025-03-20,2509.5,Delayed
+ORD-00507,2026-06-22,West,WH-Ahmedabad,P006,Office Chair,Furniture,Evergreen Imports,3.8,Road,75,68,38,12,1021,5,2026-06-28,2026-06-28,2030.97,On-Time
+ORD-00508,2025-06-02,East,WH-Kolkata,P007,Study Desk,Furniture,Apex Supplies,2.9,Rail,131,90,2,3,971,7,2025-06-11,2025-06-11,1346.44,On-Time
+ORD-00509,2026-08-28,North,WH-Delhi,P017,Air Purifier,Appliances,FirstLine Products,4.3,Road,57,53,5,3,1002,4,2026-09-03,2026-09-04,1157.53,Delayed
+ORD-00510,2025-06-10,East,WH-Kolkata,P007,Study Desk,Furniture,Delta Wholesale,4.2,Rail,18,18,16,6,971,7,2025-06-19,2025-06-19,305.47,On-Time
+ORD-00511,2026-09-28,West,WH-Mumbai,P002,Keyboard,Electronics,FirstLine Products,3.3,Road,50,46,90,30,1514,3,2026-10-04,2026-10-04,1248.61,On-Time
+ORD-00512,2025-01-12,East,WH-Kolkata,P003,USB-C Cable,Electronics,FirstLine Products,3.2,Courier,149,140,48,15,971,4,2025-01-17,2025-01-17,5305.24,On-Time
+ORD-00513,2025-01-23,West,WH-Ahmedabad,P012,Marker Set,Stationery,CoreLink Distribution,3.3,Rail,41,40,64,20,1021,7,2025-02-01,2025-02-01,686.1,On-Time
+ORD-00514,2025-04-16,North,WH-Delhi,P006,Office Chair,Furniture,FirstLine Products,4.3,Rail,64,59,25,7,1002,12,2025-04-25,2025-04-25,813.43,On-Time
+ORD-00515,2025-07-03,East,WH-Bhubaneswar,P009,Notebook Pack,Stationery,BluePeak Traders,3.2,Rail,132,88,54,55,920,8,2025-07-12,2025-07-12,1220.6,On-Time
+ORD-00516,2025-05-18,South,WH-Chennai,P020,Extension Board,Electronics,Delta Wholesale,3.7,Courier,51,50,113,29,1170,2,2025-05-23,2025-05-23,1875.66,On-Time
+ORD-00517,2026-01-30,South,WH-Bengaluru,P010,Printer Paper,Stationery,Evergreen Imports,4.2,Road,69,65,119,53,1006,5,2026-02-05,2026-02-06,1486.37,Delayed
+ORD-00518,2026-01-17,West,WH-Ahmedabad,P001,Wireless Mouse,Electronics,FirstLine Products,4.4,Road,101,97,35,31,1021,2,2026-01-23,2026-01-23,2472.25,On-Time
+ORD-00519,2025-06-12,East,WH-Kolkata,P011,Ball Pen Pack,Stationery,CoreLink Distribution,3.4,Road,47,44,164,58,971,6,2025-06-18,2025-06-18,1299.67,On-Time
+ORD-00520,2026-02-20,West,WH-Ahmedabad,P015,Desk Lamp,Home & Living,BluePeak Traders,4.8,Road,36,33,31,17,1021,2,2026-02-26,2026-02-26,677.03,On-Time
+ORD-00521,2025-04-20,North,WH-Delhi,P009,Notebook Pack,Stationery,FirstLine Products,3.4,Road,53,51,72,25,1002,4,2025-04-26,2025-04-26,1279.37,On-Time
+ORD-00522,2026-10-08,North,WH-Chandigarh,P011,Ball Pen Pack,Stationery,Apex Supplies,4.2,Rail,52,36,6,76,1335,11,2026-10-17,2026-10-17,589.61,On-Time
+ORD-00523,2025-03-23,West,WH-Mumbai,P020,Extension Board,Electronics,Delta Wholesale,4.3,Rail,111,107,23,21,1514,6,2025-04-01,2025-04-03,1647.8,Delayed
+ORD-00524,2026-06-24,North,WH-Chandigarh,P019,Mixer Grinder,Appliances,Apex Supplies,4.1,Courier,39,37,38,12,1335,4,2026-06-29,2026-07-03,1451.44,Delayed
+ORD-00525,2025-10-08,South,WH-Bengaluru,P009,Notebook Pack,Stationery,Delta Wholesale,3.6,Road,109,99,118,30,1006,5,2025-10-14,2025-10-14,2009.62,On-Time
+ORD-00526,2026-02-24,West,WH-Ahmedabad,P014,Food Container Set,Home & Living,Delta Wholesale,4.2,Road,83,79,25,19,1021,7,2026-03-02,2026-03-02,1613.1,On-Time
+ORD-00527,2025-10-04,South,WH-Bengaluru,P010,Printer Paper,Stationery,BluePeak Traders,4.6,Road,69,66,131,34,1006,5,2025-10-10,2025-10-10,1509.84,On-Time
+ORD-00528,2026-08-15,North,WH-Delhi,P001,Wireless Mouse,Electronics,Evergreen Imports,3.5,Road,19,9,27,34,1002,6,2026-08-21,2026-08-21,196.0,On-Time
+ORD-00529,2026-06-06,North,WH-Delhi,P017,Air Purifier,Appliances,Apex Supplies,4.8,Air,12,12,12,7,1002,2,2026-06-09,2026-06-09,714.19,On-Time
+ORD-00530,2025-08-03,West,WH-Mumbai,P003,USB-C Cable,Electronics,Apex Supplies,3.7,Air,38,37,21,18,1514,1,2025-08-06,2025-08-06,2320.29,On-Time
+ORD-00531,2026-06-04,West,WH-Mumbai,P015,Desk Lamp,Home & Living,Evergreen Imports,4.2,Road,78,75,68,21,1514,3,2026-06-10,2026-06-13,2198.66,Delayed
+ORD-00532,2025-07-20,North,WH-Chandigarh,P002,Keyboard,Electronics,BluePeak Traders,4.6,Road,114,107,67,23,1335,5,2025-07-26,2025-07-26,2955.06,On-Time
+ORD-00533,2025-06-02,East,WH-Bhubaneswar,P011,Ball Pen Pack,Stationery,FirstLine Products,4.1,Road,108,102,127,40,920,5,2025-06-08,2025-06-08,2380.12,On-Time
+ORD-00534,2025-05-24,East,WH-Kolkata,P002,Keyboard,Electronics,BluePeak Traders,3.3,Rail,77,73,34,26,971,5,2025-06-02,2025-06-02,1195.98,On-Time
+ORD-00535,2025-06-05,North,WH-Chandigarh,P008,Storage Rack,Furniture,BluePeak Traders,4.7,Road,109,106,8,5,1335,5,2025-06-11,2025-06-11,2736.04,On-Time
+ORD-00536,2026-02-22,South,WH-Bengaluru,P015,Desk Lamp,Home & Living,FirstLine Products,3.9,Road,58,53,41,15,1006,8,2026-02-28,2026-03-02,1363.01,Delayed
+ORD-00537,2026-10-16,West,WH-Ahmedabad,P017,Air Purifier,Appliances,Delta Wholesale,3.7,Courier,13,13,29,8,1021,2,2026-10-21,2026-10-21,452.39,On-Time
+ORD-00538,2025-02-16,South,WH-Chennai,P012,Marker Set,Stationery,FirstLine Products,4.6,Road,98,96,47,26,1170,8,2025-02-22,2025-02-22,2260.72,On-Time
+ORD-00539,2026-09-06,East,WH-Kolkata,P016,Cotton Towel Set,Home & Living,BluePeak Traders,4.4,Road,110,104,38,22,971,4,2026-09-12,2026-09-12,3036.74,On-Time
+ORD-00540,2025-05-22,South,WH-Bengaluru,P013,Water Bottle,Home & Living,BluePeak Traders,3.7,Air,129,121,142,37,1006,1,2025-05-25,2025-05-27,6212.02,Delayed
+ORD-00541,2025-01-03,West,WH-Ahmedabad,P011,Ball Pen Pack,Stationery,Delta Wholesale,4.6,Road,129,122,83,41,1021,7,2025-01-09,2025-01-12,3113.96,Delayed
+ORD-00542,2025-09-12,South,WH-Chennai,P012,Marker Set,Stationery,BluePeak Traders,3.9,Rail,96,91,93,37,1170,5,2025-09-21,2025-09-21,1152.43,On-Time
+ORD-00543,2025-06-06,South,WH-Bengaluru,P012,Marker Set,Stationery,CoreLink Distribution,4.0,Road,56,55,87,36,1006,6,2025-06-12,2025-06-13,1527.26,Delayed
+ORD-00544,2025-06-25,South,WH-Chennai,P008,Storage Rack,Furniture,FirstLine Products,4.1,Road,120,88,2,5,1170,6,2025-07-01,2025-07-01,2256.89,On-Time
+ORD-00545,2025-05-13,North,WH-Delhi,P011,Ball Pen Pack,Stationery,Apex Supplies,4.4,Road,75,71,56,48,1002,3,2025-05-19,2025-05-19,1586.49,On-Time
+ORD-00546,2025-01-13,East,WH-Kolkata,P016,Cotton Towel Set,Home & Living,Apex Supplies,4.4,Road,55,51,37,26,971,5,2025-01-19,2025-01-19,1124.32,On-Time
+ORD-00547,2026-10-02,East,WH-Bhubaneswar,P001,Wireless Mouse,Electronics,Delta Wholesale,3.9,Rail,109,102,99,27,920,10,2026-10-11,2026-10-11,1651.5,On-Time
+ORD-00548,2025-01-11,East,WH-Bhubaneswar,P012,Marker Set,Stationery,Evergreen Imports,3.2,Road,68,61,49,23,920,4,2025-01-17,2025-01-19,1629.98,Delayed
+ORD-00549,2026-08-29,West,WH-Mumbai,P009,Notebook Pack,Stationery,FirstLine Products,4.1,Courier,148,141,129,57,1514,7,2026-09-03,2026-09-04,4814.58,Delayed
+ORD-00550,2025-10-10,East,WH-Kolkata,P008,Storage Rack,Furniture,BluePeak Traders,4.1,Road,78,74,22,7,971,3,2025-10-16,2025-10-16,1712.94,On-Time
+ORD-00551,2025-12-12,East,WH-Bhubaneswar,P001,Wireless Mouse,Electronics,Apex Supplies,3.8,Road,85,81,86,24,920,1,2025-12-18,2025-12-18,2217.2,On-Time
+ORD-00552,2025-10-24,East,WH-Bhubaneswar,P015,Desk Lamp,Home & Living,BluePeak Traders,3.7,Road,77,76,16,8,920,6,2025-10-30,2025-10-30,1832.36,On-Time
+ORD-00553,2026-01-10,West,WH-Ahmedabad,P014,Food Container Set,Home & Living,Delta Wholesale,5.0,Road,78,55,19,33,1021,5,2026-01-16,2026-01-19,1508.61,Delayed
+ORD-00554,2026-04-08,North,WH-Delhi,P018,Electric Kettle,Appliances,CoreLink Distribution,5.0,Road,56,51,11,11,1002,7,2026-04-14,2026-04-16,1116.83,Delayed
+ORD-00555,2025-08-06,East,WH-Bhubaneswar,P019,Mixer Grinder,Appliances,BluePeak Traders,4.3,Road,20,20,17,9,920,3,2025-08-12,2025-08-12,578.23,On-Time
+ORD-00556,2025-09-26,West,WH-Mumbai,P007,Study Desk,Furniture,Apex Supplies,4.8,Road,135,98,0,5,1514,7,2025-10-02,2025-10-04,2476.49,Delayed
+ORD-00557,2025-08-13,North,WH-Chandigarh,P020,Extension Board,Electronics,CoreLink Distribution,3.8,Road,122,112,14,13,1335,2,2025-08-19,2025-08-19,3138.38,On-Time
+ORD-00558,2026-09-27,South,WH-Bengaluru,P019,Mixer Grinder,Appliances,Apex Supplies,3.7,Road,57,36,5,11,1006,6,2026-10-03,2026-10-03,743.37,On-Time
+ORD-00559,2025-12-22,West,WH-Ahmedabad,P018,Electric Kettle,Appliances,Delta Wholesale,3.9,Road,21,20,28,10,1021,2,2025-12-28,2025-12-28,455.79,On-Time
+ORD-00560,2025-09-14,West,WH-Mumbai,P018,Electric Kettle,Appliances,FirstLine Products,4.3,Courier,107,76,3,9,1514,3,2025-09-19,2025-09-19,3056.03,On-Time
+ORD-00561,2025-09-18,North,WH-Delhi,P019,Mixer Grinder,Appliances,FirstLine Products,3.9,Air,123,117,18,10,1002,1,2025-09-21,2025-09-21,7796.8,On-Time
+ORD-00562,2025-09-01,North,WH-Chandigarh,P011,Ball Pen Pack,Stationery,Evergreen Imports,3.6,Road,75,44,46,56,1335,5,2025-09-07,2025-09-09,1340.34,Delayed
+ORD-00563,2026-05-19,West,WH-Ahmedabad,P017,Air Purifier,Appliances,FirstLine Products,3.8,Air,22,22,15,5,1021,3,2026-05-22,2026-05-22,1232.3,On-Time
+ORD-00564,2026-06-20,East,WH-Bhubaneswar,P015,Desk Lamp,Home & Living,BluePeak Traders,3.1,Rail,68,64,70,23,920,12,2026-06-29,2026-06-29,983.9,On-Time
+ORD-00565,2026-01-30,South,WH-Chennai,P018,Electric Kettle,Appliances,FirstLine Products,4.6,Courier,78,75,61,17,1170,2,2026-02-04,2026-02-05,2803.02,Delayed
+ORD-00566,2026-10-02,South,WH-Chennai,P005,LED Monitor,Electronics,CoreLink Distribution,5.0,Road,126,121,35,9,1170,3,2026-10-08,2026-10-09,3534.28,Delayed
+ORD-00567,2026-02-21,East,WH-Kolkata,P013,Water Bottle,Home & Living,CoreLink Distribution,4.1,Road,105,99,56,47,971,4,2026-02-27,2026-02-27,2609.99,On-Time
+ORD-00568,2026-10-21,North,WH-Chandigarh,P003,USB-C Cable,Electronics,Apex Supplies,4.5,Air,64,56,28,18,1335,1,2026-10-24,2026-10-24,3966.37,On-Time
+ORD-00569,2025-02-26,North,WH-Chandigarh,P003,USB-C Cable,Electronics,CoreLink Distribution,4.1,Courier,54,54,16,11,1335,1,2025-03-03,2025-03-03,1824.0,On-Time
+ORD-00570,2025-03-06,West,WH-Ahmedabad,P016,Cotton Towel Set,Home & Living,FirstLine Products,3.7,Road,92,61,16,18,1021,6,2025-03-12,2025-03-13,1635.54,Delayed
+ORD-00571,2025-08-25,North,WH-Chandigarh,P014,Food Container Set,Home & Living,Apex Supplies,3.3,Road,65,63,84,25,1335,7,2025-08-31,2025-08-31,1901.34,On-Time
+ORD-00572,2025-11-27,South,WH-Bengaluru,P017,Air Purifier,Appliances,Evergreen Imports,4.4,Air,109,101,21,8,1006,5,2025-11-30,2025-11-30,5541.05,On-Time
+ORD-00573,2025-05-02,West,WH-Mumbai,P004,Bluetooth Speaker,Electronics,CoreLink Distribution,2.8,Rail,85,77,118,32,1514,11,2025-05-11,2025-05-12,1203.99,Delayed
+ORD-00574,2026-04-04,South,WH-Chennai,P009,Notebook Pack,Stationery,Evergreen Imports,4.4,Rail,148,143,71,26,1170,3,2026-04-13,2026-04-13,1835.45,On-Time
+ORD-00575,2026-08-22,South,WH-Bengaluru,P018,Electric Kettle,Appliances,Evergreen Imports,4.0,Courier,6,6,10,8,1006,3,2026-08-27,2026-08-27,194.26,On-Time
+ORD-00576,2026-04-21,North,WH-Chandigarh,P015,Desk Lamp,Home & Living,FirstLine Products,3.2,Rail,111,74,18,23,1335,10,2026-04-30,2026-04-30,1174.38,On-Time
+ORD-00577,2025-06-13,South,WH-Chennai,P004,Bluetooth Speaker,Electronics,CoreLink Distribution,3.8,Road,7,7,56,45,1170,2,2025-06-19,2025-06-20,170.37,Delayed
+ORD-00578,2026-09-17,East,WH-Bhubaneswar,P003,USB-C Cable,Electronics,Evergreen Imports,3.0,Rail,48,47,63,17,920,5,2026-09-26,2026-09-26,736.34,On-Time
+ORD-00579,2025-07-03,North,WH-Delhi,P010,Printer Paper,Stationery,BluePeak Traders,4.1,Road,27,26,128,37,1002,5,2025-07-09,2025-07-09,610.54,On-Time
+ORD-00580,2026-02-21,North,WH-Chandigarh,P004,Bluetooth Speaker,Electronics,Apex Supplies,4.3,Road,135,125,84,42,1335,5,2026-02-27,2026-03-01,3160.9,Delayed
+ORD-00581,2026-03-27,East,WH-Kolkata,P009,Notebook Pack,Stationery,Evergreen Imports,3.2,Courier,65,46,21,43,971,1,2026-04-01,2026-04-01,2179.79,On-Time
+ORD-00582,2026-11-04,East,WH-Bhubaneswar,P007,Study Desk,Furniture,Apex Supplies,4.4,Road,33,24,5,7,920,8,2026-11-10,2026-11-12,544.98,Delayed
+ORD-00583,2026-07-18,East,WH-Kolkata,P003,USB-C Cable,Electronics,CoreLink Distribution,4.3,Road,91,60,12,20,971,5,2026-07-24,2026-07-25,1343.29,Delayed
+ORD-00584,2025-04-07,South,WH-Chennai,P018,Electric Kettle,Appliances,Evergreen Imports,4.4,Road,117,111,71,18,1170,3,2025-04-13,2025-04-13,2454.73,On-Time
+ORD-00585,2026-06-12,West,WH-Mumbai,P001,Wireless Mouse,Electronics,Delta Wholesale,4.4,Road,131,124,61,35,1514,6,2026-06-18,2026-06-18,3397.75,On-Time
+ORD-00586,2026-01-22,East,WH-Bhubaneswar,P018,Electric Kettle,Appliances,FirstLine Products,3.4,Air,145,97,6,8,920,1,2026-01-25,2026-01-25,5421.16,On-Time
+ORD-00587,2026-06-05,North,WH-Chandigarh,P010,Printer Paper,Stationery,Evergreen Imports,3.9,Road,29,18,1,44,1335,3,2026-06-11,2026-06-14,481.5,Delayed
+ORD-00588,2026-02-25,North,WH-Chandigarh,P004,Bluetooth Speaker,Electronics,Apex Supplies,4.4,Road,125,118,26,20,1335,7,2026-03-03,2026-03-03,2573.22,On-Time
+ORD-00589,2025-12-10,East,WH-Kolkata,P012,Marker Set,Stationery,CoreLink Distribution,4.5,Courier,76,74,85,39,971,6,2025-12-15,2025-12-15,2990.92,On-Time
+ORD-00590,2026-03-12,North,WH-Chandigarh,P011,Ball Pen Pack,Stationery,CoreLink Distribution,3.4,Road,101,96,274,77,1335,6,2026-03-18,2026-03-18,2387.7,On-Time
+ORD-00591,2025-07-23,East,WH-Kolkata,P001,Wireless Mouse,Electronics,Apex Supplies,4.6,Courier,10,10,54,26,971,3,2025-07-28,2025-07-28,457.16,On-Time
+ORD-00592,2025-04-05,South,WH-Chennai,P018,Electric Kettle,Appliances,BluePeak Traders,4.7,Courier,37,34,15,8,1170,4,2025-04-10,2025-04-10,1518.47,On-Time
+ORD-00593,2026-06-25,West,WH-Ahmedabad,P016,Cotton Towel Set,Home & Living,Delta Wholesale,4.2,Road,148,91,16,21,1021,3,2026-07-01,2026-07-01,2157.1,On-Time
+ORD-00594,2026-05-04,East,WH-Bhubaneswar,P012,Marker Set,Stationery,Apex Supplies,3.8,Road,33,31,44,21,920,4,2026-05-10,2026-05-10,676.99,On-Time
+ORD-00595,2026-09-02,North,WH-Delhi,P013,Water Bottle,Home & Living,Apex Supplies,4.1,Road,132,126,117,39,1002,4,2026-09-08,2026-09-08,2696.69,On-Time
+ORD-00596,2025-09-17,West,WH-Mumbai,P001,Wireless Mouse,Electronics,Apex Supplies,3.8,Rail,121,114,94,30,1514,8,2025-09-26,2025-09-27,1796.78,Delayed
+ORD-00597,2025-09-23,South,WH-Chennai,P019,Mixer Grinder,Appliances,Evergreen Imports,4.2,Road,148,137,14,8,1170,5,2025-09-29,2025-10-02,3383.66,Delayed
+ORD-00598,2026-08-02,South,WH-Chennai,P008,Storage Rack,Furniture,CoreLink Distribution,4.6,Air,19,16,2,12,1170,1,2026-08-05,2026-08-05,1145.9,On-Time
+ORD-00599,2025-10-19,North,WH-Delhi,P019,Mixer Grinder,Appliances,CoreLink Distribution,4.3,Courier,47,44,8,4,1002,4,2025-10-24,2025-10-24,1509.81,On-Time
+ORD-00600,2026-05-02,North,WH-Delhi,P014,Food Container Set,Home & Living,Delta Wholesale,3.6,Road,87,80,53,26,1002,3,2026-05-08,2026-05-08,1711.48,On-Time
+ORD-00601,2025-12-31,West,WH-Mumbai,P006,Office Chair,Furniture,BluePeak Traders,3.5,Road,81,77,17,6,1514,5,2026-01-06,2026-01-08,1602.53,Delayed
+ORD-00602,2025-07-07,South,WH-Chennai,P019,Mixer Grinder,Appliances,CoreLink Distribution,3.8,Road,12,5,3,9,1170,6,2025-07-13,2025-07-13,123.19,On-Time
+ORD-00603,2026-04-30,East,WH-Bhubaneswar,P014,Food Container Set,Home & Living,Delta Wholesale,3.9,Road,60,42,31,35,920,7,2026-05-06,2026-05-08,1118.86,Delayed
+ORD-00604,2025-12-04,East,WH-Bhubaneswar,P018,Electric Kettle,Appliances,FirstLine Products,4.5,Rail,120,80,12,14,920,5,2025-12-13,2025-12-13,1116.09,On-Time
+ORD-00605,2026-07-14,East,WH-Bhubaneswar,P001,Wireless Mouse,Electronics,Evergreen Imports,4.5,Air,9,9,73,20,920,2,2026-07-17,2026-07-17,501.6,On-Time
+ORD-00606,2026-10-25,West,WH-Ahmedabad,P015,Desk Lamp,Home & Living,FirstLine Products,3.2,Road,50,47,20,20,1021,4,2026-10-31,2026-10-31,1290.63,On-Time
+ORD-00607,2025-12-30,North,WH-Chandigarh,P006,Office Chair,Furniture,Apex Supplies,4.4,Rail,148,100,4,11,1335,8,2026-01-08,2026-01-08,1432.05,On-Time
+ORD-00608,2025-08-05,North,WH-Chandigarh,P018,Electric Kettle,Appliances,Apex Supplies,4.5,Courier,60,35,1,11,1335,1,2025-08-10,2025-08-10,1375.19,On-Time
+ORD-00609,2025-03-17,East,WH-Kolkata,P003,USB-C Cable,Electronics,FirstLine Products,3.9,Road,39,37,60,18,971,3,2025-03-23,2025-03-24,800.13,Delayed
+ORD-00610,2025-03-27,East,WH-Kolkata,P001,Wireless Mouse,Electronics,CoreLink Distribution,3.9,Road,66,60,125,34,971,3,2025-04-02,2025-04-02,1785.83,On-Time
+ORD-00611,2026-01-26,East,WH-Kolkata,P016,Cotton Towel Set,Home & Living,BluePeak Traders,4.5,Rail,49,47,40,13,971,6,2026-02-04,2026-02-04,752.6,On-Time
+ORD-00612,2026-05-06,South,WH-Chennai,P008,Storage Rack,Furniture,Apex Supplies,4.6,Road,111,106,30,11,1170,2,2026-05-12,2026-05-15,2283.21,Delayed
+ORD-00613,2025-09-21,South,WH-Chennai,P009,Notebook Pack,Stationery,BluePeak Traders,3.8,Rail,68,65,40,31,1170,5,2025-09-30,2025-09-30,961.74,On-Time
+ORD-00614,2026-04-28,West,WH-Ahmedabad,P017,Air Purifier,Appliances,Delta Wholesale,4.4,Road,35,32,21,7,1021,4,2026-05-04,2026-05-04,909.86,On-Time
+ORD-00615,2026-05-17,South,WH-Chennai,P020,Extension Board,Electronics,Evergreen Imports,3.5,Road,39,27,8,18,1170,1,2026-05-23,2026-05-24,728.09,Delayed
+ORD-00616,2026-08-23,South,WH-Chennai,P019,Mixer Grinder,Appliances,Evergreen Imports,4.5,Air,84,82,22,12,1170,4,2026-08-26,2026-08-26,5551.17,On-Time
+ORD-00617,2025-12-15,East,WH-Kolkata,P013,Water Bottle,Home & Living,CoreLink Distribution,3.8,Road,106,98,70,50,971,6,2025-12-21,2025-12-23,2867.86,Delayed
+ORD-00618,2026-04-16,North,WH-Chandigarh,P004,Bluetooth Speaker,Electronics,Evergreen Imports,4.2,Road,113,108,78,43,1335,10,2026-04-22,2026-04-22,2749.21,On-Time
+ORD-00619,2026-03-09,South,WH-Bengaluru,P009,Notebook Pack,Stationery,Apex Supplies,3.6,Courier,149,138,171,54,1006,4,2026-03-14,2026-03-14,6174.86,On-Time
+ORD-00620,2026-11-14,East,WH-Bhubaneswar,P007,Study Desk,Furniture,FirstLine Products,3.7,Rail,28,27,6,6,920,7,2026-11-23,2026-11-25,530.59,Delayed
+ORD-00621,2025-05-02,East,WH-Bhubaneswar,P003,USB-C Cable,Electronics,CoreLink Distribution,4.6,Rail,47,42,48,14,920,9,2025-05-11,2025-05-11,615.36,On-Time
+ORD-00622,2025-09-26,East,WH-Bhubaneswar,P020,Extension Board,Electronics,BluePeak Traders,4.1,Road,97,90,53,14,920,6,2025-10-02,2025-10-02,2435.31,On-Time
+ORD-00623,2025-07-15,West,WH-Mumbai,P016,Cotton Towel Set,Home & Living,CoreLink Distribution,3.5,Road,91,84,83,27,1514,4,2025-07-21,2025-07-21,2384.69,On-Time
+ORD-00624,2026-08-13,North,WH-Delhi,P002,Keyboard,Electronics,Apex Supplies,3.6,Road,8,6,12,30,1002,3,2026-08-19,2026-08-20,140.43,Delayed
+ORD-00625,2026-02-20,East,WH-Bhubaneswar,P010,Printer Paper,Stationery,CoreLink Distribution,4.8,Air,33,33,100,53,920,1,2026-02-23,2026-02-24,2584.81,Delayed
+ORD-00626,2026-06-06,West,WH-Mumbai,P018,Electric Kettle,Appliances,FirstLine Products,4.3,Courier,16,15,16,13,1514,5,2026-06-11,2026-06-11,592.17,On-Time
+ORD-00627,2026-07-23,East,WH-Bhubaneswar,P019,Mixer Grinder,Appliances,Apex Supplies,3.8,Rail,36,35,5,4,920,9,2026-08-01,2026-08-01,563.25,On-Time
+ORD-00628,2026-08-01,South,WH-Chennai,P005,LED Monitor,Electronics,Apex Supplies,3.2,Road,11,11,15,5,1170,1,2026-08-07,2026-08-08,288.91,Delayed
+ORD-00629,2025-02-11,West,WH-Ahmedabad,P002,Keyboard,Electronics,Delta Wholesale,4.7,Road,97,93,59,30,1021,7,2025-02-17,2025-02-20,2556.15,Delayed
+ORD-00630,2025-08-09,North,WH-Chandigarh,P013,Water Bottle,Home & Living,Delta Wholesale,3.7,Courier,10,10,74,43,1335,7,2025-08-14,2025-08-14,366.69,On-Time
+ORD-00631,2026-08-07,West,WH-Ahmedabad,P014,Food Container Set,Home & Living,Apex Supplies,4.4,Road,72,52,9,18,1021,6,2026-08-13,2026-08-13,1210.99,On-Time
+ORD-00632,2025-01-19,West,WH-Mumbai,P014,Food Container Set,Home & Living,FirstLine Products,4.1,Road,70,67,72,18,1514,1,2025-01-25,2025-01-25,1436.25,On-Time
+ORD-00633,2025-03-02,East,WH-Kolkata,P013,Water Bottle,Home & Living,CoreLink Distribution,3.4,Courier,104,97,75,26,971,6,2025-03-07,2025-03-07,3895.29,On-Time
+ORD-00634,2026-09-29,West,WH-Ahmedabad,P010,Printer Paper,Stationery,BluePeak Traders,3.6,Rail,65,44,5,29,1021,7,2026-10-08,2026-10-09,656.94,Delayed
+ORD-00635,2026-07-14,North,WH-Chandigarh,P004,Bluetooth Speaker,Electronics,CoreLink Distribution,3.7,Road,36,33,98,43,1335,8,2026-07-20,2026-07-23,724.04,Delayed
+ORD-00636,2026-09-07,South,WH-Chennai,P017,Air Purifier,Appliances,FirstLine Products,3.7,Road,58,54,30,9,1170,5,2026-09-13,2026-09-14,1314.87,Delayed
+ORD-00637,2025-01-08,South,WH-Bengaluru,P006,Office Chair,Furniture,Apex Supplies,3.7,Road,55,54,23,8,1006,4,2025-01-14,2025-01-17,1332.37,Delayed
+ORD-00638,2025-11-02,South,WH-Bengaluru,P006,Office Chair,Furniture,Apex Supplies,4.4,Rail,41,39,16,5,1006,11,2025-11-11,2025-11-11,639.66,On-Time
+ORD-00639,2026-06-09,North,WH-Delhi,P018,Electric Kettle,Appliances,Evergreen Imports,3.7,Road,94,91,80,20,1002,4,2026-06-15,2026-06-15,2578.25,On-Time
+ORD-00640,2025-10-09,North,WH-Chandigarh,P012,Marker Set,Stationery,Apex Supplies,3.6,Rail,116,103,121,33,1335,8,2025-10-18,2025-10-18,1439.43,On-Time
+ORD-00641,2026-01-25,East,WH-Kolkata,P015,Desk Lamp,Home & Living,FirstLine Products,3.8,Road,92,88,56,14,971,2,2026-01-31,2026-02-02,1963.23,Delayed
+ORD-00642,2026-09-18,North,WH-Delhi,P017,Air Purifier,Appliances,BluePeak Traders,3.4,Rail,28,27,12,4,1002,11,2026-09-27,2026-09-27,415.17,On-Time
+ORD-00643,2025-09-01,West,WH-Ahmedabad,P018,Electric Kettle,Appliances,BluePeak Traders,3.6,Rail,52,45,16,14,1021,9,2025-09-10,2025-09-10,797.28,On-Time
+ORD-00644,2025-12-23,North,WH-Delhi,P012,Marker Set,Stationery,Delta Wholesale,4.0,Air,52,51,70,23,1002,1,2025-12-26,2025-12-28,3584.68,Delayed
+ORD-00645,2025-12-19,North,WH-Chandigarh,P017,Air Purifier,Appliances,Apex Supplies,4.2,Air,13,12,15,9,1335,2,2025-12-22,2025-12-24,850.66,Delayed
+ORD-00646,2026-07-16,West,WH-Mumbai,P010,Printer Paper,Stationery,Delta Wholesale,4.4,Air,96,90,68,43,1514,1,2026-07-19,2026-07-19,5815.03,On-Time
+ORD-00647,2025-09-14,South,WH-Bengaluru,P015,Desk Lamp,Home & Living,Evergreen Imports,4.7,Road,48,46,50,13,1006,1,2025-09-20,2025-09-20,918.16,On-Time
+ORD-00648,2026-04-20,East,WH-Bhubaneswar,P003,USB-C Cable,Electronics,Apex Supplies,4.4,Road,62,58,62,19,920,3,2026-04-26,2026-04-26,1271.84,On-Time
+ORD-00649,2025-02-09,West,WH-Ahmedabad,P012,Marker Set,Stationery,Evergreen Imports,3.4,Road,107,103,61,29,1021,5,2025-02-15,2025-02-15,2377.7,On-Time
+ORD-00650,2025-02-26,North,WH-Delhi,P018,Electric Kettle,Appliances,Evergreen Imports,3.7,Road,111,107,44,18,1002,9,2025-03-04,2025-03-05,2264.19,Delayed
+ORD-00651,2025-05-08,West,WH-Ahmedabad,P017,Air Purifier,Appliances,Delta Wholesale,4.6,Road,74,67,10,5,1021,4,2025-05-14,2025-05-14,1772.95,On-Time
+ORD-00652,2025-12-14,East,WH-Bhubaneswar,P006,Office Chair,Furniture,Apex Supplies,4.9,Road,85,83,21,10,920,6,2025-12-20,2025-12-20,2167.55,On-Time
+ORD-00653,2026-06-14,South,WH-Chennai,P003,USB-C Cable,Electronics,CoreLink Distribution,4.6,Road,81,51,11,20,1170,7,2026-06-20,2026-06-20,1233.97,On-Time
+ORD-00654,2026-08-18,West,WH-Mumbai,P006,Office Chair,Furniture,CoreLink Distribution,3.9,Rail,119,111,47,12,1514,10,2026-08-27,2026-08-30,1748.59,Delayed
+ORD-00655,2026-05-15,West,WH-Mumbai,P014,Food Container Set,Home & Living,Evergreen Imports,2.8,Road,138,132,36,18,1514,3,2026-05-21,2026-05-25,3132.87,Delayed
+ORD-00656,2025-01-08,South,WH-Bengaluru,P020,Extension Board,Electronics,Delta Wholesale,3.6,Road,111,107,40,27,1006,3,2025-01-14,2025-01-14,2239.65,On-Time
+ORD-00657,2025-06-09,South,WH-Chennai,P005,LED Monitor,Electronics,Evergreen Imports,3.9,Road,5,5,10,10,1170,1,2025-06-15,2025-06-15,114.42,On-Time
+ORD-00658,2026-07-11,East,WH-Bhubaneswar,P015,Desk Lamp,Home & Living,FirstLine Products,3.5,Road,109,102,60,17,920,3,2026-07-17,2026-07-19,2840.77,Delayed
+ORD-00659,2026-02-23,East,WH-Kolkata,P009,Notebook Pack,Stationery,Apex Supplies,4.3,Courier,92,88,143,57,971,3,2026-02-28,2026-03-01,4399.7,Delayed
+ORD-00660,2026-01-25,South,WH-Chennai,P015,Desk Lamp,Home & Living,CoreLink Distribution,4.3,Road,59,58,17,8,1170,5,2026-01-31,2026-01-31,1432.41,On-Time
+ORD-00661,2026-04-15,West,WH-Mumbai,P015,Desk Lamp,Home & Living,Evergreen Imports,4.0,Road,49,34,8,20,1514,5,2026-04-21,2026-04-24,980.83,Delayed
+ORD-00662,2026-11-04,South,WH-Bengaluru,P004,Bluetooth Speaker,Electronics,Evergreen Imports,4.1,Road,139,103,2,20,1006,6,2026-11-10,2026-11-10,2210.49,On-Time
+ORD-00663,2025-02-08,East,WH-Bhubaneswar,P007,Study Desk,Furniture,BluePeak Traders,3.3,Road,73,69,15,6,920,3,2025-02-14,2025-02-14,1816.48,On-Time
+ORD-00664,2026-05-05,West,WH-Mumbai,P006,Office Chair,Furniture,BluePeak Traders,4.1,Rail,12,11,26,12,1514,9,2026-05-14,2026-05-14,177.23,On-Time
+ORD-00665,2025-11-13,West,WH-Mumbai,P010,Printer Paper,Stationery,Delta Wholesale,4.5,Courier,146,138,52,23,1514,7,2025-11-18,2025-11-19,5853.21,Delayed
+ORD-00666,2026-10-17,South,WH-Bengaluru,P016,Cotton Towel Set,Home & Living,Delta Wholesale,4.5,Courier,144,98,14,21,1006,1,2026-10-22,2026-10-22,3436.49,On-Time
+ORD-00667,2026-07-23,East,WH-Bhubaneswar,P009,Notebook Pack,Stationery,Evergreen Imports,3.8,Courier,124,113,116,31,920,1,2026-07-28,2026-07-28,4522.07,On-Time
+ORD-00668,2025-08-30,South,WH-Bengaluru,P014,Food Container Set,Home & Living,CoreLink Distribution,3.8,Road,47,44,81,32,1006,4,2025-09-05,2025-09-05,910.66,On-Time
+ORD-00669,2026-09-09,North,WH-Delhi,P002,Keyboard,Electronics,Apex Supplies,4.8,Road,73,70,46,28,1002,7,2026-09-15,2026-09-15,1452.6,On-Time
+ORD-00670,2026-01-09,West,WH-Mumbai,P009,Notebook Pack,Stationery,Apex Supplies,4.0,Rail,69,47,25,27,1514,8,2026-01-18,2026-01-18,778.62,On-Time
+ORD-00671,2026-09-09,North,WH-Chandigarh,P010,Printer Paper,Stationery,Delta Wholesale,4.5,Road,51,48,52,42,1335,5,2026-09-15,2026-09-19,1359.12,Delayed
+ORD-00672,2025-04-17,South,WH-Bengaluru,P001,Wireless Mouse,Electronics,Delta Wholesale,3.6,Air,7,6,51,35,1006,1,2025-04-20,2025-04-20,374.57,On-Time
+ORD-00673,2025-05-08,North,WH-Delhi,P001,Wireless Mouse,Electronics,FirstLine Products,4.5,Road,39,34,66,28,1002,5,2025-05-14,2025-05-14,845.88,On-Time
+ORD-00674,2025-04-30,East,WH-Kolkata,P017,Air Purifier,Appliances,BluePeak Traders,4.4,Road,41,27,6,10,971,7,2025-05-06,2025-05-09,713.71,Delayed
+ORD-00675,2026-04-19,North,WH-Delhi,P004,Bluetooth Speaker,Electronics,Delta Wholesale,4.0,Courier,148,139,108,29,1002,4,2026-04-24,2026-04-24,5038.25,On-Time
+ORD-00676,2025-05-15,South,WH-Chennai,P002,Keyboard,Electronics,CoreLink Distribution,4.1,Rail,59,57,30,29,1170,5,2025-05-24,2025-05-24,977.49,On-Time
+ORD-00677,2025-11-02,North,WH-Delhi,P017,Air Purifier,Appliances,FirstLine Products,5.0,Road,32,21,3,5,1002,6,2025-11-08,2025-11-08,601.32,On-Time
+ORD-00678,2026-04-10,North,WH-Chandigarh,P010,Printer Paper,Stationery,FirstLine Products,4.1,Road,94,88,70,22,1335,7,2026-04-16,2026-04-17,2104.93,Delayed
+ORD-00679,2026-08-26,North,WH-Chandigarh,P012,Marker Set,Stationery,Evergreen Imports,3.3,Air,83,77,106,36,1335,4,2026-08-29,2026-08-29,5893.17,On-Time
+ORD-00680,2025-06-14,West,WH-Mumbai,P012,Marker Set,Stationery,Evergreen Imports,3.8,Road,116,79,35,39,1514,6,2025-06-20,2025-06-20,1916.8,On-Time
+ORD-00681,2026-08-26,North,WH-Chandigarh,P011,Ball Pen Pack,Stationery,Evergreen Imports,3.9,Courier,78,54,19,37,1335,3,2026-08-31,2026-08-31,2275.91,On-Time
+ORD-00682,2026-06-11,East,WH-Kolkata,P014,Food Container Set,Home & Living,FirstLine Products,3.5,Road,134,126,75,30,971,5,2026-06-17,2026-06-17,3006.51,On-Time
+ORD-00683,2026-02-24,North,WH-Delhi,P010,Printer Paper,Stationery,CoreLink Distribution,4.4,Road,106,98,47,44,1002,4,2026-03-02,2026-03-02,2608.27,On-Time
+ORD-00684,2026-07-12,North,WH-Delhi,P013,Water Bottle,Home & Living,Evergreen Imports,4.7,Road,141,134,46,34,1002,2,2026-07-18,2026-07-21,2939.67,Delayed
+ORD-00685,2026-03-23,West,WH-Mumbai,P014,Food Container Set,Home & Living,FirstLine Products,5.0,Rail,110,105,115,31,1514,6,2026-04-01,2026-04-01,1805.39,On-Time
+ORD-00686,2025-06-09,North,WH-Chandigarh,P005,LED Monitor,Electronics,Apex Supplies,3.8,Road,106,101,31,14,1335,6,2025-06-15,2025-06-15,2247.75,On-Time
+ORD-00687,2025-12-30,West,WH-Ahmedabad,P008,Storage Rack,Furniture,FirstLine Products,3.7,Courier,107,100,21,6,1021,6,2026-01-04,2026-01-04,3401.91,On-Time
+ORD-00688,2026-08-13,North,WH-Chandigarh,P007,Study Desk,Furniture,CoreLink Distribution,4.6,Road,82,58,0,6,1335,4,2026-08-19,2026-08-19,1336.96,On-Time
+ORD-00689,2025-11-26,East,WH-Bhubaneswar,P016,Cotton Towel Set,Home & Living,FirstLine Products,3.3,Road,84,80,31,20,920,3,2025-12-02,2025-12-02,2297.89,On-Time
+ORD-00690,2026-01-08,South,WH-Chennai,P013,Water Bottle,Home & Living,Evergreen Imports,4.0,Road,108,103,48,47,1170,4,2026-01-14,2026-01-14,2151.8,On-Time
+ORD-00691,2025-05-01,North,WH-Chandigarh,P018,Electric Kettle,Appliances,FirstLine Products,4.0,Road,36,20,9,11,1335,4,2025-05-07,2025-05-07,426.28,On-Time
+ORD-00692,2025-02-15,East,WH-Kolkata,P007,Study Desk,Furniture,CoreLink Distribution,3.2,Air,122,113,13,6,971,1,2025-02-18,2025-02-18,8133.64,On-Time
+ORD-00693,2026-01-24,East,WH-Bhubaneswar,P015,Desk Lamp,Home & Living,BluePeak Traders,3.8,Courier,79,73,58,18,920,4,2026-01-29,2026-02-01,3581.16,Delayed
+ORD-00694,2026-01-11,West,WH-Mumbai,P016,Cotton Towel Set,Home & Living,Delta Wholesale,3.8,Road,138,88,14,21,1514,5,2026-01-17,2026-01-17,2304.63,On-Time
+ORD-00695,2026-08-22,South,WH-Bengaluru,P014,Food Container Set,Home & Living,Apex Supplies,4.4,Courier,25,24,75,34,1006,5,2026-08-27,2026-08-27,976.49,On-Time
+ORD-00696,2025-10-09,East,WH-Bhubaneswar,P012,Marker Set,Stationery,Apex Supplies,2.5,Courier,54,50,54,16,920,8,2025-10-14,2025-10-15,2046.9,Delayed
+ORD-00697,2025-09-29,East,WH-Bhubaneswar,P005,LED Monitor,Electronics,Apex Supplies,3.7,Courier,91,88,24,10,920,1,2025-10-04,2025-10-04,3925.87,On-Time
+ORD-00698,2026-06-04,East,WH-Bhubaneswar,P020,Extension Board,Electronics,Evergreen Imports,3.6,Courier,108,100,33,12,920,3,2026-06-09,2026-06-10,3802.21,Delayed
+ORD-00699,2026-05-21,North,WH-Delhi,P013,Water Bottle,Home & Living,Delta Wholesale,4.4,Road,88,81,61,50,1002,2,2026-05-27,2026-05-27,2200.34,On-Time
+ORD-00700,2026-06-11,West,WH-Ahmedabad,P010,Printer Paper,Stationery,FirstLine Products,5.0,Road,127,125,106,28,1021,6,2026-06-17,2026-06-18,3239.98,Delayed
+ORD-00701,2025-11-17,North,WH-Delhi,P004,Bluetooth Speaker,Electronics,Evergreen Imports,4.7,Road,58,39,32,39,1002,7,2025-11-23,2025-11-23,1102.65,On-Time
+ORD-00702,2025-01-12,East,WH-Bhubaneswar,P010,Printer Paper,Stationery,CoreLink Distribution,4.5,Rail,128,118,77,50,920,2,2025-01-21,2025-01-21,2087.32,On-Time
+ORD-00703,2026-09-13,East,WH-Bhubaneswar,P016,Cotton Towel Set,Home & Living,Delta Wholesale,4.2,Road,21,14,12,17,920,6,2026-09-19,2026-09-19,374.8,On-Time
+ORD-00704,2026-09-06,South,WH-Chennai,P005,LED Monitor,Electronics,Apex Supplies,4.5,Road,124,121,18,5,1170,2,2026-09-12,2026-09-14,2944.65,Delayed
+ORD-00705,2026-11-09,South,WH-Bengaluru,P002,Keyboard,Electronics,Delta Wholesale,3.8,Rail,66,63,70,20,1006,9,2026-11-18,2026-11-18,1046.89,On-Time
+ORD-00706,2026-06-06,North,WH-Delhi,P013,Water Bottle,Home & Living,Delta Wholesale,3.1,Courier,69,66,157,49,1002,4,2026-06-11,2026-06-11,2577.81,On-Time
+ORD-00707,2026-11-26,East,WH-Bhubaneswar,P002,Keyboard,Electronics,BluePeak Traders,4.3,Courier,111,104,39,27,920,3,2026-12-01,2026-12-01,3843.35,On-Time
+ORD-00708,2026-12-07,West,WH-Mumbai,P016,Cotton Towel Set,Home & Living,FirstLine Products,3.0,Courier,145,137,46,21,1514,4,2026-12-12,2026-12-12,5812.86,On-Time
+ORD-00709,2025-05-31,West,WH-Ahmedabad,P016,Cotton Towel Set,Home & Living,Delta Wholesale,4.9,Air,101,93,86,22,1021,1,2025-06-03,2025-06-04,6354.77,Delayed
+ORD-00710,2026-10-26,West,WH-Ahmedabad,P019,Mixer Grinder,Appliances,Evergreen Imports,4.0,Rail,132,124,20,5,1021,9,2026-11-04,2026-11-04,1637.05,On-Time
+ORD-00711,2025-12-17,West,WH-Ahmedabad,P002,Keyboard,Electronics,FirstLine Products,2.5,Road,103,99,41,20,1021,4,2025-12-23,2025-12-23,2696.27,On-Time
+ORD-00712,2025-03-03,West,WH-Mumbai,P003,USB-C Cable,Electronics,Apex Supplies,2.9,Road,48,32,7,10,1514,2,2025-03-09,2025-03-11,952.7,Delayed
+ORD-00713,2026-07-21,West,WH-Mumbai,P010,Printer Paper,Stationery,CoreLink Distribution,3.2,Rail,21,13,4,23,1514,8,2026-07-30,2026-07-31,202.86,Delayed
+ORD-00714,2025-07-21,West,WH-Mumbai,P018,Electric Kettle,Appliances,Delta Wholesale,2.7,Road,110,82,9,11,1514,6,2025-07-27,2025-07-27,2065.27,On-Time
+ORD-00715,2026-09-29,North,WH-Delhi,P004,Bluetooth Speaker,Electronics,Evergreen Imports,4.4,Road,51,47,88,24,1002,6,2026-10-05,2026-10-06,1145.82,Delayed
+ORD-00716,2026-01-14,West,WH-Mumbai,P010,Printer Paper,Stationery,Apex Supplies,4.0,Road,111,107,64,27,1514,4,2026-01-20,2026-01-21,2826.83,Delayed
+ORD-00717,2026-03-08,East,WH-Kolkata,P015,Desk Lamp,Home & Living,CoreLink Distribution,3.8,Road,140,136,47,20,971,4,2026-03-14,2026-03-14,3538.49,On-Time
+ORD-00718,2025-03-30,West,WH-Mumbai,P005,LED Monitor,Electronics,Apex Supplies,3.8,Air,51,47,9,8,1514,2,2025-04-02,2025-04-05,3275.81,Delayed
+ORD-00719,2026-02-02,East,WH-Kolkata,P015,Desk Lamp,Home & Living,Delta Wholesale,4.4,Rail,116,86,2,21,971,7,2026-02-11,2026-02-11,1451.64,On-Time
+ORD-00720,2025-10-15,West,WH-Ahmedabad,P003,USB-C Cable,Electronics,CoreLink Distribution,4.7,Road,116,109,23,13,1021,6,2025-10-21,2025-10-21,2632.54,On-Time
+ORD-00721,2025-01-11,South,WH-Bengaluru,P011,Ball Pen Pack,Stationery,CoreLink Distribution,4.4,Road,74,55,40,41,1006,3,2025-01-17,2025-01-17,1503.49,On-Time
+ORD-00722,2026-10-29,North,WH-Chandigarh,P011,Ball Pen Pack,Stationery,Delta Wholesale,4.0,Courier,25,25,239,73,1335,2,2026-11-03,2026-11-03,996.69,On-Time
+ORD-00723,2025-12-13,North,WH-Delhi,P014,Food Container Set,Home & Living,Apex Supplies,3.6,Air,64,61,110,34,1002,1,2025-12-16,2025-12-16,4487.12,On-Time
+ORD-00724,2025-09-16,North,WH-Delhi,P015,Desk Lamp,Home & Living,CoreLink Distribution,4.0,Air,14,13,79,22,1002,3,2025-09-19,2025-09-19,768.31,On-Time
+ORD-00725,2026-07-22,East,WH-Kolkata,P016,Cotton Towel Set,Home & Living,FirstLine Products,4.0,Road,109,102,35,13,971,7,2026-07-28,2026-07-29,3156.53,Delayed
+ORD-00726,2025-02-13,West,WH-Mumbai,P014,Food Container Set,Home & Living,Delta Wholesale,4.0,Road,60,40,12,21,1514,6,2025-02-19,2025-02-21,1157.18,Delayed
+ORD-00727,2026-07-02,West,WH-Ahmedabad,P012,Marker Set,Stationery,Delta Wholesale,4.3,Road,31,31,61,22,1021,3,2026-07-08,2026-07-08,709.57,On-Time
+ORD-00728,2025-06-29,South,WH-Chennai,P001,Wireless Mouse,Electronics,Apex Supplies,3.9,Rail,67,44,7,34,1170,8,2025-07-08,2025-07-08,654.38,On-Time
+ORD-00729,2025-04-25,North,WH-Delhi,P016,Cotton Towel Set,Home & Living,FirstLine Products,3.9,Road,11,5,13,27,1002,7,2025-05-01,2025-05-01,110.26,On-Time
+ORD-00730,2025-03-11,South,WH-Chennai,P006,Office Chair,Furniture,BluePeak Traders,4.5,Courier,114,107,23,7,1170,4,2025-03-16,2025-03-18,3516.9,Delayed
+ORD-00731,2025-06-05,South,WH-Chennai,P001,Wireless Mouse,Electronics,BluePeak Traders,4.3,Road,57,53,59,26,1170,3,2025-06-11,2025-06-11,1321.19,On-Time
+ORD-00732,2025-03-07,East,WH-Bhubaneswar,P019,Mixer Grinder,Appliances,BluePeak Traders,4.2,Road,146,137,31,8,920,6,2025-03-13,2025-03-13,4016.91,On-Time
+ORD-00733,2025-04-20,South,WH-Bengaluru,P011,Ball Pen Pack,Stationery,CoreLink Distribution,2.8,Road,104,99,114,78,1006,6,2025-04-26,2025-04-28,2815.55,Delayed
+ORD-00734,2025-06-30,South,WH-Bengaluru,P018,Electric Kettle,Appliances,Evergreen Imports,4.9,Road,105,98,26,13,1006,5,2025-07-06,2025-07-06,2423.99,On-Time
+ORD-00735,2026-12-04,South,WH-Chennai,P003,USB-C Cable,Electronics,Delta Wholesale,3.9,Road,85,67,9,22,1170,4,2026-12-10,2026-12-10,1374.43,On-Time
+ORD-00736,2026-10-09,East,WH-Bhubaneswar,P017,Air Purifier,Appliances,Apex Supplies,3.9,Air,33,31,28,10,920,2,2026-10-12,2026-10-12,1879.03,On-Time
+ORD-00737,2026-02-18,East,WH-Bhubaneswar,P017,Air Purifier,Appliances,Evergreen Imports,3.9,Courier,29,28,27,7,920,6,2026-02-23,2026-02-24,1029.09,Delayed
+ORD-00738,2025-12-08,East,WH-Kolkata,P017,Air Purifier,Appliances,Evergreen Imports,3.5,Road,41,40,15,6,971,1,2025-12-14,2025-12-14,879.0,On-Time
+ORD-00739,2026-09-09,West,WH-Mumbai,P015,Desk Lamp,Home & Living,Delta Wholesale,3.8,Road,18,12,7,11,1514,5,2026-09-15,2026-09-15,288.36,On-Time
+ORD-00740,2026-04-19,West,WH-Mumbai,P001,Wireless Mouse,Electronics,BluePeak Traders,4.5,Air,40,27,3,18,1514,2,2026-04-22,2026-04-22,1734.59,On-Time
+ORD-00741,2025-08-18,East,WH-Bhubaneswar,P001,Wireless Mouse,Electronics,Delta Wholesale,3.8,Courier,111,99,132,33,920,2,2025-08-23,2025-08-23,3804.92,On-Time
+ORD-00742,2026-03-14,East,WH-Kolkata,P016,Cotton Towel Set,Home & Living,CoreLink Distribution,4.0,Road,91,91,80,24,971,9,2026-03-20,2026-03-20,2604.43,On-Time
+ORD-00743,2026-01-21,North,WH-Chandigarh,P005,LED Monitor,Electronics,Apex Supplies,4.0,Road,111,104,20,11,1335,7,2026-01-27,2026-01-27,2175.71,On-Time
+ORD-00744,2026-11-14,North,WH-Delhi,P005,LED Monitor,Electronics,Delta Wholesale,3.9,Road,81,76,16,6,1002,9,2026-11-20,2026-11-20,1873.44,On-Time
+ORD-00745,2025-02-22,South,WH-Bengaluru,P015,Desk Lamp,Home & Living,CoreLink Distribution,3.5,Road,96,85,75,20,1006,7,2025-02-28,2025-03-03,1799.83,Delayed
+ORD-00746,2026-01-06,North,WH-Delhi,P016,Cotton Towel Set,Home & Living,Apex Supplies,3.4,Rail,79,61,8,18,1002,8,2026-01-15,2026-01-15,968.07,On-Time
+ORD-00747,2026-04-19,South,WH-Chennai,P005,LED Monitor,Electronics,FirstLine Products,4.7,Courier,110,106,18,12,1170,5,2026-04-24,2026-04-24,4634.98,On-Time
+ORD-00748,2026-03-10,North,WH-Chandigarh,P010,Printer Paper,Stationery,Evergreen Imports,4.5,Road,89,60,7,34,1335,8,2026-03-16,2026-03-16,1505.47,On-Time
+ORD-00749,2026-06-07,West,WH-Mumbai,P015,Desk Lamp,Home & Living,BluePeak Traders,3.5,Road,59,46,0,9,1514,7,2026-06-13,2026-06-14,955.57,Delayed
+ORD-00750,2025-06-20,North,WH-Delhi,P016,Cotton Towel Set,Home & Living,FirstLine Products,3.8,Rail,22,20,21,13,1002,6,2025-06-29,2025-06-29,347.49,On-Time
+ORD-00751,2026-10-15,North,WH-Chandigarh,P010,Printer Paper,Stationery,CoreLink Distribution,3.8,Road,80,74,67,28,1335,6,2026-10-21,2026-10-22,2136.19,Delayed
+ORD-00752,2025-01-08,South,WH-Bengaluru,P007,Study Desk,Furniture,BluePeak Traders,4.6,Road,117,111,23,7,1006,3,2025-01-14,2025-01-14,3166.36,On-Time
+ORD-00753,2026-11-19,South,WH-Bengaluru,P015,Desk Lamp,Home & Living,CoreLink Distribution,4.6,Courier,125,93,2,20,1006,1,2026-11-24,2026-11-26,3287.41,Delayed
+ORD-00754,2025-06-27,West,WH-Ahmedabad,P013,Water Bottle,Home & Living,BluePeak Traders,4.0,Road,28,18,16,41,1021,2,2025-07-03,2025-07-03,513.12,On-Time
+ORD-00755,2026-01-27,West,WH-Mumbai,P005,LED Monitor,Electronics,Apex Supplies,4.3,Road,80,75,14,14,1514,6,2026-02-02,2026-02-02,1709.39,On-Time
+ORD-00756,2026-03-02,South,WH-Chennai,P017,Air Purifier,Appliances,FirstLine Products,3.8,Air,48,31,0,5,1170,5,2026-03-05,2026-03-05,1698.98,On-Time
+ORD-00757,2026-02-18,South,WH-Bengaluru,P002,Keyboard,Electronics,Delta Wholesale,4.7,Road,31,22,19,20,1006,5,2026-02-24,2026-02-24,493.26,On-Time
+ORD-00758,2025-08-29,South,WH-Chennai,P001,Wireless Mouse,Electronics,BluePeak Traders,2.8,Courier,39,37,66,31,1170,6,2025-09-03,2025-09-03,1571.07,On-Time
+ORD-00759,2026-01-26,East,WH-Bhubaneswar,P015,Desk Lamp,Home & Living,Apex Supplies,4.0,Road,121,115,26,18,920,4,2026-02-01,2026-02-01,3105.89,On-Time
+ORD-00760,2026-10-02,North,WH-Delhi,P017,Air Purifier,Appliances,FirstLine Products,4.1,Road,108,102,12,4,1002,5,2026-10-08,2026-10-08,2923.07,On-Time
+ORD-00761,2026-09-14,North,WH-Chandigarh,P018,Electric Kettle,Appliances,Evergreen Imports,3.8,Road,126,118,56,18,1335,2,2026-09-20,2026-09-21,2811.33,Delayed
+ORD-00762,2026-04-30,West,WH-Mumbai,P018,Electric Kettle,Appliances,CoreLink Distribution,4.0,Road,77,53,7,9,1514,7,2026-05-06,2026-05-06,1257.31,On-Time
+ORD-00763,2025-07-18,East,WH-Kolkata,P013,Water Bottle,Home & Living,Apex Supplies,3.5,Air,80,55,1,21,971,1,2025-07-21,2025-07-21,4480.75,On-Time
+ORD-00764,2026-01-28,North,WH-Delhi,P009,Notebook Pack,Stationery,CoreLink Distribution,3.0,Air,144,137,65,39,1002,2,2026-01-31,2026-02-01,8281.4,Delayed
+ORD-00765,2025-10-23,North,WH-Chandigarh,P019,Mixer Grinder,Appliances,BluePeak Traders,4.1,Road,146,138,35,10,1335,6,2025-10-29,2025-10-29,3920.51,On-Time
+ORD-00766,2025-09-30,North,WH-Delhi,P008,Storage Rack,Furniture,Apex Supplies,4.3,Road,141,138,31,8,1002,10,2025-10-06,2025-10-08,3749.33,Delayed
+ORD-00767,2025-07-20,South,WH-Bengaluru,P001,Wireless Mouse,Electronics,FirstLine Products,3.6,Air,136,97,24,35,1006,3,2025-07-23,2025-07-26,6607.69,Delayed
+ORD-00768,2025-08-16,East,WH-Kolkata,P004,Bluetooth Speaker,Electronics,BluePeak Traders,4.0,Road,83,77,84,29,971,7,2025-08-22,2025-08-22,2064.99,On-Time
+ORD-00769,2026-12-06,West,WH-Ahmedabad,P002,Keyboard,Electronics,Delta Wholesale,4.2,Road,9,8,21,23,1021,4,2026-12-12,2026-12-12,226.32,On-Time
+ORD-00770,2026-09-10,West,WH-Ahmedabad,P014,Food Container Set,Home & Living,Delta Wholesale,3.0,Courier,67,64,59,23,1021,6,2026-09-15,2026-09-15,2701.3,On-Time
+ORD-00771,2025-02-16,West,WH-Mumbai,P012,Marker Set,Stationery,FirstLine Products,3.8,Road,83,81,20,20,1514,3,2025-02-22,2025-02-23,2059.67,Delayed
+ORD-00772,2025-02-06,West,WH-Ahmedabad,P007,Study Desk,Furniture,Apex Supplies,4.4,Road,146,142,7,7,1021,3,2025-02-12,2025-02-12,3692.46,On-Time
+ORD-00773,2026-04-04,North,WH-Chandigarh,P013,Water Bottle,Home & Living,Apex Supplies,3.9,Road,37,35,157,41,1335,7,2026-04-10,2026-04-10,960.81,On-Time
+ORD-00774,2026-01-31,West,WH-Ahmedabad,P007,Study Desk,Furniture,Evergreen Imports,4.2,Courier,82,75,15,4,1021,1,2026-02-05,2026-02-07,3279.22,Delayed
+ORD-00775,2025-09-02,South,WH-Bengaluru,P019,Mixer Grinder,Appliances,Delta Wholesale,5.0,Courier,126,119,31,12,1006,2,2025-09-07,2025-09-10,3929.65,Delayed
+ORD-00776,2025-10-31,North,WH-Delhi,P015,Desk Lamp,Home & Living,BluePeak Traders,3.5,Road,117,109,32,15,1002,5,2025-11-06,2025-11-10,3170.06,Delayed
+ORD-00777,2025-05-08,West,WH-Ahmedabad,P001,Wireless Mouse,Electronics,Apex Supplies,3.5,Rail,34,30,79,30,1021,6,2025-05-17,2025-05-17,430.09,On-Time
+ORD-00778,2026-02-14,South,WH-Bengaluru,P015,Desk Lamp,Home & Living,FirstLine Products,4.2,Air,51,47,60,17,1006,2,2026-02-17,2026-02-17,2811.93,On-Time
+ORD-00779,2025-11-13,East,WH-Bhubaneswar,P007,Study Desk,Furniture,BluePeak Traders,4.0,Air,73,68,10,4,920,2,2025-11-16,2025-11-17,4589.88,Delayed
+ORD-00780,2026-02-27,South,WH-Bengaluru,P019,Mixer Grinder,Appliances,Delta Wholesale,3.4,Road,96,88,16,9,1006,2,2026-03-05,2026-03-05,2421.05,On-Time
+ORD-00781,2026-01-02,South,WH-Bengaluru,P017,Air Purifier,Appliances,BluePeak Traders,4.3,Courier,33,30,16,8,1006,3,2026-01-07,2026-01-07,1105.18,On-Time
+ORD-00782,2026-09-27,South,WH-Chennai,P016,Cotton Towel Set,Home & Living,FirstLine Products,4.9,Road,87,78,72,23,1170,6,2026-10-03,2026-10-03,1559.13,On-Time
+ORD-00783,2025-01-21,East,WH-Bhubaneswar,P006,Office Chair,Furniture,Evergreen Imports,4.3,Road,114,104,38,11,920,3,2025-01-27,2025-01-29,3173.13,Delayed
+ORD-00784,2026-09-13,East,WH-Bhubaneswar,P017,Air Purifier,Appliances,CoreLink Distribution,4.1,Road,30,27,18,6,920,3,2026-09-19,2026-09-21,613.28,Delayed
+ORD-00785,2026-11-30,North,WH-Chandigarh,P008,Storage Rack,Furniture,CoreLink Distribution,5.0,Rail,50,50,34,12,1335,8,2026-12-09,2026-12-09,688.88,On-Time
+ORD-00786,2026-01-24,South,WH-Bengaluru,P016,Cotton Towel Set,Home & Living,FirstLine Products,3.5,Road,93,87,54,27,1006,5,2026-01-30,2026-01-30,2340.36,On-Time
+ORD-00787,2025-06-14,South,WH-Chennai,P019,Mixer Grinder,Appliances,Evergreen Imports,3.2,Road,126,88,5,9,1170,4,2025-06-20,2025-06-20,2558.47,On-Time
+ORD-00788,2026-11-25,East,WH-Kolkata,P015,Desk Lamp,Home & Living,FirstLine Products,3.6,Rail,138,130,80,21,971,6,2026-12-04,2026-12-04,2040.29,On-Time
+ORD-00789,2025-07-10,West,WH-Ahmedabad,P020,Extension Board,Electronics,Apex Supplies,4.2,Road,78,75,112,28,1021,5,2025-07-16,2025-07-20,1770.76,Delayed
+ORD-00790,2025-01-23,East,WH-Bhubaneswar,P015,Desk Lamp,Home & Living,Delta Wholesale,4.4,Road,109,76,2,10,920,2,2025-01-29,2025-01-29,2203.95,On-Time
+ORD-00791,2025-01-27,West,WH-Mumbai,P008,Storage Rack,Furniture,Delta Wholesale,4.0,Rail,6,5,15,5,1514,10,2025-02-05,2025-02-05,84.41,On-Time
+ORD-00792,2025-02-10,West,WH-Ahmedabad,P009,Notebook Pack,Stationery,Delta Wholesale,4.0,Road,8,7,87,54,1021,4,2025-02-16,2025-02-16,205.89,On-Time
+ORD-00793,2026-11-21,South,WH-Chennai,P020,Extension Board,Electronics,FirstLine Products,2.5,Road,31,29,67,31,1170,3,2026-11-27,2026-11-27,720.71,On-Time
+ORD-00794,2026-02-05,South,WH-Bengaluru,P016,Cotton Towel Set,Home & Living,CoreLink Distribution,3.9,Road,103,74,11,16,1006,6,2026-02-11,2026-02-11,1471.37,On-Time
+ORD-00795,2026-03-13,North,WH-Delhi,P006,Office Chair,Furniture,FirstLine Products,4.6,Rail,19,18,6,5,1002,10,2026-03-22,2026-03-22,276.46,On-Time
+ORD-00796,2025-02-16,South,WH-Bengaluru,P007,Study Desk,Furniture,Delta Wholesale,4.2,Rail,40,39,24,9,1006,7,2025-02-25,2025-02-27,647.58,Delayed
+ORD-00797,2026-03-11,West,WH-Mumbai,P019,Mixer Grinder,Appliances,BluePeak Traders,3.7,Road,47,45,7,6,1514,4,2026-03-17,2026-03-18,986.56,Delayed
+ORD-00798,2026-02-26,North,WH-Delhi,P020,Extension Board,Electronics,Apex Supplies,4.7,Courier,51,34,6,19,1002,5,2026-03-03,2026-03-03,1406.46,On-Time
+ORD-00799,2025-12-23,North,WH-Delhi,P010,Printer Paper,Stationery,CoreLink Distribution,4.3,Rail,12,11,116,41,1002,7,2026-01-01,2026-01-01,177.59,On-Time
+ORD-00800,2025-08-15,South,WH-Chennai,P015,Desk Lamp,Home & Living,CoreLink Distribution,4.4,Road,138,128,43,20,1170,4,2025-08-21,2025-08-21,2782.01,On-Time
+ORD-00801,2025-06-08,South,WH-Bengaluru,P019,Mixer Grinder,Appliances,FirstLine Products,3.9,Courier,13,12,9,7,1006,5,2025-06-13,2025-06-13,481.15,On-Time
+ORD-00802,2025-12-22,South,WH-Chennai,P011,Ball Pen Pack,Stationery,Apex Supplies,3.6,Courier,17,11,15,36,1170,1,2025-12-27,2025-12-27,418.22,On-Time
+ORD-00803,2026-03-18,South,WH-Bengaluru,P019,Mixer Grinder,Appliances,Evergreen Imports,3.7,Rail,137,133,26,12,1006,8,2026-03-27,2026-03-28,2102.72,Delayed
+ORD-00804,2026-02-13,West,WH-Mumbai,P017,Air Purifier,Appliances,BluePeak Traders,4.2,Road,81,75,8,3,1514,5,2026-02-19,2026-02-19,2007.93,On-Time
+ORD-00805,2026-03-26,West,WH-Mumbai,P012,Marker Set,Stationery,FirstLine Products,3.5,Road,57,54,35,17,1514,6,2026-04-01,2026-04-02,1243.72,Delayed
+ORD-00806,2026-08-13,South,WH-Bengaluru,P002,Keyboard,Electronics,Evergreen Imports,5.0,Road,45,40,94,25,1006,5,2026-08-19,2026-08-19,873.02,On-Time
+ORD-00807,2025-02-18,East,WH-Kolkata,P013,Water Bottle,Home & Living,FirstLine Products,3.7,Road,82,79,101,33,971,2,2025-02-24,2025-02-24,2393.71,On-Time
+ORD-00808,2025-04-21,East,WH-Bhubaneswar,P013,Water Bottle,Home & Living,FirstLine Products,3.1,Air,112,97,49,42,920,1,2025-04-24,2025-04-25,7842.24,Delayed
+ORD-00809,2025-01-16,South,WH-Bengaluru,P017,Air Purifier,Appliances,BluePeak Traders,4.1,Road,92,91,25,8,1006,2,2025-01-22,2025-01-22,2459.32,On-Time
+ORD-00810,2025-04-12,South,WH-Chennai,P003,USB-C Cable,Electronics,Evergreen Imports,4.6,Rail,122,118,39,17,1170,7,2025-04-21,2025-04-21,1880.67,On-Time
+ORD-00811,2025-09-28,South,WH-Chennai,P006,Office Chair,Furniture,Apex Supplies,4.0,Road,112,105,10,6,1170,7,2025-10-04,2025-10-05,2861.29,Delayed
+ORD-00812,2026-06-17,East,WH-Bhubaneswar,P009,Notebook Pack,Stationery,CoreLink Distribution,4.5,Courier,19,19,111,59,920,4,2026-06-22,2026-06-22,809.5,On-Time
+ORD-00813,2025-06-01,North,WH-Chandigarh,P019,Mixer Grinder,Appliances,Apex Supplies,3.1,Road,42,36,48,12,1335,7,2025-06-07,2025-06-07,799.78,On-Time
+ORD-00814,2025-07-12,West,WH-Ahmedabad,P013,Water Bottle,Home & Living,Evergreen Imports,3.4,Road,72,48,35,41,1021,5,2025-07-18,2025-07-18,1103.38,On-Time
+ORD-00815,2025-02-07,South,WH-Bengaluru,P009,Notebook Pack,Stationery,FirstLine Products,4.8,Courier,47,34,4,28,1006,2,2025-02-12,2025-02-12,1133.93,On-Time
+ORD-00816,2025-04-06,West,WH-Ahmedabad,P006,Office Chair,Furniture,CoreLink Distribution,4.1,Road,10,10,7,5,1021,6,2025-04-12,2025-04-12,202.81,On-Time
+ORD-00817,2025-09-23,East,WH-Kolkata,P013,Water Bottle,Home & Living,Apex Supplies,5.0,Road,78,74,53,30,971,6,2025-09-29,2025-09-29,2320.13,On-Time
+ORD-00818,2026-06-15,West,WH-Ahmedabad,P003,USB-C Cable,Electronics,Apex Supplies,4.4,Courier,38,35,49,21,1021,2,2026-06-20,2026-06-20,1622.15,On-Time
+ORD-00819,2025-05-27,South,WH-Chennai,P016,Cotton Towel Set,Home & Living,Delta Wholesale,4.6,Courier,11,11,68,20,1170,1,2025-06-01,2025-06-01,344.27,On-Time
+ORD-00820,2026-04-20,North,WH-Delhi,P003,USB-C Cable,Electronics,FirstLine Products,4.4,Rail,83,78,44,17,1002,7,2026-04-29,2026-04-29,1268.71,On-Time
+ORD-00821,2026-07-21,North,WH-Delhi,P009,Notebook Pack,Stationery,FirstLine Products,4.3,Road,121,115,62,40,1002,2,2026-07-27,2026-07-27,3126.3,On-Time
+ORD-00822,2026-11-16,South,WH-Bengaluru,P009,Notebook Pack,Stationery,Delta Wholesale,4.1,Courier,30,20,39,52,1006,4,2026-11-21,2026-11-21,840.28,On-Time
+ORD-00823,2025-06-29,West,WH-Ahmedabad,P006,Office Chair,Furniture,BluePeak Traders,5.0,Road,33,32,20,9,1021,3,2025-07-05,2025-07-05,842.45,On-Time
+ORD-00824,2025-11-10,East,WH-Bhubaneswar,P009,Notebook Pack,Stationery,Apex Supplies,2.8,Road,7,5,22,45,920,6,2025-11-16,2025-11-16,112.87,On-Time
+ORD-00825,2025-08-11,East,WH-Bhubaneswar,P012,Marker Set,Stationery,CoreLink Distribution,3.9,Road,100,97,94,32,920,5,2025-08-17,2025-08-19,2498.22,Delayed
+ORD-00826,2025-05-22,West,WH-Ahmedabad,P002,Keyboard,Electronics,BluePeak Traders,3.6,Road,42,31,7,15,1021,8,2025-05-28,2025-05-30,716.4,Delayed
+ORD-00827,2025-02-21,North,WH-Chandigarh,P007,Study Desk,Furniture,Apex Supplies,3.8,Road,49,48,9,7,1335,6,2025-02-27,2025-02-27,1264.32,On-Time
+ORD-00828,2025-01-13,East,WH-Bhubaneswar,P009,Notebook Pack,Stationery,FirstLine Products,3.4,Road,34,27,1,60,920,2,2025-01-19,2025-01-21,690.7,Delayed
+ORD-00829,2026-02-17,West,WH-Ahmedabad,P015,Desk Lamp,Home & Living,FirstLine Products,3.9,Road,67,64,36,16,1021,4,2026-02-23,2026-02-23,1481.3,On-Time
+ORD-00830,2026-05-27,East,WH-Bhubaneswar,P020,Extension Board,Electronics,BluePeak Traders,3.6,Rail,90,84,81,23,920,5,2026-06-05,2026-06-05,1577.2,On-Time
+ORD-00831,2025-02-16,East,WH-Bhubaneswar,P009,Notebook Pack,Stationery,Delta Wholesale,4.1,Road,47,42,49,25,920,5,2025-02-22,2025-02-23,1260.4,Delayed
+ORD-00832,2026-12-01,East,WH-Kolkata,P015,Desk Lamp,Home & Living,Delta Wholesale,4.0,Road,56,53,23,22,971,3,2026-12-07,2026-12-09,1370.68,Delayed
+ORD-00833,2025-09-05,East,WH-Kolkata,P007,Study Desk,Furniture,BluePeak Traders,3.7,Courier,122,118,5,3,971,2,2025-09-10,2025-09-10,3998.11,On-Time
+ORD-00834,2025-10-23,West,WH-Mumbai,P020,Extension Board,Electronics,Delta Wholesale,3.5,Road,139,136,24,17,1514,4,2025-10-29,2025-10-29,3895.42,On-Time
+ORD-00835,2026-12-07,South,WH-Bengaluru,P010,Printer Paper,Stationery,BluePeak Traders,4.3,Air,95,87,47,33,1006,1,2026-12-10,2026-12-10,5222.93,On-Time
+ORD-00836,2025-01-17,North,WH-Chandigarh,P003,USB-C Cable,Electronics,Apex Supplies,4.1,Road,66,60,68,21,1335,5,2025-01-23,2025-01-23,1431.41,On-Time
+ORD-00837,2026-02-14,West,WH-Ahmedabad,P018,Electric Kettle,Appliances,Apex Supplies,4.4,Road,60,43,13,20,1021,3,2026-02-20,2026-02-20,1249.11,On-Time
+ORD-00838,2026-10-01,East,WH-Bhubaneswar,P008,Storage Rack,Furniture,Apex Supplies,4.8,Courier,37,26,6,8,920,5,2026-10-06,2026-10-06,964.58,On-Time
+ORD-00839,2026-06-13,West,WH-Mumbai,P020,Extension Board,Electronics,CoreLink Distribution,3.3,Road,17,17,96,31,1514,8,2026-06-19,2026-06-21,490.46,Delayed
+ORD-00840,2025-09-01,South,WH-Chennai,P010,Printer Paper,Stationery,BluePeak Traders,4.0,Road,149,105,25,49,1170,4,2025-09-07,2025-09-07,2777.07,On-Time
+ORD-00841,2026-12-06,North,WH-Delhi,P007,Study Desk,Furniture,Apex Supplies,3.9,Rail,41,39,5,3,1002,12,2026-12-15,2026-12-15,553.38,On-Time
+ORD-00842,2025-09-29,North,WH-Chandigarh,P015,Desk Lamp,Home & Living,Evergreen Imports,4.0,Courier,24,24,43,20,1335,6,2025-10-04,2025-10-04,1061.95,On-Time
+ORD-00843,2025-02-28,North,WH-Chandigarh,P009,Notebook Pack,Stationery,Delta Wholesale,4.7,Road,25,24,62,34,1335,7,2025-03-06,2025-03-06,658.38,On-Time
+ORD-00844,2026-09-17,South,WH-Bengaluru,P014,Food Container Set,Home & Living,Evergreen Imports,3.7,Courier,74,44,10,27,1006,3,2026-09-22,2026-09-22,1890.29,On-Time
+ORD-00845,2025-10-08,East,WH-Kolkata,P011,Ball Pen Pack,Stationery,BluePeak Traders,4.5,Road,39,36,202,64,971,6,2025-10-14,2025-10-14,815.44,On-Time
+ORD-00846,2026-06-21,South,WH-Bengaluru,P009,Notebook Pack,Stationery,BluePeak Traders,4.3,Road,63,46,13,43,1006,5,2026-06-27,2026-06-28,924.61,Delayed
+ORD-00847,2025-12-26,East,WH-Bhubaneswar,P015,Desk Lamp,Home & Living,Delta Wholesale,4.1,Courier,133,128,68,24,920,5,2025-12-31,2026-01-03,4420.24,Delayed
+ORD-00848,2026-04-04,South,WH-Chennai,P014,Food Container Set,Home & Living,Evergreen Imports,4.7,Road,9,5,4,22,1170,5,2026-04-10,2026-04-13,114.7,Delayed
+ORD-00849,2026-05-26,North,WH-Delhi,P010,Printer Paper,Stationery,Delta Wholesale,4.5,Road,150,138,77,51,1002,4,2026-06-01,2026-06-02,3415.15,Delayed
+ORD-00850,2026-08-28,West,WH-Mumbai,P019,Mixer Grinder,Appliances,BluePeak Traders,4.4,Rail,42,39,23,7,1514,5,2026-09-06,2026-09-07,556.01,Delayed
+ORD-00851,2025-02-02,North,WH-Chandigarh,P019,Mixer Grinder,Appliances,FirstLine Products,2.9,Road,109,104,9,4,1335,6,2025-02-08,2025-02-08,2977.09,On-Time
+ORD-00852,2025-10-24,East,WH-Bhubaneswar,P004,Bluetooth Speaker,Electronics,Evergreen Imports,3.3,Road,112,101,103,42,920,4,2025-10-30,2025-10-31,2454.48,Delayed
+ORD-00853,2025-12-04,South,WH-Chennai,P012,Marker Set,Stationery,Delta Wholesale,3.8,Road,14,13,49,21,1170,4,2025-12-10,2025-12-10,269.16,On-Time
+ORD-00854,2026-01-06,West,WH-Mumbai,P006,Office Chair,Furniture,CoreLink Distribution,4.0,Rail,104,99,22,7,1514,8,2026-01-15,2026-01-15,1616.08,On-Time
+ORD-00855,2025-11-05,West,WH-Ahmedabad,P013,Water Bottle,Home & Living,BluePeak Traders,3.9,Courier,114,102,74,26,1021,5,2025-11-10,2025-11-14,3832.7,Delayed
+ORD-00856,2025-11-27,South,WH-Bengaluru,P020,Extension Board,Electronics,Delta Wholesale,3.4,Road,96,64,4,12,1006,5,2025-12-03,2025-12-03,1379.09,On-Time
+ORD-00857,2026-02-24,South,WH-Bengaluru,P011,Ball Pen Pack,Stationery,CoreLink Distribution,3.5,Road,100,94,136,75,1006,7,2026-03-02,2026-03-04,1967.89,Delayed
+ORD-00858,2026-09-19,East,WH-Kolkata,P005,LED Monitor,Electronics,FirstLine Products,4.4,Air,95,66,8,12,971,3,2026-09-22,2026-09-22,5198.49,On-Time
+ORD-00859,2026-02-07,East,WH-Kolkata,P017,Air Purifier,Appliances,BluePeak Traders,4.4,Road,131,123,30,9,971,5,2026-02-13,2026-02-17,2731.74,Delayed
+ORD-00860,2026-05-02,North,WH-Chandigarh,P018,Electric Kettle,Appliances,Apex Supplies,4.1,Road,14,12,28,11,1335,6,2026-05-08,2026-05-08,357.66,On-Time
+ORD-00861,2025-07-12,South,WH-Chennai,P002,Keyboard,Electronics,Delta Wholesale,3.9,Road,83,54,5,14,1170,3,2025-07-18,2025-07-18,1201.3,On-Time
+ORD-00862,2025-06-15,East,WH-Bhubaneswar,P020,Extension Board,Electronics,Delta Wholesale,4.0,Road,56,53,33,20,920,7,2025-06-21,2025-06-21,1548.23,On-Time
+ORD-00863,2025-07-29,West,WH-Ahmedabad,P001,Wireless Mouse,Electronics,Evergreen Imports,3.9,Road,131,124,35,27,1021,3,2025-08-04,2025-08-04,2846.99,On-Time
+ORD-00864,2026-05-13,East,WH-Kolkata,P005,LED Monitor,Electronics,BluePeak Traders,4.4,Road,57,39,1,9,971,4,2026-05-19,2026-05-19,950.32,On-Time
+ORD-00865,2026-11-01,East,WH-Bhubaneswar,P019,Mixer Grinder,Appliances,Apex Supplies,2.9,Road,81,77,12,6,920,3,2026-11-07,2026-11-07,2250.86,On-Time
+ORD-00866,2025-09-10,North,WH-Delhi,P008,Storage Rack,Furniture,Apex Supplies,4.4,Rail,146,139,14,7,1002,9,2025-09-19,2025-09-23,2033.85,Delayed
+ORD-00867,2025-07-26,West,WH-Ahmedabad,P006,Office Chair,Furniture,CoreLink Distribution,3.9,Road,71,64,9,6,1021,7,2025-08-01,2025-08-04,1565.26,Delayed
+ORD-00868,2026-02-04,North,WH-Chandigarh,P012,Marker Set,Stationery,Apex Supplies,4.3,Road,113,108,20,19,1335,7,2026-02-10,2026-02-10,2719.36,On-Time
+ORD-00869,2025-09-16,West,WH-Ahmedabad,P002,Keyboard,Electronics,CoreLink Distribution,4.3,Road,10,10,62,19,1021,5,2025-09-22,2025-09-26,278.55,Delayed
+ORD-00870,2025-02-24,West,WH-Mumbai,P014,Food Container Set,Home & Living,Evergreen Imports,4.7,Courier,53,51,40,13,1514,1,2025-03-01,2025-03-01,2301.18,On-Time
+ORD-00871,2025-10-28,South,WH-Chennai,P015,Desk Lamp,Home & Living,Evergreen Imports,3.0,Road,91,90,43,22,1170,6,2025-11-03,2025-11-03,1827.27,On-Time
+ORD-00872,2025-12-10,East,WH-Bhubaneswar,P015,Desk Lamp,Home & Living,Apex Supplies,4.1,Rail,80,75,41,17,920,8,2025-12-19,2025-12-19,1348.07,On-Time
+ORD-00873,2025-01-08,West,WH-Mumbai,P007,Study Desk,Furniture,FirstLine Products,4.5,Courier,140,131,14,5,1514,6,2025-01-13,2025-01-14,4925.6,Delayed
+ORD-00874,2025-07-17,North,WH-Chandigarh,P001,Wireless Mouse,Electronics,Delta Wholesale,4.1,Road,51,47,74,21,1335,10,2025-07-23,2025-07-24,1331.92,Delayed
+ORD-00875,2026-03-16,West,WH-Mumbai,P006,Office Chair,Furniture,CoreLink Distribution,3.1,Rail,97,90,11,9,1514,7,2026-03-25,2026-03-25,1379.05,On-Time
+ORD-00876,2026-08-25,South,WH-Chennai,P018,Electric Kettle,Appliances,BluePeak Traders,4.1,Road,91,86,27,12,1170,5,2026-08-31,2026-08-31,2055.86,On-Time
+ORD-00877,2025-10-28,West,WH-Mumbai,P001,Wireless Mouse,Electronics,Evergreen Imports,3.8,Courier,55,52,100,32,1514,1,2025-11-02,2025-11-02,2380.67,On-Time
+ORD-00878,2025-02-07,North,WH-Delhi,P013,Water Bottle,Home & Living,Evergreen Imports,4.2,Road,47,42,45,38,1002,6,2025-02-13,2025-02-15,1006.97,Delayed
+ORD-00879,2025-01-30,West,WH-Mumbai,P008,Storage Rack,Furniture,Evergreen Imports,3.2,Road,119,112,48,12,1514,6,2025-02-05,2025-02-05,2628.94,On-Time
+ORD-00880,2025-05-02,East,WH-Bhubaneswar,P007,Study Desk,Furniture,Evergreen Imports,3.5,Road,148,143,6,6,920,3,2025-05-08,2025-05-08,4250.31,On-Time
+ORD-00881,2025-10-29,West,WH-Ahmedabad,P018,Electric Kettle,Appliances,CoreLink Distribution,4.1,Road,24,24,39,12,1021,4,2025-11-04,2025-11-04,540.02,On-Time
+ORD-00882,2026-10-25,West,WH-Ahmedabad,P008,Storage Rack,Furniture,Evergreen Imports,3.2,Rail,68,51,8,13,1021,7,2026-11-03,2026-11-03,818.99,On-Time
+ORD-00883,2026-08-24,North,WH-Chandigarh,P014,Food Container Set,Home & Living,Delta Wholesale,4.6,Air,53,50,62,19,1335,1,2026-08-27,2026-08-27,2854.71,On-Time
+ORD-00884,2025-02-22,West,WH-Mumbai,P017,Air Purifier,Appliances,Delta Wholesale,4.2,Road,95,89,7,3,1514,4,2025-02-28,2025-02-28,1904.95,On-Time
+ORD-00885,2025-04-22,West,WH-Ahmedabad,P006,Office Chair,Furniture,CoreLink Distribution,3.4,Road,136,128,16,4,1021,5,2025-04-28,2025-04-29,3755.07,Delayed
+ORD-00886,2025-03-16,West,WH-Ahmedabad,P016,Cotton Towel Set,Home & Living,Delta Wholesale,3.2,Courier,133,90,11,12,1021,5,2025-03-21,2025-03-22,3076.48,Delayed
+ORD-00887,2025-11-10,North,WH-Delhi,P007,Study Desk,Furniture,FirstLine Products,4.2,Rail,86,83,14,6,1002,6,2025-11-19,2025-11-19,1186.45,On-Time
+ORD-00888,2025-06-03,East,WH-Bhubaneswar,P010,Printer Paper,Stationery,Evergreen Imports,4.2,Courier,144,138,48,39,920,5,2025-06-08,2025-06-08,5354.1,On-Time
+ORD-00889,2026-07-19,South,WH-Bengaluru,P019,Mixer Grinder,Appliances,BluePeak Traders,4.5,Road,5,5,35,11,1006,2,2026-07-25,2026-07-29,119.77,Delayed
+ORD-00890,2025-05-11,East,WH-Kolkata,P015,Desk Lamp,Home & Living,BluePeak Traders,4.5,Road,91,88,39,20,971,4,2025-05-17,2025-05-18,2408.92,Delayed
+ORD-00891,2025-01-10,North,WH-Chandigarh,P009,Notebook Pack,Stationery,Apex Supplies,3.9,Road,72,70,77,48,1335,6,2025-01-16,2025-01-16,1981.22,On-Time
+ORD-00892,2026-07-25,East,WH-Kolkata,P010,Printer Paper,Stationery,Apex Supplies,4.5,Rail,56,43,1,25,971,11,2026-08-03,2026-08-03,696.32,On-Time
+ORD-00893,2026-09-17,South,WH-Chennai,P013,Water Bottle,Home & Living,BluePeak Traders,4.5,Courier,69,62,62,32,1170,2,2026-09-22,2026-09-22,2142.92,On-Time
+ORD-00894,2025-07-18,South,WH-Bengaluru,P003,USB-C Cable,Electronics,Evergreen Imports,3.5,Air,93,65,2,15,1006,1,2025-07-21,2025-07-21,3998.99,On-Time
+ORD-00895,2025-09-27,East,WH-Bhubaneswar,P020,Extension Board,Electronics,Delta Wholesale,3.3,Rail,81,79,38,12,920,10,2025-10-06,2025-10-06,1117.73,On-Time
+ORD-00896,2025-04-26,East,WH-Bhubaneswar,P006,Office Chair,Furniture,CoreLink Distribution,3.7,Rail,83,78,23,7,920,9,2025-05-05,2025-05-05,1232.83,On-Time
+ORD-00897,2025-08-14,East,WH-Kolkata,P004,Bluetooth Speaker,Electronics,CoreLink Distribution,4.2,Road,56,51,93,29,971,4,2025-08-20,2025-08-20,1500.09,On-Time
+ORD-00898,2026-02-06,East,WH-Bhubaneswar,P019,Mixer Grinder,Appliances,Apex Supplies,4.7,Courier,82,78,20,9,920,1,2026-02-11,2026-02-11,3701.18,On-Time
+ORD-00899,2025-10-06,West,WH-Mumbai,P009,Notebook Pack,Stationery,CoreLink Distribution,3.4,Road,6,6,37,26,1514,4,2025-10-12,2025-10-13,169.08,Delayed
+ORD-00900,2026-06-12,West,WH-Ahmedabad,P004,Bluetooth Speaker,Electronics,Evergreen Imports,4.3,Rail,35,33,49,21,1021,11,2026-06-21,2026-06-24,435.14,Delayed
+ORD-00901,2026-05-05,West,WH-Ahmedabad,P019,Mixer Grinder,Appliances,FirstLine Products,4.8,Rail,8,8,6,5,1021,7,2026-05-14,2026-05-14,122.31,On-Time
+ORD-00902,2025-10-09,South,WH-Chennai,P004,Bluetooth Speaker,Electronics,FirstLine Products,4.9,Air,117,109,54,26,1170,3,2025-10-12,2025-10-12,7868.83,On-Time
+ORD-00903,2026-11-28,West,WH-Ahmedabad,P015,Desk Lamp,Home & Living,Evergreen Imports,4.0,Rail,109,74,3,13,1021,8,2026-12-07,2026-12-08,1175.55,Delayed
+ORD-00904,2026-10-05,East,WH-Kolkata,P007,Study Desk,Furniture,Delta Wholesale,3.9,Road,39,37,13,4,971,4,2026-10-11,2026-10-12,982.08,Delayed
+ORD-00905,2026-10-26,North,WH-Chandigarh,P004,Bluetooth Speaker,Electronics,CoreLink Distribution,4.5,Air,57,54,71,32,1335,1,2026-10-29,2026-10-29,3867.93,On-Time
+ORD-00906,2025-04-17,South,WH-Chennai,P016,Cotton Towel Set,Home & Living,Apex Supplies,3.7,Air,127,120,26,11,1170,1,2025-04-20,2025-04-20,7248.69,On-Time
+ORD-00907,2026-12-03,West,WH-Ahmedabad,P010,Printer Paper,Stationery,Evergreen Imports,4.6,Road,103,98,63,41,1021,3,2026-12-09,2026-12-10,2054.36,Delayed
+ORD-00908,2026-10-12,West,WH-Ahmedabad,P007,Study Desk,Furniture,FirstLine Products,3.9,Rail,36,34,3,3,1021,7,2026-10-21,2026-10-21,577.66,On-Time
+ORD-00909,2026-04-21,North,WH-Delhi,P012,Marker Set,Stationery,Apex Supplies,4.0,Air,49,48,80,40,1002,4,2026-04-24,2026-04-26,2592.56,Delayed
+ORD-00910,2025-04-24,South,WH-Bengaluru,P004,Bluetooth Speaker,Electronics,Apex Supplies,3.9,Road,127,120,73,44,1006,3,2025-04-30,2025-04-30,2886.82,On-Time
+ORD-00911,2025-11-10,West,WH-Ahmedabad,P012,Marker Set,Stationery,Evergreen Imports,3.8,Air,49,46,101,40,1021,1,2025-11-13,2025-11-13,3472.77,On-Time
+ORD-00912,2025-02-09,North,WH-Chandigarh,P017,Air Purifier,Appliances,CoreLink Distribution,4.5,Road,93,58,1,7,1335,4,2025-02-15,2025-02-16,1267.73,Delayed
+ORD-00913,2025-08-24,West,WH-Mumbai,P007,Study Desk,Furniture,FirstLine Products,5.0,Courier,61,58,15,7,1514,1,2025-08-29,2025-09-02,2367.24,Delayed
+ORD-00914,2026-05-23,East,WH-Bhubaneswar,P002,Keyboard,Electronics,Evergreen Imports,4.8,Road,136,130,33,14,920,9,2026-05-29,2026-05-29,3125.27,On-Time
+ORD-00915,2026-08-28,East,WH-Bhubaneswar,P002,Keyboard,Electronics,Evergreen Imports,4.7,Air,41,38,25,17,920,2,2026-08-31,2026-08-31,2218.76,On-Time
+ORD-00916,2025-10-02,South,WH-Chennai,P018,Electric Kettle,Appliances,Evergreen Imports,3.9,Courier,8,7,28,19,1170,6,2025-10-07,2025-10-07,251.16,On-Time
+ORD-00917,2026-08-21,West,WH-Ahmedabad,P017,Air Purifier,Appliances,Evergreen Imports,4.1,Road,19,19,6,4,1021,7,2026-08-27,2026-08-28,425.64,Delayed
+ORD-00918,2025-11-06,South,WH-Chennai,P016,Cotton Towel Set,Home & Living,BluePeak Traders,4.1,Road,131,78,5,24,1170,5,2025-11-12,2025-11-12,1870.13,On-Time
+ORD-00919,2025-12-29,East,WH-Bhubaneswar,P015,Desk Lamp,Home & Living,Delta Wholesale,3.4,Road,73,42,14,23,920,4,2026-01-04,2026-01-04,1025.61,On-Time
+ORD-00920,2025-08-17,West,WH-Ahmedabad,P012,Marker Set,Stationery,Apex Supplies,4.3,Road,112,105,19,15,1021,6,2025-08-23,2025-08-23,3158.32,On-Time
+ORD-00921,2026-06-07,North,WH-Delhi,P001,Wireless Mouse,Electronics,Delta Wholesale,3.3,Road,110,102,67,19,1002,7,2026-06-13,2026-06-15,2701.95,Delayed
+ORD-00922,2026-01-07,East,WH-Kolkata,P004,Bluetooth Speaker,Electronics,CoreLink Distribution,3.1,Road,74,71,45,42,971,5,2026-01-13,2026-01-13,1672.18,On-Time
+ORD-00923,2026-11-09,West,WH-Ahmedabad,P016,Cotton Towel Set,Home & Living,Delta Wholesale,3.7,Air,40,39,86,25,1021,1,2026-11-12,2026-11-12,2916.4,On-Time
+ORD-00924,2026-09-10,North,WH-Chandigarh,P018,Electric Kettle,Appliances,FirstLine Products,4.2,Road,150,141,73,20,1335,8,2026-09-16,2026-09-16,3159.02,On-Time
+ORD-00925,2025-12-01,North,WH-Chandigarh,P017,Air Purifier,Appliances,FirstLine Products,4.3,Road,83,77,7,3,1335,5,2025-12-07,2025-12-07,2331.69,On-Time
+ORD-00926,2025-03-11,West,WH-Ahmedabad,P013,Water Bottle,Home & Living,FirstLine Products,3.9,Air,66,53,0,42,1021,2,2025-03-14,2025-03-14,4111.47,On-Time
+ORD-00927,2025-10-06,South,WH-Chennai,P008,Storage Rack,Furniture,Delta Wholesale,3.6,Road,133,127,14,5,1170,5,2025-10-12,2025-10-12,3073.97,On-Time
+ORD-00928,2025-12-06,North,WH-Delhi,P001,Wireless Mouse,Electronics,Apex Supplies,3.9,Road,136,127,33,18,1002,4,2025-12-12,2025-12-13,2932.6,Delayed
+ORD-00929,2026-04-21,South,WH-Bengaluru,P004,Bluetooth Speaker,Electronics,CoreLink Distribution,3.5,Road,11,7,23,45,1006,4,2026-04-27,2026-04-30,204.66,Delayed
+ORD-00930,2025-07-23,East,WH-Kolkata,P005,LED Monitor,Electronics,FirstLine Products,4.2,Courier,79,69,17,9,971,4,2025-07-28,2025-07-28,2433.54,On-Time
+ORD-00931,2026-05-26,West,WH-Ahmedabad,P013,Water Bottle,Home & Living,BluePeak Traders,4.1,Rail,53,48,55,31,1021,11,2026-06-04,2026-06-05,811.63,Delayed
+ORD-00932,2025-12-22,South,WH-Chennai,P016,Cotton Towel Set,Home & Living,Evergreen Imports,3.7,Courier,94,85,30,19,1170,2,2025-12-27,2025-12-27,3619.37,On-Time
+ORD-00933,2025-07-24,South,WH-Chennai,P008,Storage Rack,Furniture,CoreLink Distribution,3.9,Road,18,14,21,12,1170,5,2025-07-30,2025-07-31,389.27,Delayed
+ORD-00934,2025-12-13,East,WH-Bhubaneswar,P002,Keyboard,Electronics,Delta Wholesale,5.0,Road,73,70,26,18,920,1,2025-12-19,2025-12-21,1560.41,Delayed
+ORD-00935,2026-09-18,South,WH-Bengaluru,P017,Air Purifier,Appliances,Apex Supplies,4.6,Road,99,92,24,9,1006,4,2026-09-24,2026-09-26,2223.78,Delayed
+ORD-00936,2025-09-03,South,WH-Chennai,P008,Storage Rack,Furniture,Delta Wholesale,4.3,Road,89,58,5,11,1170,6,2025-09-09,2025-09-09,1367.44,On-Time
+ORD-00937,2025-01-30,North,WH-Chandigarh,P007,Study Desk,Furniture,BluePeak Traders,3.6,Road,26,24,11,3,1335,7,2025-02-05,2025-02-05,720.43,On-Time
+ORD-00938,2026-08-30,South,WH-Bengaluru,P020,Extension Board,Electronics,Evergreen Imports,4.3,Courier,81,57,0,22,1006,3,2026-09-04,2026-09-04,1839.09,On-Time
+ORD-00939,2025-10-21,West,WH-Ahmedabad,P002,Keyboard,Electronics,FirstLine Products,5.0,Road,44,38,116,29,1021,1,2025-10-27,2025-10-27,959.05,On-Time
+ORD-00940,2025-06-04,South,WH-Chennai,P012,Marker Set,Stationery,Evergreen Imports,3.3,Road,31,18,11,26,1170,5,2025-06-10,2025-06-10,500.15,On-Time
+ORD-00941,2026-04-29,South,WH-Chennai,P014,Food Container Set,Home & Living,CoreLink Distribution,3.3,Road,85,54,2,27,1170,3,2026-05-05,2026-05-05,1455.15,On-Time
+ORD-00942,2026-03-20,West,WH-Mumbai,P014,Food Container Set,Home & Living,CoreLink Distribution,3.7,Road,101,99,25,15,1514,3,2026-03-26,2026-03-26,2192.37,On-Time
+ORD-00943,2025-07-29,North,WH-Delhi,P012,Marker Set,Stationery,CoreLink Distribution,3.9,Road,124,82,6,20,1002,7,2025-08-04,2025-08-04,2147.3,On-Time
+ORD-00944,2025-09-30,North,WH-Chandigarh,P010,Printer Paper,Stationery,Apex Supplies,3.8,Road,123,77,1,43,1335,3,2025-10-06,2025-10-07,2083.36,Delayed
+ORD-00945,2025-07-16,West,WH-Ahmedabad,P003,USB-C Cable,Electronics,BluePeak Traders,3.7,Rail,29,18,16,18,1021,5,2025-07-25,2025-07-28,316.73,Delayed
+ORD-00946,2026-07-28,South,WH-Bengaluru,P002,Keyboard,Electronics,Delta Wholesale,4.2,Courier,133,82,0,23,1006,5,2026-08-02,2026-08-02,2985.65,On-Time
+ORD-00947,2025-05-03,West,WH-Ahmedabad,P014,Food Container Set,Home & Living,FirstLine Products,4.1,Road,122,75,5,22,1021,2,2025-05-09,2025-05-09,1949.44,On-Time
+ORD-00948,2026-08-03,North,WH-Chandigarh,P002,Keyboard,Electronics,FirstLine Products,4.7,Air,14,7,7,15,1335,3,2026-08-06,2026-08-06,480.74,On-Time
+ORD-00949,2025-03-10,South,WH-Bengaluru,P001,Wireless Mouse,Electronics,CoreLink Distribution,2.5,Road,93,90,71,34,1006,4,2025-03-16,2025-03-16,2353.01,On-Time
+ORD-00950,2025-02-16,East,WH-Kolkata,P015,Desk Lamp,Home & Living,BluePeak Traders,4.7,Road,90,81,32,17,971,5,2025-02-22,2025-02-22,1722.76,On-Time
+ORD-00951,2025-02-07,South,WH-Bengaluru,P006,Office Chair,Furniture,BluePeak Traders,3.8,Rail,107,100,40,11,1006,8,2025-02-16,2025-02-16,1293.47,On-Time
+ORD-00952,2025-10-20,South,WH-Bengaluru,P019,Mixer Grinder,Appliances,Evergreen Imports,4.0,Rail,53,47,18,6,1006,9,2025-10-29,2025-11-01,719.82,Delayed
+ORD-00953,2025-09-04,North,WH-Delhi,P008,Storage Rack,Furniture,Apex Supplies,4.5,Air,91,56,1,13,1002,1,2025-09-07,2025-09-07,3749.85,On-Time
+ORD-00954,2025-05-02,West,WH-Ahmedabad,P014,Food Container Set,Home & Living,BluePeak Traders,3.6,Road,5,5,61,17,1021,4,2025-05-08,2025-05-08,124.37,On-Time
+ORD-00955,2026-07-07,South,WH-Bengaluru,P017,Air Purifier,Appliances,Apex Supplies,4.8,Road,144,138,24,7,1006,7,2026-07-13,2026-07-13,3725.72,On-Time
+ORD-00956,2025-12-02,North,WH-Delhi,P004,Bluetooth Speaker,Electronics,FirstLine Products,3.6,Road,29,17,3,28,1002,6,2025-12-08,2025-12-08,484.27,On-Time
+ORD-00957,2026-11-01,East,WH-Kolkata,P007,Study Desk,Furniture,Evergreen Imports,4.4,Courier,37,35,29,8,971,1,2026-11-06,2026-11-06,1603.28,On-Time
+ORD-00958,2025-10-30,South,WH-Chennai,P001,Wireless Mouse,Electronics,BluePeak Traders,4.2,Road,70,42,21,34,1170,5,2025-11-05,2025-11-05,984.11,On-Time
+ORD-00959,2026-01-11,West,WH-Ahmedabad,P009,Notebook Pack,Stationery,CoreLink Distribution,3.3,Courier,116,75,14,26,1021,7,2026-01-16,2026-01-18,2653.49,Delayed
+ORD-00960,2026-10-21,West,WH-Mumbai,P017,Air Purifier,Appliances,CoreLink Distribution,3.2,Rail,80,48,4,10,1514,10,2026-10-30,2026-11-01,689.39,Delayed
+ORD-00961,2025-11-05,South,WH-Chennai,P004,Bluetooth Speaker,Electronics,Evergreen Imports,4.4,Road,126,84,21,27,1170,3,2025-11-11,2025-11-11,1804.86,On-Time
+ORD-00962,2026-02-09,North,WH-Delhi,P018,Electric Kettle,Appliances,Apex Supplies,3.1,Road,6,4,7,12,1002,7,2026-02-15,2026-02-15,109.05,On-Time
+ORD-00963,2026-11-25,North,WH-Delhi,P020,Extension Board,Electronics,BluePeak Traders,3.5,Air,101,69,0,18,1002,3,2026-11-28,2026-11-28,4296.42,On-Time
+ORD-00964,2026-11-03,East,WH-Kolkata,P018,Electric Kettle,Appliances,Apex Supplies,3.4,Courier,105,73,11,15,971,2,2026-11-08,2026-11-08,2710.2,On-Time
+ORD-00965,2026-05-27,West,WH-Ahmedabad,P010,Printer Paper,Stationery,Apex Supplies,3.7,Rail,140,133,74,45,1021,8,2026-06-05,2026-06-05,2367.67,On-Time
+ORD-00966,2025-10-04,South,WH-Chennai,P008,Storage Rack,Furniture,CoreLink Distribution,4.4,Road,9,9,20,7,1170,5,2025-10-10,2025-10-10,178.39,On-Time
+ORD-00967,2026-07-15,West,WH-Mumbai,P015,Desk Lamp,Home & Living,FirstLine Products,4.2,Courier,96,65,0,8,1514,5,2026-07-20,2026-07-21,2452.63,Delayed
+ORD-00968,2025-02-17,East,WH-Kolkata,P005,LED Monitor,Electronics,FirstLine Products,4.1,Road,65,43,2,5,971,2,2025-02-23,2025-02-23,1170.99,On-Time
+ORD-00969,2025-01-12,East,WH-Kolkata,P005,LED Monitor,Electronics,Delta Wholesale,3.5,Road,87,84,11,8,971,5,2025-01-18,2025-01-19,2104.7,Delayed
+ORD-00970,2025-01-24,West,WH-Mumbai,P005,LED Monitor,Electronics,Apex Supplies,4.0,Road,63,60,32,10,1514,7,2025-01-30,2025-01-30,1328.21,On-Time
+ORD-00971,2026-03-07,North,WH-Delhi,P010,Printer Paper,Stationery,Apex Supplies,4.1,Rail,147,135,100,25,1002,8,2026-03-16,2026-03-16,1748.7,On-Time
+ORD-00972,2026-06-16,South,WH-Bengaluru,P005,LED Monitor,Electronics,BluePeak Traders,4.5,Air,40,37,21,10,1006,1,2026-06-19,2026-06-19,2550.85,On-Time
+ORD-00973,2026-10-07,West,WH-Mumbai,P015,Desk Lamp,Home & Living,CoreLink Distribution,4.6,Road,127,84,6,10,1514,8,2026-10-13,2026-10-13,2267.69,On-Time
+ORD-00974,2025-09-03,South,WH-Bengaluru,P009,Notebook Pack,Stationery,CoreLink Distribution,3.9,Road,136,128,40,25,1006,7,2025-09-09,2025-09-09,2990.38,On-Time
+ORD-00975,2026-01-11,North,WH-Chandigarh,P016,Cotton Towel Set,Home & Living,CoreLink Distribution,2.9,Rail,59,54,34,11,1335,9,2026-01-20,2026-01-20,729.38,On-Time
+ORD-00976,2025-12-06,East,WH-Bhubaneswar,P018,Electric Kettle,Appliances,Apex Supplies,3.4,Rail,57,54,59,20,920,5,2025-12-15,2025-12-15,964.17,On-Time
+ORD-00977,2026-11-09,West,WH-Ahmedabad,P015,Desk Lamp,Home & Living,CoreLink Distribution,3.2,Road,49,47,23,17,1021,3,2026-11-15,2026-11-19,1316.58,Delayed
+ORD-00978,2025-11-13,North,WH-Delhi,P004,Bluetooth Speaker,Electronics,Apex Supplies,3.4,Road,115,105,82,33,1002,4,2025-11-19,2025-11-22,2522.24,Delayed
+ORD-00979,2025-03-26,East,WH-Bhubaneswar,P013,Water Bottle,Home & Living,Delta Wholesale,4.8,Rail,108,98,83,32,920,10,2025-04-04,2025-04-04,1565.47,On-Time
+ORD-00980,2026-02-09,West,WH-Mumbai,P013,Water Bottle,Home & Living,Delta Wholesale,3.7,Courier,119,82,25,37,1514,6,2026-02-14,2026-02-14,2708.19,On-Time
+ORD-00981,2026-03-19,East,WH-Bhubaneswar,P014,Food Container Set,Home & Living,Apex Supplies,3.9,Road,12,8,18,19,920,3,2026-03-25,2026-03-25,177.98,On-Time
+ORD-00982,2025-06-29,North,WH-Chandigarh,P009,Notebook Pack,Stationery,Delta Wholesale,4.1,Air,7,7,196,56,1335,3,2025-07-02,2025-07-04,490.1,Delayed
+ORD-00983,2025-03-23,South,WH-Bengaluru,P018,Electric Kettle,Appliances,BluePeak Traders,4.6,Air,61,58,47,13,1006,3,2025-03-26,2025-03-26,3776.88,On-Time
+ORD-00984,2026-10-19,South,WH-Bengaluru,P010,Printer Paper,Stationery,Apex Supplies,3.9,Road,149,112,19,52,1006,5,2026-10-25,2026-10-25,2292.01,On-Time
+ORD-00985,2025-09-22,North,WH-Delhi,P009,Notebook Pack,Stationery,Delta Wholesale,3.8,Rail,40,38,72,60,1002,8,2025-10-01,2025-10-01,625.5,On-Time
+ORD-00986,2025-08-11,South,WH-Chennai,P012,Marker Set,Stationery,Evergreen Imports,4.4,Road,29,27,148,38,1170,7,2025-08-17,2025-08-21,620.89,Delayed
+ORD-00987,2026-03-24,South,WH-Bengaluru,P018,Electric Kettle,Appliances,BluePeak Traders,3.0,Road,68,65,25,14,1006,4,2026-03-30,2026-03-30,1424.95,On-Time
+ORD-00988,2026-06-30,East,WH-Kolkata,P010,Printer Paper,Stationery,Delta Wholesale,3.6,Rail,119,111,38,22,971,4,2026-07-09,2026-07-10,2020.06,Delayed
+ORD-00989,2026-03-17,South,WH-Chennai,P002,Keyboard,Electronics,FirstLine Products,4.5,Air,105,67,1,17,1170,1,2026-03-20,2026-03-20,4648.79,On-Time
+ORD-00990,2026-08-03,South,WH-Chennai,P006,Office Chair,Furniture,Apex Supplies,4.3,Road,26,24,26,9,1170,7,2026-08-09,2026-08-09,659.86,On-Time
+ORD-00991,2026-08-07,East,WH-Kolkata,P015,Desk Lamp,Home & Living,FirstLine Products,3.7,Road,62,57,74,23,971,6,2026-08-13,2026-08-14,1493.0,Delayed
+ORD-00992,2025-10-30,North,WH-Chandigarh,P014,Food Container Set,Home & Living,FirstLine Products,4.0,Courier,146,141,30,18,1335,3,2025-11-04,2025-11-05,5992.74,Delayed
+ORD-00993,2026-03-17,North,WH-Chandigarh,P016,Cotton Towel Set,Home & Living,Apex Supplies,3.6,Road,35,27,2,12,1335,4,2026-03-23,2026-03-23,710.23,On-Time
+ORD-00994,2026-07-26,East,WH-Kolkata,P019,Mixer Grinder,Appliances,BluePeak Traders,4.7,Courier,119,111,14,5,971,5,2026-07-31,2026-07-31,4624.59,On-Time
+ORD-00995,2025-12-16,North,WH-Delhi,P014,Food Container Set,Home & Living,BluePeak Traders,4.5,Air,133,123,94,26,1002,4,2025-12-19,2025-12-20,8715.09,Delayed
+ORD-00996,2025-12-26,East,WH-Kolkata,P008,Storage Rack,Furniture,BluePeak Traders,3.4,Road,5,5,28,8,971,3,2026-01-01,2026-01-01,148.94,On-Time
+ORD-00997,2026-04-22,East,WH-Kolkata,P006,Office Chair,Furniture,FirstLine Products,3.9,Road,73,71,20,10,971,4,2026-04-28,2026-04-28,2020.7,On-Time
+ORD-00998,2025-12-31,South,WH-Bengaluru,P002,Keyboard,Electronics,FirstLine Products,4.5,Road,53,50,68,19,1006,3,2026-01-06,2026-01-06,1163.92,On-Time
+ORD-00999,2026-11-16,North,WH-Delhi,P008,Storage Rack,Furniture,Apex Supplies,3.9,Rail,105,101,55,14,1002,11,2026-11-25,2026-11-25,1368.42,On-Time
+ORD-01000,2025-10-19,South,WH-Chennai,P005,LED Monitor,Electronics,CoreLink Distribution,3.3,Road,123,117,14,9,1170,8,2025-10-25,2025-10-25,2629.9,On-Time

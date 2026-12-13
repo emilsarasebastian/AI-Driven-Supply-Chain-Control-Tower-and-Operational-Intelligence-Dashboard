@@ -1,0 +1,22 @@
+# Tableau temporary and backup files
+*.twbr
+~*.twb
+*.tmp
+
+# Windows system files
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# VS Code local settings
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# Temporary files
+*.log
+*.bak
+
+# Python cache (if applicable)
+__pycache__/
+*.pyc
