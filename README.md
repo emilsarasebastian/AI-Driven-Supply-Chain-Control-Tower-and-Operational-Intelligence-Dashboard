@@ -18,9 +18,24 @@ It also includes an interactive What-If Scenario Analysis module to simulate cha
 
 ## Dashboard Previews
 
+
 ### 01. Executive Overview
 
-![Executive Overview](<escape>Dashboard Previews/01_Executive_Overview.png</escape>)
+![Executive Overview](Dashboard%20Previews/01_Executive_Overview.png)
+
+### 02. Inventory Intelligence
+
+![Inventory Intelligence](Dashboard%20Previews/02_Inventory_Intelligence.png)
+
+### 03. Logistics Performance
+
+![Logistics Performance](Dashboard%20Previews/03_Logistics_Performance.png)
+
+### 04. What-If Scenario Analysis
+
+![What-If Analysis](Dashboard%20Previews/04_What_If_Analysis.png)
+
+### 01. Executive Overview
 
 **Key Highlights:**
 - Total Orders
@@ -35,8 +50,6 @@ It also includes an interactive What-If Scenario Analysis module to simulate cha
 
 ### 02. Inventory Intelligence
 
-![Inventory Intelligence](<escape>Dashboard Previews/02_Inventory_Intelligence.png</escape>)
-
 **Key Highlights:**
 - Total Inventory on Hand
 - Stockout Risk Rate
@@ -48,8 +61,6 @@ It also includes an interactive What-If Scenario Analysis module to simulate cha
 - Reorder Risk by Product Category
 
 ### 03. Logistics Performance
-
-![Logistics Performance](<escape>Dashboard Previews/03_Logistics_Performance.png</escape>)
 
 **Key Highlights:**
 - Delayed Orders
@@ -64,8 +75,6 @@ It also includes an interactive What-If Scenario Analysis module to simulate cha
 - Monthly Transportation Cost Trend
 
 ### 04. What-If Scenario Analysis
-
-![What-If Analysis](<escape>Dashboard Previews/04_What_If_Analysis.png</escape>
 
 **Key Highlights:**
 - Interactive Lead Time Adjustment Parameter
